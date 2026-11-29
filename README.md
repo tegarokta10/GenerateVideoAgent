@@ -5,7 +5,7 @@ Template untuk membuat **video vertikal (1080x1920)** bersama AI agent, **tanpa 
 ## Daftar isi
 
 1. [Apa ini & hasil akhirnya](#1-apa-ini--hasil-akhirnya)
-2. [Tutorial dari nol (untuk pemula)](#2-tutorial-dari-nol-untuk-pemula)
+2. [Tutorial dari nol (tanpa terminal)](#2-tutorial-dari-nol-untuk-pemula)
 3. [Memilih gaya video](#3-memilih-gaya-video)
 4. [Alur 7 langkah](#4-alur-7-langkah)
 5. [Render sendiri](#5-render-sendiri)
@@ -19,123 +19,35 @@ Template untuk membuat **video vertikal (1080x1920)** bersama AI agent, **tanpa 
 Anda memberi topik. Agen AI (Claude Code, Codex, Antigravity, dll) menuntun Anda lewat 7 langkah:
 naskah, gaya, review, suara, produksi, review render, penutup.
 
-- Agen **hanya menulis kode**.
-- **Anda yang merender** di komputer sendiri (hemat waktu, hasil bisa langsung dicek).
+- Agen menulis kode dan menyiapkan semuanya.
+- Render **default-nya Anda sendiri** (hemat token). Boleh juga diizinkan lewat agen, tapi boros token.
 - Hasil akhir: satu file `.mp4` vertikal dengan caption sinkron per kata, siap diunggah ke Reels, TikTok, atau Shorts.
 
-## 2. Tutorial dari nol (untuk pemula)
+## 2. Tutorial dari nol (tanpa terminal)
 
-Ikuti berurutan. Setiap langkah ada cara mengeceknya. Perkiraan waktu: 20–30 menit.
+Anda **tidak perlu mengetik perintah terminal**. Semua disiapkan oleh agen AI yang sudah Anda pasang
+(Claude Code, Antigravity, Codex, dll). Anda cukup membuka proyek ini dan memberi perintah dengan kata-kata biasa.
 
-### Langkah A. Siapkan terminal
+### Langkah 1. Unduh proyek (pilih salah satu cara termudah)
 
-Terminal adalah jendela tempat mengetik perintah.
+- **Cara A: Download ZIP (paling mudah).**
+  Buka https://github.com/tegarokta10/GenerateVideoAgent, klik tombol hijau **Code**, lalu **Download ZIP**.
+  Ekstrak ZIP-nya ke folder yang mudah dicari, misalnya Documents.
+- **Cara B: Clone lewat agen.**
+  Buat folder kosong, buka di agen AI Anda, lalu ketik:
+  > Clone repo https://github.com/tegarokta10/GenerateVideoAgent.git ke folder ini, lalu buka foldernya.
+- **Cara C: Clone lewat editor.**
+  Di VS Code atau Antigravity pilih **Clone Git Repository**, tempel alamat
+  `https://github.com/tegarokta10/GenerateVideoAgent.git`, lalu pilih tempat menyimpan.
 
-- **Windows:** tekan tombol Windows, ketik **PowerShell**, tekan Enter.
-- **Mac:** tekan `Cmd + Spasi`, ketik **Terminal**, tekan Enter.
+### Langkah 2. Buka folder proyek di agen AI
 
-Perintah di bawah diketik (atau disalin-tempel) ke terminal, lalu tekan **Enter**.
-
-### Langkah B. Pasang 4 alat
-
-| Alat | Fungsi |
-|------|--------|
-| Node.js 20+ | Menjalankan Remotion (pembuat video) |
-| Git | Mengunduh repo ini dari GitHub |
-| Python 3.10+ | Menjalankan transkripsi suara |
-| FFmpeg | Mengolah audio dan video |
-
-**Windows** (satu perintah):
-
-```
-winget install OpenJS.NodeJS.LTS Git.Git Python.Python.3.12 Gyan.FFmpeg
-```
-
-**Mac** (perlu [Homebrew](https://brew.sh)):
-
-```
-brew install node git python ffmpeg
-```
-
-**Setelah selesai, TUTUP terminal lalu buka lagi.** Kalau tidak, alat baru belum dikenali.
-
-### Langkah C. Cek alat sudah terpasang
-
-Ketik satu per satu. Kalau muncul nomor versi, berarti berhasil.
-
-| Alat | Perintah | Contoh output |
-|------|----------|---------------|
-| Node.js | `node -v` | `v20.11.0` |
-| Git | `git --version` | `git version 2.43.0` |
-| Python | `python --version` (Mac: `python3 --version`) | `Python 3.11.5` |
-| FFmpeg | `ffmpeg -version` | `ffmpeg version 6.1 ...` |
-
-Kalau ada yang bertuliskan "not recognized" atau "command not found", lihat [Masalah umum](#6-masalah-umum).
-
-### Langkah D. Unduh (clone) repo ini
-
-**Cara 1: pakai Git (disarankan)**
-
-1. Pilih tempat menyimpan, misalnya folder Documents:
-
-   ```
-   cd Documents
-   ```
-
-2. Unduh repo:
-
-   ```
-   git clone https://github.com/tegarokta10/GenerateVideoAgent.git
-   ```
-
-3. Masuk ke foldernya:
-
-   ```
-   cd GenerateVideoAgent
-   ```
-
-Muncul folder baru bernama `GenerateVideoAgent`. Itu berarti berhasil.
-
-**Cara 2: tanpa Git**
-
-1. Buka https://github.com/tegarokta10/GenerateVideoAgent
-2. Klik tombol hijau **Code**, lalu **Download ZIP**.
-3. Ekstrak ZIP-nya ke tempat yang mudah dicari, lalu buka folder hasil ekstrak di terminal.
-
-> Tips: kalau ingin repo sendiri yang bisa diubah bebas, klik **Fork** di halaman GitHub, lalu clone alamat repo hasil fork Anda.
-
-### Langkah E. Pasang kebutuhan proyek
-
-Dari folder repo (`GenerateVideoAgent`), jalankan:
-
-```
-pip install faster-whisper
-cd remotion
-npm install
-cd ..
-```
-
-Mac: pakai `pip3` kalau `pip` tidak dikenali. `npm install` bisa makan beberapa menit; itu normal.
-
-Cek transkripsi siap:
-
-```
-python -c "import faster_whisper; print('ok')"
-```
-
-Harus muncul `ok`.
-
-### Langkah F. Buka di agen AI
-
-Pilih salah satu:
-
-- **Claude Code:** buka folder repo di VS Code atau terminal, jalankan `claude`.
-- **Antigravity:** pilih **Open Folder**, arahkan ke folder `GenerateVideoAgent`.
-- **Codex atau agen lain:** buka folder yang sama.
-
+Di agen AI Anda, pilih **Open Folder** (Buka Folder), lalu pilih folder `GenerateVideoAgent` hasil unduhan tadi.
 Agen otomatis membaca aturan di `AGENTS.md` (Claude Code lewat `CLAUDE.md`, Antigravity lewat `GEMINI.md`).
 
-Agar agen menyiapkan semuanya untuk Anda, ketik:
+### Langkah 3. Suruh agen setup semua alat
+
+Ketik ke agen:
 
 > Lakukan setup semua tools dan skill sesuai readme.
 > Kemudian beri tahu saya kapan saya bisa berikan naskah versi saya dan siap untuk di proses
@@ -144,29 +56,60 @@ Contoh tampilannya di Antigravity:
 
 ![Contoh setup awal di Antigravity](docs/contoh-setup-antigravity.png)
 
-Agen akan memeriksa alat, memasang dependensi Python dan Remotion, lalu menyinkronkan dan memeriksa skill.
-Untuk Claude Code, skill ada di `.claude/skills/` (salinan `skills/`). Sinkronkan manual dengan `node scripts/sinkron-skills.mjs`.
+Agen akan memeriksa Node.js, Git, Python, FFmpeg, memasang faster-whisper dan Remotion, lalu menyinkronkan dan memeriksa skill.
+Kalau ada alat yang belum terpasang, agen akan memandu Anda. Kalau agen meminta izin menjalankan perintah, setujui.
 
-### Langkah G. Coba video contoh
+Setelah selesai, agen akan memberi tahu bahwa Anda sudah bisa memberikan naskah.
 
-Pastikan semua beres sebelum membuat video sendiri:
+### Langkah 4. Berikan naskah dan gaya pribadi Anda
+
+Ada dua cara:
+
+- **Punya naskah sendiri:** tempel naskahnya ke agen, lalu ketik
+  > Ini naskah saya, tolong simpan dan proses untuk video baru.
+- **Belum punya naskah:** ketik
+  > Mulai video baru tentang <topik Anda>
+
+Lalu isi **gaya unik pribadi** Anda (warna, font, tokoh). Boleh mulai dari salah satu [gaya siap pakai](#3-memilih-gaya-video),
+misalnya: `Saya pilih gaya marker-paper, ganti warna utamanya jadi hijau`.
+Simpan file gaya Anda (`karakteristik.md`) agar bisa dipakai lagi di video berikutnya.
+
+### Langkah 5. Ikuti 7 langkah bersama agen
+
+Agen berhenti di tiap tahap dan menunggu persetujuan Anda (lihat [Alur 7 langkah](#4-alur-7-langkah)).
+Pada tahap suara, rekam voice over Anda lalu simpan sebagai `proyek/<nama>/vo.mp3`.
+
+### Langkah 6. Render video (pilih salah satu)
+
+| Pilihan | Cara | Catatan |
+|---------|------|---------|
+| **A. Render sendiri (disarankan)** | Minta agen: *"Tuliskan perintah render dan jelaskan cara menjalankannya"* | **Hemat token.** Hasil bisa langsung dicek. |
+| **B. Render lewat agen** | Ketik: *"Saya izinkan kamu render videonya"* | ⚠️ **Boros token**: prosesnya lama, keluaran panjang, dan revisi berarti render ulang. |
+
+Agen akan mengingatkan soal token sebelum merender, dan hanya merender kalau Anda jawab "ya".
+Hasil: `proyek/<nama>/out/<nama>.mp4`.
+
+> **Bagian terminal di bawah ini hanya untuk Anda yang ingin melakukannya sendiri.**
+> Pemula boleh melewatinya.
+
+<details>
+<summary>Pasang alat manual (opsional, lewat terminal)</summary>
+
+Windows (PowerShell):
 
 ```
+winget install OpenJS.NodeJS.LTS Git.Git Python.Python.3.12 Gyan.FFmpeg
+pip install faster-whisper
 cd remotion
-npm run studio
+npm install
 ```
 
-Browser terbuka (Remotion Studio). Pilih **contoh** di daftar kiri, lalu tekan spasi untuk memutar.
-Untuk berhenti, kembali ke terminal lalu tekan `Ctrl + C`.
+Mac (Terminal): `brew install node git python ffmpeg`, lalu `pip3 install faster-whisper` dan `cd remotion && npm install`.
 
-### Langkah H. Mulai video pertama Anda
+Cek: `node -v`, `git --version`, `python --version`, `ffmpeg -version`.
+Setelah memasang, tutup lalu buka lagi terminalnya.
 
-Ketik ke agen:
-
-> Mulai video baru tentang <topik Anda>
-
-Contoh: `Mulai video baru tentang 3 tips hemat listrik di rumah`.
-Agen berhenti di setiap tahap dan menunggu persetujuan Anda. Lanjut ke [Alur 7 langkah](#4-alur-7-langkah).
+</details>
 
 ## 3. Memilih gaya video
 
@@ -191,7 +134,7 @@ Cukup bilang ke agen, misalnya: `Saya pilih gaya marker-paper`.
 | 3 | Review naskah | Memeriksa panjang & klaim | Menyetujui perbaikan |
 | 4 | Suara | Transkripsi Whisper | Merekam voice over, mengoreksi nama yang salah dengar |
 | 5 | Produksi | Rencana adegan + kode Remotion | Menyetujui rencana |
-| 6 | Review & render | Memperbaiki sesuai catatan | **Melihat di Studio & render sendiri** |
+| 6 | Review & render | Memperbaiki sesuai catatan | **Melihat di Studio & render** (sendiri, atau izinkan agen dengan peringatan token) |
 | 7 | Penutup | Ucapan selamat | Menyimpan `karakteristik.md` |
 
 Pada langkah 4, simpan rekaman Anda sebagai `proyek/<nama>/vo.mp3`.
@@ -199,7 +142,8 @@ File kerja tiap video ada di `proyek/<nama>/`. Folder `contoh/` hanya contoh, ja
 
 ## 5. Render sendiri
 
-Render dilakukan **Anda**, bukan agen. Dari folder `remotion/`:
+Secara default render dilakukan **Anda** (hemat token). Agen hanya merender kalau Anda mengizinkan, dan akan memberi peringatan boros token dulu.
+Kalau mau menjalankannya sendiri, dari folder `remotion/`:
 
 ```
 npm run siapkan -- <nama>    # salin vo.mp3 ke Studio
@@ -212,7 +156,7 @@ Render bisa makan beberapa menit; tunggu sampai terminal kembali menampilkan bar
 
 ## 6. Masalah umum
 
-1. **`node`/`ffmpeg`/`git` tidak dikenali** — pasang ulang, tutup lalu buka lagi terminalnya.
+1. **`node`/`ffmpeg`/`git` tidak dikenali** — minta agen: "Periksa dan pasang alat yang kurang". Kalau manual, pasang ulang lalu tutup dan buka lagi terminalnya.
 2. **`pip` tidak dikenali** — pakai `python -m pip install faster-whisper` (Mac: `python3 -m pip ...`).
 3. **`npm install` gagal** — pastikan Node.js 20 ke atas (`node -v`), pastikan sedang di folder `remotion`, lalu coba lagi.
 4. **Whisper salah dengar nama** — normal. Koreksi kata di `proyek/<nama>/vo-transkrip.json` (jangan ubah angka waktu).

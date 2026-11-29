@@ -1,6 +1,6 @@
 ---
 name: 05-produksi
-description: Membuat rencana adegan lalu menulis komposisi Remotion yang membaca karakteristik.md dan transkrip. Agen TIDAK merender.
+description: Membuat rencana adegan lalu menulis komposisi Remotion yang membaca karakteristik.md dan transkrip. Agen TIDAK merender di langkah ini.
 ---
 
 # 05 — Produksi

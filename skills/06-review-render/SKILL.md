@@ -1,11 +1,11 @@
 ---
 name: 06-review-render
-description: Memandu pengguna melihat hasil di Remotion Studio, mencatat revisi, memperbaiki kode, lalu pengguna merender sendiri.
+description: Memandu pengguna melihat hasil di Remotion Studio, mencatat revisi, memperbaiki kode, lalu render (oleh pengguna, atau oleh agen jika diizinkan dengan peringatan token).
 ---
 
 # 06 — Review & Render
 
-**Agen tidak merender.** Render dilakukan pengguna.
+**Default: pengguna merender sendiri.** Agen merender hanya kalau pengguna mengizinkan secara eksplisit (lihat "Pilihan render").
 
 ## Instruksi untuk pengguna (sampaikan apa adanya)
 1. Buka terminal di folder `remotion/` lalu jalankan:
@@ -18,11 +18,21 @@ description: Memandu pengguna melihat hasil di Remotion Studio, mencatat revisi,
 
 ## Tugas agen
 - Baca `catatan-review.md`, perbaiki kode sesuai tiap baris berstatus BARU, ubah status jadi DIPERBAIKI. Ulangi sampai pengguna puas.
-- Kalau sudah oke, pengguna menjalankan sendiri (dari folder `remotion/`):
-  ```
-  npm run render -- <nama>
-  ```
-  Hasil: `proyek/<nama>/out/<nama>.mp4`.
+- Kalau sudah oke, tawarkan dua pilihan render (hasil: `proyek/<nama>/out/<nama>.mp4`).
+
+## Pilihan render
+**A. Pengguna render sendiri (disarankan, hemat token).** Dari folder `remotion/`:
+```
+npm run render -- <nama>
+```
+Kalau pengguna tidak nyaman dengan terminal, boleh tuliskan perintah ini dan jelaskan langkahnya satu per satu.
+
+**B. Agen yang merender.** Sebelum menjalankan, SAMPAIKAN peringatan ini:
+> ⚠️ Render lewat agen **boros token**: prosesnya lama, keluaran terminal panjang, dan kalau ada revisi harus diulang.
+> Disarankan render sendiri. Mau tetap izinkan agen merender? (ya / tidak)
+
+Hanya jika jawabannya jelas "ya": jalankan `npm run render -- <nama>` dari folder `remotion/`, laporkan hasilnya apa adanya
+(lokasi file atau pesan galat). Jangan merender ulang tanpa diminta.
 
 ## Perbaikan umum
 - **Warna aneh / pucat (yuvj420p)**: sudah dipaksa `yuv420p` oleh skrip render. Kalau file lama bermasalah, konversi: `ffmpeg -i in.mp4 -pix_fmt yuv420p -c:v libx264 -c:a copy out.mp4`.

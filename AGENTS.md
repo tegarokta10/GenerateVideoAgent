@@ -5,9 +5,13 @@ Semua dokumen memakai Bahasa Indonesia sederhana. Bicaralah dengan pengguna dala
 
 ## ATURAN UTAMA
 
-1. **AGEN TIDAK PERNAH MENJALANKAN RENDER.** Dilarang menjalankan `remotion render`, `remotion still`,
-   `npm run render`, atau ffmpeg untuk ekspor akhir. Agen cukup menulis kode.
-   Render dijalankan pengguna di komputernya sendiri (hemat token dan waktu, hasil bisa langsung dicek).
+1. **RENDER DEFAULT-NYA DILAKUKAN PENGGUNA.** Jangan menjalankan `remotion render`, `remotion still`,
+   `npm run render`, atau ffmpeg untuk ekspor akhir kecuali pengguna **secara eksplisit mengizinkan**.
+   Render oleh pengguna lebih hemat token dan waktu, hasil bisa langsung dicek.
+   - Tawarkan izin render lewat agen HANYA di langkah 6 (`06-review-render`), setelah memberi **peringatan boros token**
+     (render lama, keluaran terminal panjang, bisa mengulang kalau ada revisi).
+   - Izin hanya berlaku untuk video itu. Tanpa jawaban jelas "ya", anggap tidak diizinkan.
+   - Langkah 5 (`05-produksi`) tidak pernah merender.
 2. Agen **boleh** menjalankan transkripsi (`scripts/transkripsi.py`, memakai faster-whisper) kalau sudah terpasang.
 3. **Setiap tahap berhenti dan menunggu persetujuan pengguna** sebelum lanjut ke tahap berikutnya.
 4. **Jangan pakai logo, tokoh, atau brand milik pihak lain.** Pakai tokoh dan bentuk orisinal.
@@ -25,7 +29,7 @@ Jalankan berurutan. Kalau pengguna berkata "Mulai video baru tentang <topik>", m
 | 3 | `03-review-naskah` | Daftar perbaikan naskah | Persetujuan perbaikan |
 | 4 | `04-suara` | `vo.mp3` + `vo-transkrip.json` | Pengguna membuat VO & mengoreksi transkrip |
 | 5 | `05-produksi` | `rencana-adegan.md` + kode di `remotion/src/videos/<nama>/` | Persetujuan rencana adegan |
-| 6 | `06-review-render` | `catatan-review.md` + perbaikan | **Pengguna render sendiri** |
+| 6 | `06-review-render` | `catatan-review.md` + perbaikan | **Pengguna render sendiri** (atau izinkan agen, dengan peringatan token) |
 | 7 | `07-penutup` | Ucapan selamat & terima kasih | - |
 
 ## STRUKTUR
