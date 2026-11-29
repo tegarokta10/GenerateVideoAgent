@@ -31,4 +31,8 @@ if (existsSync(join(sumber, "aset"))) {
   cpSync(join(sumber, "aset"), join(tujuan, "aset"), { recursive: true });
   console.log("Disalin: aset/");
 }
+if (existsSync(join(sumber, "audio"))) {
+  cpSync(join(sumber, "audio"), join(tujuan, "audio"), { recursive: true });
+  console.log("Disalin: audio/ (musik & efek suara dari Openverse)");
+}
 console.log(`Siap: remotion/public/${nama}/`);

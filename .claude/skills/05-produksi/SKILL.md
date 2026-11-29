@@ -18,6 +18,12 @@ Setelah disetujui:
 2. Baca `karakteristik.md`: warna, font, batas Y caption → jadikan konstanta di file video itu (atau `Gaya` lokal). Jangan ubah `remotion/src/brand.ts` bawaan kecuali pengguna minta.
 3. Impor transkrip: `import transkrip from "../../../../proyek/<nama>/vo-transkrip.json"`, ubah ke kata untuk `<Caption>`.
 4. Audio: `<Audio src={staticFile("<nama>/vo.mp3")} />`. (File disalin ke `remotion/public/<nama>/` oleh `npm run siapkan -- <nama>`; itu dijalankan pengguna.)
+   **Musik latar / efek suara (opsional):** cari audio bebas lisensi dengan
+   `python scripts/cari-audio.py "<kata kunci Inggris>" --maks-detik 120` (Openverse; tambah `--kategori music` atau `sound_effect`).
+   Tampilkan daftarnya ke pengguna, minta pilih, lalu unduh: `... --unduh 1 --proyek <nama>`.
+   File masuk ke `proyek/<nama>/audio/` dan kredit otomatis tercatat di `proyek/<nama>/kredit-audio.md`.
+   Pakai `<Audio src={staticFile("<nama>/audio/<file>")} volume={0.15} />` (musik latar ≤ 0.2).
+   Ingatkan pengguna menaruh isi `kredit-audio.md` di deskripsi video (wajib untuk lisensi CC BY). Pakai `--tanpa-atribusi` kalau ingin CC0 saja.
 5. Pakai komponen siap pakai: `<Caption>`, `<ProgressBar>`, `<LabelPill>`, `<WindowMock>`.
 6. Daftarkan di `remotion/src/Root.tsx`: tambah `<Composition id="<nama>" ... durationInFrames={Math.ceil(durasi * 30)} fps={30} width={1080} height={1920} />`.
 7. Jangan memakai logo/tokoh/brand pihak lain.

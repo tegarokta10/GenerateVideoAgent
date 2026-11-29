@@ -111,6 +111,15 @@ Setelah memasang, tutup lalu buka lagi terminalnya.
 
 </details>
 
+### Musik dan efek suara gratis (opsional)
+
+Agen bisa mencarikan musik latar atau efek suara bebas lisensi dari [Openverse](https://openverse.org). Tanpa akun, tanpa pasang apa pun.
+Cukup minta di langkah produksi, misalnya: *"Carikan musik latar tenang, maksimal 2 menit"*.
+Agen menampilkan pilihan, Anda memilih, lalu file masuk ke `proyek/<nama>/audio/`.
+
+> **Penting:** kebanyakan audio berlisensi CC BY, artinya **wajib mencantumkan kredit**.
+> Agen mencatatnya di `proyek/<nama>/kredit-audio.md`. Tempel isinya ke deskripsi video Anda.
+
 ## 3. Memilih gaya video
 
 Folder [gaya/](gaya/) berisi 5 gaya siap pakai. Pilih satu pada langkah 2, lalu ubah warna, font, dan tokohnya jadi milik Anda.
