@@ -1,0 +1,17 @@
+---
+name: 01-naskah
+description: Menulis naskah video vertikal dari topik pengguna. Pakai saat pengguna berkata "mulai video baru" atau memberi topik video.
+---
+
+# 01 — Naskah
+
+1. Tanyakan satu per satu (boleh digabung jadi satu pesan singkat):
+   - Topik video
+   - Tujuan (apa yang penonton harus lakukan/pahami setelah menonton)
+   - Durasi (default 60–90 detik)
+   - Penonton (siapa, level pengetahuan)
+2. Tentukan nama video (huruf kecil, tanda hubung), buat folder `proyek/<nama>/`.
+3. Salin `templates/naskah-TEMPLATE.md` ke `proyek/<nama>/naskah.md` lalu isi tabel: detik | label | narasi | visual.
+4. Struktur wajib: **hook (≤8 dtk) → langkah → 1 kendala jujur → hasil → ajakan**.
+5. Narasi pendek, bahasa lisan, satu ide per kalimat. Jangan pakai logo/tokoh/brand pihak lain.
+6. Tampilkan naskah ke pengguna. **BERHENTI dan tunggu persetujuan.** Setelah setuju, lanjut ke `02-gaya-saya`.

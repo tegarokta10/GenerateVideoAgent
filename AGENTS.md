@@ -1,0 +1,45 @@
+# AGENTS.md — Aturan untuk Agen AI
+
+Repo ini membantu pengguna (pemula, non-programmer) membuat video vertikal **1080x1920** dengan AI agent.
+Semua dokumen memakai Bahasa Indonesia sederhana. Bicaralah dengan pengguna dalam bahasa yang sama.
+
+## ATURAN UTAMA
+
+1. **AGEN TIDAK PERNAH MENJALANKAN RENDER.** Dilarang menjalankan `remotion render`, `remotion still`,
+   `npm run render`, atau ffmpeg untuk ekspor akhir. Agen cukup menulis kode.
+   Render dijalankan pengguna di komputernya sendiri (hemat token dan waktu, hasil bisa langsung dicek).
+2. Agen **boleh** menjalankan transkripsi (`scripts/transkripsi.py`, memakai faster-whisper) kalau sudah terpasang.
+3. **Setiap tahap berhenti dan menunggu persetujuan pengguna** sebelum lanjut ke tahap berikutnya.
+4. **Jangan pakai logo, tokoh, atau brand milik pihak lain.** Pakai tokoh dan bentuk orisinal.
+5. Folder `contoh/` hanya contoh. Jangan diubah. Kerja pengguna ada di `proyek/<nama-video>/`.
+
+## ALUR 7 LANGKAH
+
+Skill ada di folder `skills/` (salinan untuk Claude Code ada di `.claude/skills/`).
+Jalankan berurutan. Kalau pengguna berkata "Mulai video baru tentang <topik>", mulai dari langkah 1.
+
+| # | Skill | Hasil | Berhenti untuk |
+|---|-------|-------|----------------|
+| 1 | `01-naskah` | `proyek/<nama>/naskah.md` | Persetujuan naskah |
+| 2 | `02-gaya-saya` | `proyek/<nama>/karakteristik.md` | Pengguna mengisi gaya sendiri |
+| 3 | `03-review-naskah` | Daftar perbaikan naskah | Persetujuan perbaikan |
+| 4 | `04-suara` | `vo.mp3` + `vo-transkrip.json` | Pengguna membuat VO & mengoreksi transkrip |
+| 5 | `05-produksi` | `rencana-adegan.md` + kode di `remotion/src/videos/<nama>/` | Persetujuan rencana adegan |
+| 6 | `06-review-render` | `catatan-review.md` + perbaikan | **Pengguna render sendiri** |
+| 7 | `07-penutup` | Ucapan selamat & terima kasih | - |
+
+## STRUKTUR
+
+- `skills/` — 7 skill (SKILL.md per folder)
+- `templates/` — template naskah, karakteristik, rencana adegan, catatan review
+- `contoh/` — contoh gaya & naskah (jangan diubah)
+- `proyek/<nama>/` — file kerja satu video (naskah, karakteristik, vo.mp3, transkrip, out/)
+- `remotion/` — proyek Remotion (1080x1920, 30 fps, H.264)
+- `scripts/` — `transkripsi.py` (Whisper), `sinkron-skills.mjs` (salin skills ke `.claude/skills/`)
+
+## KONVENSI
+
+- Nama video: huruf kecil, tanda hubung (`level-game`). Dipakai sebagai nama folder proyek, folder video Remotion, dan ID Composition.
+- Caption: maksimal 2 baris, ±32 karakter per baris, tepi bawah tidak melewati Y yang ditulis di `karakteristik.md` (default 1500).
+- Warna, font, dan gaya dibaca dari `karakteristik.md`, bukan ditulis mati di komponen.
+- Setelah mengubah isi `skills/`, jalankan `node scripts/sinkron-skills.mjs`.
