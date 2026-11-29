@@ -37,6 +37,15 @@ Buka folder repo ini di agen Anda (Claude Code, Codex, atau Antigravity), lalu k
 
 > Mulai video baru tentang <topik Anda>
 
+**Contoh setup awal di Antigravity:** buka folder repo, lalu minta agen menyiapkan semua tools dan skill sesuai README, misalnya:
+
+> Lakukan setup semua tools dan skill sesuai readme.
+> Kemudian beri tahu saya kapan saya bisa berikan naskah versi saya dan siap untuk di proses
+
+![Contoh setup awal di Antigravity](docs/contoh-setup-antigravity.png)
+
+Agen akan memeriksa alat yang terpasang, memasang dependensi Python dan Remotion, lalu menyinkronkan dan memeriksa skill.
+
 Agen otomatis membaca `AGENTS.md` (Claude Code lewat `CLAUDE.md`, Antigravity lewat `GEMINI.md`).
 Untuk Claude Code, skill ada di `.claude/skills/` (salinan `skills/`; sinkronkan dengan `node scripts/sinkron-skills.mjs`).
 
