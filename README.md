@@ -46,6 +46,8 @@ Buka folder repo ini di agen Anda (Claude Code, Codex, atau Antigravity), lalu k
 
 Agen akan memeriksa alat yang terpasang, memasang dependensi Python dan Remotion, lalu menyinkronkan dan memeriksa skill.
 
+**Pilihan gaya:** folder [gaya/](gaya/) berisi 5 gaya siap pakai (blueprint, dark-keynote, marker-paper, chalkboard, neon-tubes). Anda bisa memilih salah satu pada langkah 2 lalu mengubahnya jadi milik Anda.
+
 Agen otomatis membaca `AGENTS.md` (Claude Code lewat `CLAUDE.md`, Antigravity lewat `GEMINI.md`).
 Untuk Claude Code, skill ada di `.claude/skills/` (salinan `skills/`; sinkronkan dengan `node scripts/sinkron-skills.mjs`).
 
@@ -85,6 +87,9 @@ Coba dulu video contoh: `npm run studio`, pilih **contoh**.
 
 Kode repo ini: MIT. **Remotion** gratis untuk perorangan dan tim kecil; perusahaan besar perlu lisensi Remotion,
 lihat https://www.remotion.dev/license.
+
+Folder `gaya/` diadaptasi dari [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) oleh Lemomo (LemoLab),
+lisensi CC BY-NC 4.0 (non-komersial). Perubahan: diringkas dan diterjemahkan. Detail di `gaya/README.md`.
 
 ## 8. Terima kasih
 

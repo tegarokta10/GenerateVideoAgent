@@ -33,6 +33,7 @@ Jalankan berurutan. Kalau pengguna berkata "Mulai video baru tentang <topik>", m
 - `skills/` — 7 skill (SKILL.md per folder)
 - `templates/` — template naskah, karakteristik, rencana adegan, catatan review
 - `contoh/` — contoh gaya & naskah (jangan diubah)
+- `gaya/` — 5 gaya siap pakai (blueprint, dark-keynote, marker-paper, chalkboard, neon-tubes), titik awal `karakteristik.md`
 - `proyek/<nama>/` — file kerja satu video (naskah, karakteristik, vo.mp3, transkrip, out/)
 - `remotion/` — proyek Remotion (1080x1920, 30 fps, H.264)
 - `scripts/` — `transkripsi.py` (Whisper), `sinkron-skills.mjs` (salin skills ke `.claude/skills/`)

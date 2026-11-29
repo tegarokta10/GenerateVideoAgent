@@ -10,6 +10,9 @@ description: Membuat karakteristik.md (gaya unik pengguna: ukuran, warna, font, 
 1. Salin `templates/karakteristik-TEMPLATE.md` ke `proyek/<nama>/karakteristik.md`.
    (Kalau pengguna sudah punya `karakteristik.md` dari video sebelumnya, tawarkan memakainya ulang.)
 2. Tunjukkan `contoh/karakteristik-tegar.md` hanya sebagai gambaran. Jangan disalin isinya.
+   Tawarkan juga 5 gaya siap pakai di `gaya/` (blueprint, dark-keynote, marker-paper, chalkboard, neon-tubes; lihat `gaya/README.md`).
+   Kalau pengguna memilih satu, jadikan isinya titik awal `karakteristik.md`, lalu ajak pengguna mengubah warna, font, dan tokoh agar jadi milik sendiri.
+   Jangan lupa menyebut sumbernya (Lemo-Opuscar, CC BY-NC 4.0) kalau ditanya.
 3. Isi bersama pengguna, satu kelompok per pertanyaan:
    - Ukuran (default 1080x1920, 30 fps)
    - Warna brand (kode hex): primary, secondary, accent, dark, light
