@@ -24,6 +24,42 @@ naskah, gaya, review, suara, produksi, review render, penutup.
 - Render **default-nya Anda sendiri** (hemat token). Boleh juga diizinkan lewat agen, tapi boros token.
 - Hasil akhir: satu file `.mp4` vertikal dengan caption sinkron per kata, siap diunggah ke Reels, TikTok, atau Shorts.
 
+### Contoh hasil video
+
+Video berikut dibuat Tegar dengan alur di repo ini. Yang tampil hanya cuplikan pendek tanpa suara.
+
+<table>
+  <tr>
+    <td align="center" width="20%">
+      <img src="docs/contoh-video/bullet-pooling.gif" alt="Cuplikan video Bullet Pooling" width="100%"><br>
+      <b>Bullet Pooling</b><br>
+      <sub>Penjelasan teknik game, gaya pixel</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="docs/contoh-video/gta-tidak-pernah-rilis.gif" alt="Cuplikan video Kalau GTA Tidak Pernah Ada" width="100%"><br>
+      <b>Kalau GTA Tidak Pernah Ada</b><br>
+      <sub>Cerita dan fakta dengan tokoh chibi</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="docs/contoh-video/cute-gangsta.gif" alt="Cuplikan video Cute × Gangsta" width="100%"><br>
+      <b>Cute × Gangsta</b><br>
+      <sub>Video lirik, tipografi bergerak</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="docs/contoh-video/negoro-angin.gif" alt="Cuplikan video Negoro Angin" width="100%"><br>
+      <b>Negoro Angin</b><br>
+      <sub>Video lirik bergaya kode</sub>
+    </td>
+    <td align="center" width="20%">
+      <img src="docs/contoh-video/negoro-angin-2.gif" alt="Cuplikan video Negoro Angin 2" width="100%"><br>
+      <b>Negoro Angin 2</b><br>
+      <sub>Video lirik bergaya kode</sub>
+    </td>
+  </tr>
+</table>
+
+File proyek, musik, dan video lengkapnya tidak disertakan di repo ini.
+
 ## 2. Tutorial dari nol (tanpa terminal)
 
 Anda **tidak perlu mengetik perintah terminal**. Semua disiapkan oleh agen AI yang sudah Anda pasang
