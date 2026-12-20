@@ -1,18 +1,19 @@
-# video-agent-starter
+# GenerateVideoAgent
 
 Template untuk membuat **video vertikal (1080x1920)** bersama AI agent, **tanpa perlu bisa coding**.
 
 ## Daftar isi
 
 1. [Apa ini & hasil akhirnya](#1-apa-ini--hasil-akhirnya)
-2. [Tutorial dari nol (tanpa terminal)](#2-tutorial-dari-nol-untuk-pemula)
+2. [Tutorial dari nol (tanpa terminal)](#2-tutorial-dari-nol-tanpa-terminal)
 3. [Memilih gaya video](#3-memilih-gaya-video)
 4. [Alur 7 langkah](#4-alur-7-langkah)
-5. [Render sendiri](#5-render-sendiri)
-6. [Masalah umum](#6-masalah-umum)
-7. [Istilah singkat](#7-istilah-singkat)
-8. [Lisensi](#8-lisensi)
-9. [Terima kasih](#9-terima-kasih)
+5. [Motion agar video lebih hidup](#5-motion-agar-video-lebih-hidup)
+6. [Render sendiri](#6-render-sendiri)
+7. [Masalah umum](#7-masalah-umum)
+8. [Istilah singkat](#8-istilah-singkat)
+9. [Lisensi](#9-lisensi)
+10. [Terima kasih](#10-terima-kasih)
 
 ## 1. Apa ini & hasil akhirnya
 
@@ -70,7 +71,7 @@ Ada dua cara:
 - **Belum punya naskah:** ketik
   > Mulai video baru tentang <topik Anda>
 
-Lalu isi **gaya unik pribadi** Anda (warna, font, tokoh). Boleh mulai dari salah satu [gaya siap pakai](#3-memilih-gaya-video),
+Lalu isi **gaya unik pribadi** Anda (warna, font, tokoh, gerak). Boleh mulai dari salah satu [gaya siap pakai](#3-memilih-gaya-video),
 misalnya: `Saya pilih gaya marker-paper, ganti warna utamanya jadi hijau`.
 Simpan file gaya Anda (`karakteristik.md`) agar bisa dipakai lagi di video berikutnya.
 
@@ -139,23 +140,38 @@ Cukup bilang ke agen, misalnya: `Saya pilih gaya marker-paper`.
 | # | Langkah | Yang dikerjakan agen | Yang dikerjakan Anda |
 |---|---------|----------------------|----------------------|
 | 1 | Naskah | Menulis naskah dari topik | Memberi topik, menyetujui |
-| 2 | Gaya saya | Menyiapkan `karakteristik.md` | Mengisi warna, font, tokoh sendiri |
+| 2 | Gaya saya | Menyiapkan `karakteristik.md` | Mengisi warna, font, tokoh, dan gerak sendiri |
 | 3 | Review naskah | Memeriksa panjang & klaim | Menyetujui perbaikan |
 | 4 | Suara | Transkripsi Whisper | Merekam voice over, mengoreksi nama yang salah dengar |
-| 5 | Produksi | Rencana adegan + kode Remotion | Menyetujui rencana |
+| 5 | Produksi | Rencana adegan, motion, dan kode Remotion | Menyetujui rencana |
 | 6 | Review & render | Memperbaiki sesuai catatan | **Melihat di Studio & render** (sendiri, atau izinkan agen dengan peringatan token) |
 | 7 | Penutup | Ucapan selamat | Menyimpan `karakteristik.md` |
 
 Pada langkah 4, simpan rekaman Anda sebagai `proyek/<nama>/vo.mp3`.
 File kerja tiap video ada di `proyek/<nama>/`. Folder `contoh/` hanya contoh, jangan diubah.
 
-## 5. Render sendiri
+## 5. Motion agar video lebih hidup
+
+Skill pendukung [motion-graphics](skills/motion-graphics/SKILL.md) membantu agen membuat gerak yang menjelaskan isi narasi,
+bukan sekadar teks yang muncul dan hilang. Agen memakainya otomatis di langkah 5 (Produksi), jadi **tidak ada yang perlu Anda pasang**.
+
+| Kemampuan | Contoh permintaan |
+|-----------|-------------------|
+| Kamera yang bergerak di satu dunia yang menyambung | *"Buat adegan 2 memakai kamera yang mengikuti prosesnya"* |
+| Gerak yang cocok dengan cerita (proses, perbandingan, satu aksi hasil besar) | *"Tunjukkan beda cara lama dan cara baru"* |
+| Adegan terminal yang diketik huruf demi huruf | *"Tampilkan perintahnya di terminal"* |
+| Sorotan stabilo pada artikel atau dokumen | *"Sorot kalimat penting di artikel ini"* |
+
+Video yang sudah jadi juga bisa diperbaiki, misalnya: *"Detik 8 sampai 14 terasa kaku, perbaiki pakai skill motion-graphics"*.
+Warna, font, tokoh, serta tempo geraknya mengikuti `karakteristik.md` Anda. File dari video lama tetap bisa dipakai.
+
+## 6. Render sendiri
 
 Secara default render dilakukan **Anda** (hemat token). Agen hanya merender kalau Anda mengizinkan, dan akan memberi peringatan boros token dulu.
 Kalau mau menjalankannya sendiri, dari folder `remotion/`:
 
 ```
-npm run siapkan -- <nama>    # salin vo.mp3 ke Studio
+npm run siapkan -- <nama>    # salin suara, aset, dan audio ke Studio
 npm run studio               # lihat & cek di browser
 npm run render -- <nama>     # hasil: proyek/<nama>/out/<nama>.mp4
 ```
@@ -163,7 +179,7 @@ npm run render -- <nama>     # hasil: proyek/<nama>/out/<nama>.mp4
 `<nama>` adalah nama video (huruf kecil, pakai tanda hubung), misalnya `hemat-listrik`.
 Render bisa makan beberapa menit; tunggu sampai terminal kembali menampilkan baris perintah.
 
-## 6. Masalah umum
+## 7. Masalah umum
 
 1. **`node`/`ffmpeg`/`git` tidak dikenali** — minta agen: "Periksa dan pasang alat yang kurang". Kalau manual, pasang ulang lalu tutup dan buka lagi terminalnya.
 2. **`pip` tidak dikenali** — pakai `python -m pip install faster-whisper` (Mac: `python3 -m pip ...`).
@@ -172,9 +188,10 @@ Render bisa makan beberapa menit; tunggu sampai terminal kembali menampilkan bar
 5. **Warna video pucat/aneh (yuvj420p)** — skrip render sudah memaksa `yuv420p`. Untuk file lama: `ffmpeg -i in.mp4 -pix_fmt yuv420p -c:v libx264 -c:a copy out.mp4`.
 6. **Suara pecah / terlalu keras** — turunkan `volume` pada `<Audio>`, mis. `volume={0.8}`.
 7. **Caption terpotong** — cek batas Y di `karakteristik.md` (default 1500) dan maksimal 2 baris.
-8. **Studio tidak terbuka** — buka sendiri alamat yang tertulis di terminal, biasanya http://localhost:3000.
+8. **Gerak terasa kaku atau membosankan** — sebutkan detiknya ke agen dan minta perbaikan dengan skill `motion-graphics`.
+9. **Studio tidak terbuka** — buka sendiri alamat yang tertulis di terminal, biasanya http://localhost:3000.
 
-## 7. Istilah singkat
+## 8. Istilah singkat
 
 - **Clone:** mengunduh salinan repo dari GitHub ke komputer Anda.
 - **Repo:** folder proyek yang disimpan di GitHub.
@@ -182,9 +199,10 @@ Render bisa makan beberapa menit; tunggu sampai terminal kembali menampilkan bar
 - **Remotion:** alat pembuat video dari kode.
 - **Render:** proses mengubah kode menjadi file `.mp4`.
 - **VO (voice over):** rekaman suara narasi Anda.
+- **Motion:** gerak gambar, teks, dan kamera di dalam video.
 - **Skill:** panduan tertulis yang diikuti agen di tiap langkah.
 
-## 8. Lisensi
+## 9. Lisensi
 
 Kode repo ini: MIT. **Remotion** gratis untuk perorangan dan tim kecil; perusahaan besar perlu lisensi Remotion,
 lihat https://www.remotion.dev/license.
@@ -192,7 +210,11 @@ lihat https://www.remotion.dev/license.
 Folder `gaya/` diadaptasi dari [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) oleh Lemomo (LemoLab),
 lisensi CC BY-NC 4.0 (non-komersial). Perubahan: diringkas dan diterjemahkan. Detail di `gaya/README.md`.
 
-## 9. Terima kasih
+Skill `skills/motion-graphics/` diadaptasi dari [remotion-motion-graphics-skill](https://github.com/Liamrjohnston/remotion-motion-graphics-skill)
+oleh Promptible (Liam Johnston), lisensi MIT. Perubahan: diringkas, diterjemahkan, dan disesuaikan dengan aturan repo ini;
+logo dan video contohnya tidak disertakan.
+
+## 10. Terima kasih
 
 Terima kasih kepada Tegar (github.com/tegarokta10), author repo ini. 🙏
 Kalau repo ini membantu, beri ⭐ di GitHub.

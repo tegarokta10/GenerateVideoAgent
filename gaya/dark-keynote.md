@@ -39,6 +39,11 @@ Film produk ala presentasi peluncuran untuk **software**. Tokohnya antarmuka (ku
 - Warna "masalah" (merah) hanya ada selama masalah ada, tidak kembali setelah titik balik
 - Gerak: semua menempel grid dan mendarat di ketukan, tanpa grain
 
+## Gerak
+- Tempo: sedang
+- Kamera: halus
+- Cara elemen masuk: mendarat tepat di grid pada ketukan
+
 ## Larangan
 - Tanpa logo/brand/tokoh pihak lain
 - Tanpa tombol jendela atau menu bar sistem operasi tertentu

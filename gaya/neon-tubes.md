@@ -39,6 +39,11 @@ Kata dan tokoh adalah **tabung kaca neon** di papan, di jalan malam yang basah. 
 - Setiap tokoh punya warna sendiri yang tetap; tabung yang mau mati memucat dulu
 - Tidak ada yang lebih terang dari inti tabung
 
+## Gerak
+- Tempo: tenang
+- Kamera: halus
+- Cara elemen masuk: tabung menyala dan berkedip satu per satu
+
 ## Larangan
 - Tanpa logo/brand/tokoh pihak lain, tanpa tulisan merek nyata di papan
 - Jangan hanya garis glow di atas hitam polos: tetap beri papan, tiang, dan jalan basah

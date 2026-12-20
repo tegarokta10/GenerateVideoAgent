@@ -32,6 +32,11 @@
 - Tipe: ______ (contoh: 3D isometrik, 2D halus, piksel)
 - Suasana: ______
 
+## Gerak
+- Tempo: sedang (pilihan: tenang / sedang / cepat)
+- Kamera: halus (pilihan: diam / halus / aktif)
+- Cara elemen masuk: ______ (contoh: digambar, mendarat, meluncur)
+
 ## Larangan
 - Tanpa logo/brand/tokoh pihak lain
 - ______

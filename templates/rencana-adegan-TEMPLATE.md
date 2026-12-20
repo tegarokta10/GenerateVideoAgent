@@ -2,6 +2,6 @@
 
 Sumber waktu: `vo-transkrip.json` (cap waktu per kata).
 
-| Detik | Kata pemicu | Animasi | Teks layar |
-|-------|-------------|---------|------------|
-| 0.0 | | | |
+| Detik | Kata pemicu | Animasi | Kamera & gerak | Teks layar |
+|-------|-------------|---------|----------------|------------|
+| 0.0 | | | | |

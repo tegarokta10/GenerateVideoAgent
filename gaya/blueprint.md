@@ -39,6 +39,11 @@ Seluruh video terjadi di **satu lembar kertas cetak biru**. Kamera bergerak di a
 - Warna hanya biru dan putih; satu-satunya warna lain adalah stempel merah
 - Gerak: digambar mengikuti garis, potong keras di ketukan, tanpa dissolve
 
+## Gerak
+- Tempo: sedang
+- Kamera: aktif, menyusuri lembar gambar
+- Cara elemen masuk: digambar mengikuti garis
+
 ## Larangan
 - Tanpa logo/brand/tokoh pihak lain
 - Tanpa paten atau tanda tangan nyata

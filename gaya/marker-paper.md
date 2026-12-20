@@ -39,6 +39,11 @@ Layar adalah selembar kertas putih. Satu spidol tebal menulis dan menggambar. **
 - Ganti lembar dengan dorongan lewat bentuk yang digambar atau kertas dikelupas
 - Tanpa bayangan, vignette, grain, atau isi abu-abu/kuning
 
+## Gerak
+- Tempo: sedang
+- Kamera: halus; ganti lembar dengan dorongan atau kertas dikelupas
+- Cara elemen masuk: ditulis bertahap, bukan fade
+
 ## Larangan
 - Tanpa logo/brand/tokoh pihak lain
 - Tanpa tangan atau pena terlihat di layar

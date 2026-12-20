@@ -16,6 +16,10 @@ Semua dokumen memakai Bahasa Indonesia sederhana. Bicaralah dengan pengguna dala
 3. **Setiap tahap berhenti dan menunggu persetujuan pengguna** sebelum lanjut ke tahap berikutnya.
 4. **Jangan pakai logo, tokoh, atau brand milik pihak lain.** Pakai tokoh dan bentuk orisinal.
 5. Folder `contoh/` hanya contoh. Jangan diubah. Kerja pengguna ada di `proyek/<nama-video>/`.
+6. **Privasi & hak pakai.** Buramkan nama/foto akun orang lain dan potong email/akun/API key di tangkapan layar.
+   Footage, musik, atau gambar pihak ketiga hanya dengan lisensi jelas; CC BY wajib dikreditkan di layar dan di deskripsi.
+   Jangan membuat tangkapan layar palsu.
+7. **Rekaman suara yang menang.** Kalau VO berbeda dari naskah, perbarui naskah dan visual mengikuti rekaman (lihat `04-suara` bagian D).
 
 ## ALUR 7 LANGKAH
 
@@ -32,9 +36,12 @@ Jalankan berurutan. Kalau pengguna berkata "Mulai video baru tentang <topik>", m
 | 6 | `06-review-render` | `catatan-review.md` + perbaikan | **Pengguna render sendiri** (atau izinkan agen, dengan peringatan token) |
 | 7 | `07-penutup` | Ucapan selamat & terima kasih | - |
 
+**Skill pendukung:** `motion-graphics` (kamera, gerak, adegan terminal, sorotan artikel). Bukan langkah tersendiri; dipakai di langkah 5
+dan saat memperbaiki gerak di langkah 6. Kalau bentrok, aturan di file ini dan `karakteristik.md` yang menang.
+
 ## STRUKTUR
 
-- `skills/` — 7 skill (SKILL.md per folder)
+- `skills/` — 7 skill langkah + 1 skill pendukung `motion-graphics` (SKILL.md per folder)
 - `templates/` — template naskah, karakteristik, rencana adegan, catatan review
 - `contoh/` — contoh gaya & naskah (jangan diubah)
 - `gaya/` — 5 gaya siap pakai (blueprint, dark-keynote, marker-paper, chalkboard, neon-tubes), titik awal `karakteristik.md`

@@ -39,6 +39,11 @@ Papan tulis hijau yang baru dihapus bersih. Tulisan tumbuh seperti ditulis tanga
 - Tanpa glow, gradasi, atau debu mengambang. Hapus secukupnya, sekali per video sudah cukup.
 - Satu pertanyaan per papan, kamera menghadap lurus
 
+## Gerak
+- Tempo: tenang
+- Kamera: halus
+- Cara elemen masuk: digores kapur bertahap
+
 ## Larangan
 - Tanpa logo/brand/tokoh pihak lain
 - Papan tidak boleh ramai: hanya kata kunci, penjelasan lewat suara
