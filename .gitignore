@@ -7,3 +7,9 @@ out/
 remotion/public/*/
 !remotion/public/.gitkeep
 TegarVideo/
+
+# Proyek video pribadi (hanya contoh bawaan yang ikut ke GitHub)
+proyek/*
+!proyek/.gitkeep
+remotion/src/videos/*
+!remotion/src/videos/contoh/
