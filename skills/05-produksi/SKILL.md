@@ -28,7 +28,7 @@ Setelah disetujui:
    Pakai `<Audio src={staticFile("<nama>/audio/<file>")} volume={0.15} />` (musik latar ≤ 0.2).
    Ingatkan pengguna menaruh isi `kredit-audio.md` di deskripsi video (wajib untuk lisensi CC BY). Pakai `--tanpa-atribusi` kalau ingin CC0 saja.
 5. Pakai komponen siap pakai: `<Caption>`, `<ProgressBar>`, `<LabelPill>`, `<WindowMock>`.
-6. Daftarkan di `remotion/src/Root.tsx`: tambah `<Composition id="<nama>" ... durationInFrames={Math.ceil(durasi * 30)} fps={30} width={1080} height={1920} />`.
+6. Daftarkan video di `remotion/src/videos/<nama>/daftar.tsx` (salin pola `videos/contoh/daftar.tsx`; ID = `<nama>`, durasi dari transkrip). `Root.tsx` menemukannya otomatis; **jangan mengubah `Root.tsx`**.
 7. Jangan memakai logo/tokoh/brand pihak lain.
 
 ## C. Aturan tata letak & aset (dari pengalaman produksi)
