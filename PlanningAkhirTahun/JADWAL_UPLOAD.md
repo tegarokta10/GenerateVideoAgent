@@ -5,7 +5,7 @@ Jam yang dipakai adalah perkiraan umum (malam hari, WIB). Kalau Insights IG/TikT
 
 | # | Hari, tanggal | Jam (WIB) | Video | Siap render paling lambat | Alasan urutan |
 |---|---|---|---|---|---|
-| 1 | Jumat 25 Des | 19.00 | Coyote Time (game dev, spidol) | Kamis 24 Des malam | Paling cepat diproduksi, membuka minggu |
+| 1 | **Sabtu 26 Des** | 19.00 | Coyote Time v3 (kenapa belajar di zaman AI) | Jumat 25 Des malam | Digeser dari Jumat atas permintaan pengguna |
 | 2 | Minggu 27 Des | 19.00 | Delta Time (game dev, blueprint) | Sabtu 26 Des | Jeda 1 hari dari video game dev pertama |
 | 3 | Senin 28 Des | 19.00 | NPC Minta Cuti (3D cerita) | Minggu 27 Des | Tema cuti akhir tahun, pas di minggu libur |
 | 4 | Rabu 30 Des | 20.00 | Video musik (lagu pop slow tren) | Selasa 29 Des | Suasana reflektif menjelang tutup tahun |
