@@ -11,27 +11,28 @@
 ## Blok 1 — Instruksi gaya
 ```
 Bacakan dalam Bahasa Indonesia santai, seperti kreator yang menjelaskan ke teman.
-Kalimat pertama bernada penasaran dan sedikit heran. Tempo sedang agak cepat.
-Beri jeda pendek di setiap baris baru, dan jeda sedikit lebih panjang sebelum "Namanya coyote time".
-Ucapkan "coyote time" dan "Celeste" dengan lafal bahasa Inggris.
+Kalimat pertama bernada santai menantang, kalimat kedua bernada heran. Tempo sedang agak cepat.
+Beri jeda pendek di setiap baris baru, jeda sedikit lebih panjang sebelum "Namanya coyote time" dan sebelum "Ada studi Anthropic".
+Ucapkan "coyote time" dan "Anthropic" dengan lafal bahasa Inggris. Baca "AI" sebagai "e-ai".
 Akhiri dengan nada ramah yang mengajak.
 ```
 
 ## Blok 2 — Teks
 ```
-Kamu pernah lompat padahal kaki sudah lewat tepi?
-Anehnya, tetap berhasil.
-Itu bukan keberuntungan.
+AI sekarang bisa bikin game dalam hitungan menit.
+Terus, buat apa aku belajar hal sekecil ini?
 Namanya coyote time.
-Saat kaki lepas dari tepi, game tidak langsung bilang jatuh.
-Ada jeda sangat singkat, hanya sekejap mata.
-Selama jeda itu, tombol lompat masih diterima.
-Kenapa perlu?
-Jari kita selalu sedikit telat dari yang mata lihat.
-Tanpa jeda ini, lompatan terasa curang.
-Celeste memakai trik ini, plus satu trik lagi.
-Tekan lompat sedikit sebelum mendarat, tetap dihitung.
-Tapi jangan kepanjangan, nanti karakternya bisa jalan di udara.
-Game yang terasa adil ternyata diam-diam membantumu.
-Trik rahasia apa lagi yang mau kamu tahu?
+Kaki sudah lewat tepi, tapi kamu masih bisa lompat sekejap.
+Tanpa ini, lompatan terasa curang.
+Pemain tak tahu namanya, tapi langsung merasakannya.
+AI memang bisa menulis kodenya.
+Tapi AI tidak memegang stiknya.
+Yang merasa ada yang aneh, tetap kamu.
+Ada studi Anthropic soal ini.
+Yang cuma menyuruh AI, paling sedikit paham kodenya.
+Yang terus bertanya "kenapa", tetap paham.
+Memang, belajar lebih lambat daripada sekadar menyuruh.
+Tapi karena tahu namanya, aku bisa minta dengan tepat.
+Tambahkan coyote time.
+Trik kecil apa lagi yang bikin game terasa enak?
 ```
