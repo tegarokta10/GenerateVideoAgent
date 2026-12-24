@@ -1,7 +1,7 @@
 # PROGRESS — Plan Video Akhir Tahun
 
 Plan: `PLAN_5_VIDEO.md` (menggantikan Tahap 1–2 di `PLAN_VIDEO.md`). Jadwal kerja: `JADWAL_2_HARI (1).md`, `TUGAS_SAYA_2_HARI.md` (masih versi "10 episode", perlu disesuaikan). Jadwal upload: `JADWAL_UPLOAD.md`.
-Terakhir diperbarui: Rabu 23 Des 2026 malam. Pengguna kembali **Kamis 24 Des siang**.
+Terakhir diperbarui: Kamis 24 Des 2026 malam. Pengguna kembali **Jumat 25 Des pagi**.
 
 | Tahap | Status | Catatan |
 |---|---|---|
@@ -23,17 +23,8 @@ Terakhir diperbarui: Rabu 23 Des 2026 malam. Pengguna kembali **Kamis 24 Des sia
 
 Semua folder sudah punya `plan.md` + `SUMBER-ASET.md` + `aset/`. Game dev sudah punya `naskah.md`, `karakteristik.md` (disetujui), `vo-template.md` (Gemini 3.1 Flash TTS, suara Umbriel).
 
-## LANJUTKAN BESOK (urut)
-1. Tanyakan: **8 usulan perbaikan naskah game dev** diterapkan semua? Ringkasnya:
-   coyote — (1) tambah kendala jujur "Tapi jangan kepanjangan, nanti karakternya bisa jalan di udara." (2) "beberapa frame" → "sekejap mata"
-   (3) "Jari kita selalu sedikit telat dari yang mata lihat." (4) "plus kebalikannya" → "plus satu trik lagi" + "Tekan lompat sedikit sebelum mendarat, tetap dihitung." (5) hook: tebing sudah tergambar sejak frame 1.
-   delta — (6) tambah "Tapi delta time tidak menambah FPS. Di PC lemah, game tetap patah-patah." (7) "Kerusakannya ikut FPS. Akhirnya diperbaiki lewat patch." (8) "Game menggambar ulang layar berkali-kali tiap detik." + "Tiap gambar disebut frame. Jumlahnya per detik: FPS."
-   Terapkan ke `naskah.md` **dan** `vo-template.md`.
-2. Langkah 4: pengguna membuat VO coyote time **paling lambat Kamis siang** (upload Jumat). Ubah wav → `vo.mp3`, transkripsi.
-3. Langkah 5 coyote time → lalu delta time.
-4. Mulai naskah **Hitung Mundur Ngelag** (`cartoon-3d-short`, naskah di `TegarVideo/Ceritasukasuka/`).
-5. **INGATKAN:** pengguna punya referensi baru untuk video musik → minta file ke `proyek/musik-tren-akhir-tahun/referensi/` + pilih lagu.
-6. Sesuaikan `TUGAS_SAYA_2_HARI.md` dengan 5 video.
+## LANJUTKAN BESOK
+Rencana lengkap Jumat 25 Des: **`PlanningAkhirTahun/BESOK-JUMAT-25-DES.md`** (baca ini dulu di awal sesi).
 
 ## Alat
 - rea-video terpasang di `C:\Users\Tegar\tools\rea-video\.venv\Scripts\rea-video.exe` (bahasa en), skill di `~/.claude/skills/rea-video`.
