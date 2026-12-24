@@ -43,30 +43,37 @@ Video berikut dibuat Tegar dengan alur di repo ini. Yang tampil hanya cuplikan p
 
 <table>
   <tr>
-    <td align="center" width="20%">
+    <td align="center" width="33%">
       <img src="docs/contoh-video/bullet-pooling.gif" alt="Cuplikan video Bullet Pooling" width="100%"><br>
       <b>Bullet Pooling</b><br>
       <sub>Penjelasan teknik game, gaya pixel</sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="33%">
       <img src="docs/contoh-video/gta-tidak-pernah-rilis.gif" alt="Cuplikan video Kalau GTA Tidak Pernah Ada" width="100%"><br>
       <b>Kalau GTA Tidak Pernah Ada</b><br>
       <sub>Cerita dan fakta dengan tokoh chibi</sub>
     </td>
-    <td align="center" width="20%">
+    <td align="center" width="33%">
+      <img src="docs/contoh-video/rapat-gta-7.gif" alt="Cuplikan video Rapat GTA 7" width="100%"><br>
+      <b>Rapat Darurat: GTA 7 Ada Nggak?</b><br>
+      <sub>Cerita suka-suka 3D, logat Suroboyoan</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
       <img src="docs/contoh-video/cute-gangsta.gif" alt="Cuplikan video Cute × Gangsta" width="100%"><br>
       <b>Cute × Gangsta</b><br>
       <sub>Video lirik, tipografi bergerak</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="docs/contoh-video/negoro-angin.gif" alt="Cuplikan video Negoro Angin" width="100%"><br>
-      <b>Negoro Angin</b><br>
-      <sub>Video lirik bergaya kode</sub>
+    <td align="center" width="33%">
+      <img src="docs/contoh-video/before-the-mask.gif" alt="Cuplikan video Before the Mask" width="100%"><br>
+      <b>Before the Mask</b><br>
+      <sub>Video lirik bercerita (fan-made)</sub>
     </td>
-    <td align="center" width="20%">
-      <img src="docs/contoh-video/negoro-angin-2.gif" alt="Cuplikan video Negoro Angin 2" width="100%"><br>
-      <b>Negoro Angin 2</b><br>
-      <sub>Video lirik bergaya kode</sub>
+    <td align="center" width="33%">
+      <img src="docs/contoh-video/the-end-of-the-world.gif" alt="Cuplikan video The End of the World" width="100%"><br>
+      <b>The End of the World</b><br>
+      <sub>Lagu jadi cerita lewat kartu</sub>
     </td>
   </tr>
 </table>
