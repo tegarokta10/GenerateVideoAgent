@@ -21,14 +21,20 @@ Akhiri dengan nada ramah yang mengajak.
 PC temanmu dua kali lebih kencang.
 Kenapa karakternya tidak lari dua kali lebih cepat?
 Jawabannya: delta time.
-Game menggambar layar berkali-kali tiap detik. Itulah FPS.
+Game menggambar ulang layar berkali-kali tiap detik.
+Tiap gambar disebut frame.
+Jumlahnya per detik: FPS.
 Misalnya, tiap frame karakter maju lima langkah.
 Di 120 FPS, ia maju dua kali lebih jauh.
 Ini pernah terjadi sungguhan.
 Di Dark Souls 2 versi 60 FPS, senjata lebih cepat rusak.
-Daya tahannya terikat FPS, lalu diperbaiki lewat patch.
+Kerusakannya ikut FPS.
+Akhirnya diperbaiki lewat patch.
 Solusinya: gerakan dikali waktu antar-frame.
-Frame cepat, langkah kecil. Frame lambat, langkah besar.
+Frame cepat, langkah kecil.
+Frame lambat, langkah besar.
 Hasilnya, satu detik tetap sama jauh.
+Tapi delta time tidak menambah FPS.
+Di PC lemah, game tetap patah-patah.
 Kamu main di berapa FPS?
 ```

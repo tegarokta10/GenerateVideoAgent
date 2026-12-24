@@ -13,8 +13,9 @@ Terakhir diperbarui: Rabu 23 Des 2026 malam. Pengguna kembali **Kamis 24 Des sia
 ## Status per video (alur 7 langkah)
 | Video | Upload | Posisi |
 |---|---|---|
-| gamedev-coyote-time | Jum 25 Des 19.00 | Langkah 3: **8 usulan perbaikan naskah menunggu jawaban** (no. 1–5) |
-| gamedev-delta-time | Min 27 Des 19.00 | Langkah 3: sama (no. 6–8) |
+| gamedev-coyote-time | Jum 25 Des 19.00 (atau Sab 26) | Langkah 3 SELESAI (5 perbaikan diterapkan, ±39–42 dtk). **Langkah 4: pengguna buat VO** dari `vo-template.md` |
+| gamedev-delta-time | Min 27 Des 19.00 | Langkah 3 SELESAI (3 perbaikan, ±42–46 dtk). Langkah 4: VO |
+| doom-end-of-the-world (versi penuh 2:47) | segera (pengguna lupa upload) | Kode lengkap 25 adegan. **Tinggal render oleh pengguna** + `caption-posting.md` sudah dibuat |
 | cerita-tahun-baru-ngelag | **Kam 31 Des 17.00 (tidak bisa digeser)** | Plan narasi saja; kerjakan **sebelum** NPC cuti |
 | cerita-npc-minta-cuti | Sen 28 Des (boleh mundur 2 Jan) | Plan narasi saja |
 | musik-tren-akhir-tahun | Rab 30 Des | Menunggu referensi baru + pilihan lagu |

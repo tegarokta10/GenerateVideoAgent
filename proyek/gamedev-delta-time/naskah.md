@@ -10,13 +10,14 @@
 |-------|-------|--------|--------|
 | 0–6 | HOOK | PC temanmu dua kali lebih kencang. Kenapa karakternya tidak lari dua kali lebih cepat? | Dua monitor sketsa: "60 FPS" dan "120 FPS". Dua Tegar sketsa lari berdampingan **sama cepat** → tanda "!?" |
 | 6–9 | JUDUL | Jawabannya: delta time. | Simbol besar **Δt** digambar garis teknik, panah anotasi menunjuk "waktu antar-frame" |
-| 9–15 | LANGKAH 1 | Game menggambar layar berkali-kali tiap detik. Itulah FPS. | Lembar-lembar frame terbuka seperti buku gambar bergerak → penghitung naik 1…60 |
-| 15–22 | MASALAH | Misalnya, tiap frame karakter maju lima langkah. Di 120 FPS, ia maju dua kali lebih jauh. | Penggaris ukur di bawah: Tegar 120 FPS melesat **dua kali lebih jauh** lalu keluar dari kertas |
-| 22–31 | KENDALA | Ini pernah terjadi sungguhan. Di Dark Souls 2 versi 60 FPS, senjata lebih cepat rusak. Daya tahannya terikat FPS, lalu diperbaiki lewat patch. | Pedang sketsa di dua kolom: sisi 60 FPS retak lebih cepat dari sisi 30 FPS → stempel "PATCH" menghantam kertas |
-| 31–38 | HASIL | Solusinya: gerakan dikali waktu antar-frame. Frame cepat, langkah kecil. Frame lambat, langkah besar. | Rumus terbentuk: **jarak = kecepatan × Δt** → langkah Tegar 120 FPS mengecil, langkah 60 FPS membesar |
-| 38–42 | AJAKAN | Hasilnya, satu detik tetap sama jauh. Kamu main di berapa FPS? | Dua garis ukur sejajar, panjangnya sama, cap ✓ → kotak komentar blueprint: "Tulis di komentar ↓" |
+| 9–16 | LANGKAH 1 | Game menggambar ulang layar berkali-kali tiap detik. Tiap gambar disebut frame. Jumlahnya per detik: FPS. | Lembar-lembar frame terbuka seperti buku gambar bergerak → satu lembar diberi label "frame" → penghitung naik 1…60 |
+| 16–23 | MASALAH | Misalnya, tiap frame karakter maju lima langkah. Di 120 FPS, ia maju dua kali lebih jauh. | Penggaris ukur di bawah: Tegar 120 FPS melesat **dua kali lebih jauh** lalu keluar dari kertas |
+| 23–32 | CONTOH NYATA | Ini pernah terjadi sungguhan. Di Dark Souls 2 versi 60 FPS, senjata lebih cepat rusak. Kerusakannya ikut FPS. Akhirnya diperbaiki lewat patch. | Pedang sketsa di dua kolom: sisi 60 FPS retak lebih cepat dari sisi 30 FPS → stempel "PATCH" menghantam kertas |
+| 32–40 | HASIL | Solusinya: gerakan dikali waktu antar-frame. Frame cepat, langkah kecil. Frame lambat, langkah besar. Hasilnya, satu detik tetap sama jauh. | Rumus terbentuk: **jarak = kecepatan × Δt** → langkah Tegar 120 FPS mengecil, langkah 60 FPS membesar → dua garis ukur sama panjang ✓ |
+| 40–44 | KENDALA | Tapi delta time tidak menambah FPS. Di PC lemah, game tetap patah-patah. | Monitor ketiga "15 FPS": Tegar tetap sampai tepat waktu, tapi geraknya **putus-putus** (sedikit pose, jarak antar-pose besar) |
+| 44–46 | AJAKAN | Kamu main di berapa FPS? | Kotak komentar blueprint: "Tulis di komentar ↓" |
 
-Jumlah kata narasi: ±100. Setiap kalimat ≤ 64 karakter.
+Jumlah kata narasi: ±106. (v2: 5 perbaikan review langkah 3 diterapkan) Setiap kalimat ≤ 64 karakter.
 
 ## Sumber fakta
 | Klaim | Sumber |
