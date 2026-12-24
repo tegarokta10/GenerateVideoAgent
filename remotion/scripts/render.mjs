@@ -26,6 +26,7 @@ spawnSync("node", ["scripts/siapkan.mjs", nama], { cwd: akarRemotion, stdio: "in
 const kode = jalan([
   "remotion", "render", "src/index.ts", nama, `"${keluar}"`,
   "--codec=h264", "--pixel-format=yuv420p",
+  "--gl=angle", "--concurrency=2", "--timeout=120000",
 ]);
 if (kode === 0) console.log(`\nSelesai: ${keluar}`);
 process.exit(kode);

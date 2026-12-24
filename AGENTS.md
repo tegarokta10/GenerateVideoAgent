@@ -39,12 +39,45 @@ Jalankan berurutan. Kalau pengguna berkata "Mulai video baru tentang <topik>", m
 **Skill pendukung:** `motion-graphics` (kamera, gerak, adegan terminal, sorotan artikel). Bukan langkah tersendiri; dipakai di langkah 5
 dan saat memperbaiki gerak di langkah 6. Kalau bentrok, aturan di file ini dan `karakteristik.md` yang menang.
 
+**Skill gaya lirik:** `lirik-kartu-cerita`. Pakai sejak langkah 1 kalau pengguna ingin video lirik/musik yang bercerita; lagunya menggantikan VO.
+
+**Skill kartun 3D:** `cartoon-3d-short` (tokoh 2D chibi di dunia 3D, three.js + Remotion). Pakai sejak langkah 1 kalau pengguna
+minta "video 3D kartun" / "cerita suka-suka". Skill ini berbahasa Inggris; **aturan di bawah ini menang** atas aturan skill.
+
+### ATURAN VIDEO 3D KARTUN
+
+1. **Bahasa Indonesia** santai di VO, caption, dan teks layar. Logat lokal boleh sesuai tempat cerita (mis. Suroboyoan: "Rek", "Cak", "ae").
+2. **Durasi di bawah 60 detik** (target 45–55 dtk, ±2,3 kata/dtk, ±100–125 kata).
+3. **Kocak dan padat:** hook ≤ 3 dtk; ada gag atau kejadian baru tiap 3–5 dtk; nada deadpan (yang lucu kejadiannya, bukan narasinya);
+   ditutup punchline yang bisa *loop* ke awal. Ajakan komentar cukup teks di layar, tanpa VO.
+4. **Cerita boleh absurd** (tidak masuk akal tapi menghibur). Aturan skill "lelucon harus fakta" tidak wajib,
+   tapi **fakta yang diucapkan tetap harus benar** dan masuk tabel "Sumber fakta" di naskah.
+5. **Tokoh selalu orisinal.** Tokoh game/film/brand pihak lain hanya disindir lewat ciri (mis. "si gepeng dari seri 1"), bukan ditiru.
+   Nama game boleh diucapkan, tanpa logo. **Usaha nyata** (kafe, warkop, toko) diganti **nama plesetan** buatan sendiri.
+6. **Gaya acuan:** video ref di `TegarVideo/Ceritasukasuka/` (dunia 3D cerah, tokoh chibi, pop "!?" di momen kaget).
+   Tokoh "aku" = Tegar (chibi, kemeja putih, dasi navy).
+7. **Format:** 1080×1920, 30 fps, caption di dalam video (sesuai KONVENSI). Ekspor 2K dan caption green-screen dari skill hanya kalau pengguna minta.
+8. **Lingkungan terasa nyata sejak awal** (dari riset skill: `skills/cartoon-3d-short/bible/environment.md`,
+   `references/reports/lighting.md`, `look_gap.md`). Daftar wajib di langkah 5:
+   - **Tekstur di setiap permukaan besar** (tembok, lantai, kayu, semen, aspal, seng): tidak ada bidang polos. Contoh siap pakai: `remotion/src/videos/rapat-gta-7/tekstur.ts`.
+   - **Tepi dibulatkan** (RoundedBoxGeometry) dan benda sedikit miring/tidak sempurna.
+   - **Cahaya:** IBL (`RoomEnvironment`, tanpa unduhan) + matahari berbayangan + hemisfer dengan pantulan lantai hangat; bayangan berwarna hangat, bukan abu-abu.
+   - **≥ 2 lampu hangat** di interior (lampu dinding/meja/bohlam) dan aksen kecil terang (lampu hias) untuk bloom.
+   - **Tokoh menapak:** bayangan kontak lembut (blob) di bawah kaki; wajah tetap terang di bawah bayangan.
+   - **Isi set padat:** interior ≥ 12 jenis benda, benda kecil di garis lantai-dinding (plint, kabel, sandal, pot).
+   - **Atmosfer bergerak:** debu/uap/partikel di area bercahaya; kabut jarak = warna cakrawala; langit biru jenuh di atas.
+   - **Post:** N8AO (gelap halus di sudut) → bloom → tone map NEUTRAL → sedikit saturasi & kontras → vignette.
+     Studio pakai mutu ringan, render akhir mutu penuh (`getRemotionEnvironment().isRendering`).
+   - **Render:** `remotion.config.ts` memakai `angle`, concurrency 2, timeout 120 dtk (tanpa ini render 3D gagal timeout).
+9. **Alur tetap 7 langkah** dan **aturan render tetap berlaku** (agen tidak merender tanpa izin). Naskah 3D disimpan di
+   `TegarVideo/Ceritasukasuka/Naskah<Judul>.md`; versi lama dipindah ke folder `arsip/` dengan akhiran `-vN-lama.md`, supaya hanya satu naskah final yang terlihat.
+
 ## STRUKTUR
 
-- `skills/` — 7 skill langkah + 1 skill pendukung `motion-graphics` (SKILL.md per folder)
+- `skills/` — 7 skill langkah + skill pendukung (`motion-graphics`, `lirik-kartu-cerita`, `cartoon-3d-short`, `captions`) (SKILL.md per folder)
 - `templates/` — template naskah, karakteristik, rencana adegan, catatan review
 - `contoh/` — contoh gaya & naskah (jangan diubah)
-- `gaya/` — 5 gaya siap pakai (blueprint, dark-keynote, marker-paper, chalkboard, neon-tubes), titik awal `karakteristik.md`
+- `gaya/` — 6 gaya siap pakai (blueprint, dark-keynote, marker-paper, chalkboard, neon-tubes, kata-jadi-wajah), titik awal `karakteristik.md`
 - `proyek/<nama>/` — file kerja satu video (naskah, karakteristik, vo.mp3, transkrip, out/)
 - `remotion/` — proyek Remotion (1080x1920, 30 fps, H.264)
 - `scripts/` — `transkripsi.py` (Whisper), `sinkron-skills.mjs` (salin skills ke `.claude/skills/`), `cari-audio.py` (cari & unduh musik/efek suara bebas lisensi dari Openverse)

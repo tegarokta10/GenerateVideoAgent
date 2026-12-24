@@ -2,6 +2,19 @@
 
 Template untuk membuat **video vertikal (1080x1920)** bersama AI agent, **tanpa perlu bisa coding**.
 
+## Terbaru (Desember 2026)
+
+| Apa | Isinya |
+|-----|--------|
+| 🎬 **Video kartun 3D** | Skill [`cartoon-3d-short`](skills/cartoon-3d-short/SKILL.md): tokoh chibi 2D di dunia 3D (three.js + Remotion), lengkap dengan tekstur, cahaya hangat, dan post-processing. Aturan khusus (Bahasa Indonesia, < 60 dtk, kocak) ada di `AGENTS.md`. |
+| 🎵 **Video lirik bercerita** | Skill [`lirik-kartu-cerita`](skills/lirik-kartu-cerita/SKILL.md): lagu ditafsirkan jadi cerita lewat kartu, simbol berulang, dan satu kalimat penutup. |
+| 🔤 **Gaya baru: Kata Jadi Wajah** | [`gaya/kata-jadi-wajah.md`](gaya/kata-jadi-wajah.md): ribuan kalimat menyusun potret, kamera zoom memperlihatkan kalimatnya, panel kode mengetik di bawahnya. |
+| 💬 **Caption green-screen** | Skill [`captions`](skills/captions/SKILL.md): caption terpisah (layar hijau / ProRes alfa) untuk diedit di After Effects. |
+| 🗣️ **Suara tokoh** | `scripts/suara-tokoh.py`: suara tiap tokoh lewat ElevenLabs (kunci di `.env`). Paket gratis = non-komersial + wajib kredit. |
+| 🔍 **Bedah video referensi** | Opsional, pakai alat luar [rea-video](https://github.com/JuneYaooo/rea-video) (offline, gratis). Minta agen: *"Install rea-video lalu bedah video ini: <file>"*. Hasilnya: tiap shot dibuat dengan apa, ketukan musik, dan cara membuat ulang di Remotion. |
+| ⚙️ **Render 3D lebih stabil** | `remotion.config.ts` & `npm run render` memakai GPU (`angle`), concurrency 2, timeout 120 dtk. |
+| 📁 **Contoh proyek ikut di repo** | Naskah, gaya, rencana adegan, dan kode video Tegar kini ikut diunggah sebagai contoh. Yang tidak ikut: video jadi, semua audio (lagu, VO), lirik lagu, foto orang lain, dan cuplikan milik pihak lain. |
+
 ## Daftar isi
 
 1. [Apa ini & hasil akhirnya](#1-apa-ini--hasil-akhirnya)
@@ -58,7 +71,7 @@ Video berikut dibuat Tegar dengan alur di repo ini. Yang tampil hanya cuplikan p
   </tr>
 </table>
 
-File proyek, musik, dan video lengkapnya tidak disertakan di repo ini.
+Naskah, gaya, rencana adegan, dan kode sebagian besar video ini ada di `proyek/` dan `remotion/src/videos/`. Video jadi, musik, suara, dan lirik lagu tidak disertakan.
 
 ## 2. Tutorial dari nol (tanpa terminal)
 
@@ -159,7 +172,7 @@ Agen menampilkan pilihan, Anda memilih, lalu file masuk ke `proyek/<nama>/audio/
 
 ## 3. Memilih gaya video
 
-Folder [gaya/](gaya/) berisi 5 gaya siap pakai. Pilih satu pada langkah 2, lalu ubah warna, font, dan tokohnya jadi milik Anda.
+Folder [gaya/](gaya/) berisi 6 gaya siap pakai. Pilih satu pada langkah 2, lalu ubah warna, font, dan tokohnya jadi milik Anda.
 
 | Gaya | Suasana | Cocok untuk |
 |------|---------|-------------|
@@ -168,8 +181,20 @@ Folder [gaya/](gaya/) berisi 5 gaya siap pakai. Pilih satu pada langkah 2, lalu 
 | [marker-paper](gaya/marker-paper.md) | Spidol tebal di kertas putih | Penjelasan langkah demi langkah |
 | [chalkboard](gaya/chalkboard.md) | Kapur di papan tulis hijau | Edukasi, tips singkat |
 | [neon-tubes](gaya/neon-tubes.md) | Papan neon di malam hari | Hiburan, kuliner, promosi |
+| [kata-jadi-wajah](gaya/kata-jadi-wajah.md) ✨ baru | Ribuan kalimat menyusun potret + panel kode | Video musik, ucapan maaf / terima kasih |
 
 Cukup bilang ke agen, misalnya: `Saya pilih gaya marker-paper`.
+
+### Gaya lain lewat skill
+
+| Gaya | Cara memulai | Contoh di repo |
+|------|--------------|----------------|
+| **Cerita suka-suka 3D** (chibi di dunia 3D, logat lokal, kocak) | *"Buat video 3D kartun tentang <cerita>"* | `proyek/rapat-gta-7/`, `TegarVideo/Ceritasukasuka/karakteristik.md` |
+| **Lirik kartu cerita** (lagu jadi cerita, tanpa VO) | *"Buat video lirik bercerita untuk lagu ini"* | `proyek/doom-end-of-the-world/`, `proyek/lyric-world-in-the-end/` |
+| **Pixel RPG** (HUD game, kotak dialog) | *"Pakai gaya pixel RPG seperti bullet-pooling"* | `proyek/bullet-pooling/` |
+
+Gaya siap pakai juga bisa diubah jadi milik Anda. Contoh: `proyek/gamedev-coyote-time/` (marker-paper dengan ungu Tegar + maskot doodle)
+dan `proyek/gamedev-delta-time/` (blueprint dengan maskot sketsa).
 
 ## 4. Alur 7 langkah
 
@@ -243,8 +268,12 @@ Render bisa makan beberapa menit; tunggu sampai terminal kembali menampilkan bar
 Kode repo ini: MIT. **Remotion** gratis untuk perorangan dan tim kecil; perusahaan besar perlu lisensi Remotion,
 lihat https://www.remotion.dev/license.
 
-Folder `gaya/` diadaptasi dari [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) oleh Lemomo (LemoLab),
-lisensi CC BY-NC 4.0 (non-komersial). Perubahan: diringkas dan diterjemahkan. Detail di `gaya/README.md`.
+Lima gaya di folder `gaya/` diadaptasi dari [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) oleh Lemomo (LemoLab),
+lisensi CC BY-NC 4.0 (non-komersial). Perubahan: diringkas dan diterjemahkan. `gaya/kata-jadi-wajah.md` orisinal (MIT). Detail di `gaya/README.md`.
+
+Skill `skills/cartoon-3d-short/` berasal dari karya Mr omi, lisensi MIT (lihat `LICENSE` di folder itu); aturan Indonesia-nya ditambahkan di `AGENTS.md`.
+
+Alat [rea-video](https://github.com/JuneYaooo/rea-video) (Apache-2.0) tidak disertakan; agen memasangnya terpisah bila diminta.
 
 Skill `skills/motion-graphics/` diadaptasi dari [remotion-motion-graphics-skill](https://github.com/Liamrjohnston/remotion-motion-graphics-skill)
 oleh Promptible (Liam Johnston), lisensi MIT. Perubahan: diringkas, diterjemahkan, dan disesuaikan dengan aturan repo ini;

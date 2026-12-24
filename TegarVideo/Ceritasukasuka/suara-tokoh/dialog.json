@@ -1,0 +1,86 @@
+{
+  "model": "eleven_v3",
+  "takes": 3,
+  "voices": {
+    "CJ": "CwhRBWXzGAHq8TQ4Fs17",
+    "Niko": "pNInz6obpgDQGcFmaJgB",
+    "Trevor": "N2lVS1w4EtoT3dr4eOWO",
+    "Jason": "iP95p4xoKVk53GoZ742B",
+    "Lucia": "pFZP5JQG7iQjIQuC4Bku",
+    "CakWarkop": "pqHfZKP75CvOlQylNhV4"
+  },
+  "design": {
+    "CakWarkop": {
+      "name": "Cak Warkop (rapat-gta-7)",
+      "description": "A friendly middle-aged Indonesian man from Surabaya, East Java, in his late forties. Warm, slightly husky voice, relaxed and chatty like a coffee stall owner, thick East Javanese (Suroboyoan) accent, speaks Indonesian casually. Clear studio quality.",
+      "text": "Monggo, Mas, kopine sik panas. Lho, kok wis entek? Yo wis, tak gawekno maneh. Ojok lali bayar yo, Rek, iki warung, dudu omahmu dewe."
+    }
+  },
+  "lines": [
+    {
+      "id": "03-cj",
+      "voice": "CJ",
+      "text": "[sighs] Aduh... mulai manèh, Rèk.",
+      "language_code": "jv"
+    },
+    {
+      "id": "06-niko",
+      "voice": "Niko",
+      "text": "[flatly] Sepupuku. Ngajak bowling. [sighs] Lagi."
+    },
+    {
+      "id": "08-trevor",
+      "voice": "Trevor",
+      "text": "[excited] [shouts] Giliranku!"
+    },
+    {
+      "id": "09-cj",
+      "voice": "CJ",
+      "text": "[shouts] Darurat, Rèk! Rapat nang Warkop STK!",
+      "language_code": "jv"
+    },
+    {
+      "id": "10-cj",
+      "voice": "CJ",
+      "text": "[serious] Agenda satu: GTA tujuh... ada nggak?"
+    },
+    {
+      "id": "12-trevor",
+      "voice": "Trevor",
+      "text": "[relieved] [exhales] Aaah... adem."
+    },
+    {
+      "id": "14-semua",
+      "voice": [
+        "CJ",
+        "Niko",
+        "Trevor",
+        "Lucia"
+      ],
+      "text": "[excited] Seri tujuh kapan?"
+    },
+    {
+      "id": "15-jason",
+      "voice": "Jason",
+      "text": "[nervous] Kami aja... ditunggu tiga belas tahun, Cak.",
+      "language_code": "jv"
+    },
+    {
+      "id": "16-lucia",
+      "voice": "Lucia",
+      "text": "[sarcastic] Sabar ae, Rèk.",
+      "language_code": "jv"
+    },
+    {
+      "id": "18-warkop",
+      "voice": "CakWarkop",
+      "text": "[friendly] Mas, bayar sik."
+    },
+    {
+      "id": "20-warkop",
+      "voice": "CakWarkop",
+      "text": "[surprised] Lho, iki duwik opo, Rek?!"
+    }
+  ],
+  "catatan": "FINAL: semua suara tokoh dibuat pengguna di situs ElevenLabs dengan suara komunitas Indonesia/Jawa (CJ=Maliq, Niko=Fathur, Trevor=Niraj, Jason=Adrianleoh, Lucia=Siti, Cak Warkop=Cak Otiv). Agen memotong, menumpuk 14-semua (CJ+Niko+Trevor+Lucia), merapikan jeda, dan menyamakan volume (rata-rata -18 dB). Rekaman asli situs: arsip/asli-situs/. Suara bawaan lama: arsip/suara-bawaan/. Teks kalimat di bawah = acuan."
+}
