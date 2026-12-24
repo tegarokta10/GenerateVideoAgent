@@ -21,14 +21,17 @@ Akhiri dengan nada ramah yang mengajak.
 ```
 Kamu pernah lompat padahal kaki sudah lewat tepi?
 Anehnya, tetap berhasil.
-Itu bukan keberuntungan. Namanya coyote time.
+Itu bukan keberuntungan.
+Namanya coyote time.
 Saat kaki lepas dari tepi, game tidak langsung bilang jatuh.
-Ada jeda sangat singkat, hanya beberapa frame.
+Ada jeda sangat singkat, hanya sekejap mata.
 Selama jeda itu, tombol lompat masih diterima.
-Kenapa perlu? Jari kita sedikit telat dari mata.
+Kenapa perlu?
+Jari kita selalu sedikit telat dari yang mata lihat.
 Tanpa jeda ini, lompatan terasa curang.
-Celeste memakai trik ini, plus kebalikannya.
-Tekan lompat sebelum mendarat, tetap dihitung.
+Celeste memakai trik ini, plus satu trik lagi.
+Tekan lompat sedikit sebelum mendarat, tetap dihitung.
+Tapi jangan kepanjangan, nanti karakternya bisa jalan di udara.
 Game yang terasa adil ternyata diam-diam membantumu.
 Trik rahasia apa lagi yang mau kamu tahu?
 ```
