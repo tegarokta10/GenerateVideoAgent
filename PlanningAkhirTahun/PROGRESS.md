@@ -18,7 +18,7 @@ Terakhir diperbarui: Rabu 23 Des 2026 malam. Pengguna kembali **Kamis 24 Des sia
 | cerita-tahun-baru-ngelag | **Kam 31 Des 17.00 (tidak bisa digeser)** | Plan narasi saja; kerjakan **sebelum** NPC cuti |
 | cerita-npc-minta-cuti | Sen 28 Des (boleh mundur 2 Jan) | Plan narasi saja |
 | musik-tren-akhir-tahun | Rab 30 Des | Menunggu referensi baru + pilihan lagu |
-| **BARU 24 Des:** kata-jadi-wajah-natty (`TegarVideo/VideoSoryy/` + `proyek/kata-jadi-wajah-natty/`) | belum dijadwal (saran 1 Jan) | Izin Natty ADA. Langkah 5 SELESAI: kode di `remotion/src/videos/kata-jadi-wajah-natty/`, tsc lolos, aset sudah disiapkan. **Langkah 6: pengguna cek di Studio.** Lagu ditambahkan di TikTok/IG |
+| **BARU 24 Des:** kata-jadi-wajah-natty (`TegarVideo/VideoSoryy/` + `proyek/kata-jadi-wajah-natty/`) | belum dijadwal (saran 1 Jan) | Izin Natty ADA. v2: tema sorry, teks Inggris, lagu Pamungkas (58–82 dtk) masuk langsung, wajah per-baris + nada foto. tsc lolos. **Langkah 6: pengguna cek di Studio.** |
 
 Semua folder sudah punya `plan.md` + `SUMBER-ASET.md` + `aset/`. Game dev sudah punya `naskah.md`, `karakteristik.md` (disetujui), `vo-template.md` (Gemini 3.1 Flash TTS, suara Umbriel).
 
