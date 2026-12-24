@@ -18,7 +18,7 @@ Terakhir diperbarui: Rabu 23 Des 2026 malam. Pengguna kembali **Kamis 24 Des sia
 | cerita-tahun-baru-ngelag | **Kam 31 Des 17.00 (tidak bisa digeser)** | Plan narasi saja; kerjakan **sebelum** NPC cuti |
 | cerita-npc-minta-cuti | Sen 28 Des (boleh mundur 2 Jan) | Plan narasi saja |
 | musik-tren-akhir-tahun | Rab 30 Des | Menunggu referensi baru + pilihan lagu |
-| **BARU 24 Des:** Kata Jadi Wajah (`TegarVideo/VideoSoryy/`) | belum dijadwal | Template dibedah (`BEDAH-TEMPLATE.md`), art style `karakteristik.md` dibuat, menunggu persetujuan tema & foto |
+| **BARU 24 Des:** Kata Jadi Wajah (`TegarVideo/VideoSoryy/`) | belum dijadwal | Template dibedah (`BEDAH-TEMPLATE.md`), art style `karakteristik.md` + **naskah lengkap `naskah.md`** (foto Natty, lagu template, 24 dtk) — menunggu persetujuan + **izin Natty** + cara pakai lagu |
 
 Semua folder sudah punya `plan.md` + `SUMBER-ASET.md` + `aset/`. Game dev sudah punya `naskah.md`, `karakteristik.md` (disetujui), `vo-template.md` (Gemini 3.1 Flash TTS, suara Umbriel).
 
