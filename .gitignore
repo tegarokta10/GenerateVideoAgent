@@ -1,15 +1,52 @@
 node_modules/
 out/
-*.mp4
-*.wav
 .env
 .DS_Store
+
+# Video jadi & semua audio TIDAK diunggah (repo publik):
+# video final, lagu berhak cipta, VO, dan efek suara ElevenLabs paket gratis (non-komersial).
+*.mp4
+*.mov
+*.webm
+*.wav
+*.mp3
+*.m4a
+
+# Salinan otomatis dari `npm run siapkan` (aslinya ada di proyek/<nama>/)
 remotion/public/*/
 !remotion/public/.gitkeep
-TegarVideo/
 
-# Proyek video pribadi (hanya contoh bawaan yang ikut ke GitHub)
-proyek/*
-!proyek/.gitkeep
-remotion/src/videos/*
-!remotion/src/videos/contoh/
+# ------------------------------------------------------------------
+# Proyek pribadi (proyek/, TegarVideo/, remotion/src/videos/) IKUT ke GitHub:
+# naskah, karakteristik, rencana adegan, kode, dan gambar milik sendiri.
+# Kecuali hal di bawah, karena repo ini publik:
+# ------------------------------------------------------------------
+
+# Lirik lagu hasil transkripsi (hak cipta lirik milik penciptanya)
+**/lirik-*.json
+proyek/cute-gangsta/vo-transkrip*.json
+proyek/doom-end-of-the-world/vo-transkrip*.json
+proyek/lyric-world-in-the-end/vo-transkrip*.json
+proyek/video-motion-music/vo-transkrip*.json
+proyek/video-negoroangin-2/vo-transkrip*.json
+TegarVideo/VideoMotionMusic/vo-transkrip*.json
+TegarVideo/VideoNegoroangin2/vo-transkrip*.json
+
+# Video lirik yang naskah/kodenya memuat baris lirik lagu
+proyek/cute-gangsta/naskah*.md
+TegarVideo/VideoCard1/naskah-cute-gangsta*.md
+remotion/src/videos/cute-gangsta/
+proyek/video-motion-music/
+proyek/video-negoroangin-2/
+remotion/src/videos/video-motion-music/
+remotion/src/videos/video-negoroangin-2/
+TegarVideo/VideoMotionMusic/
+TegarVideo/VideoNegoroangin2/
+
+# Foto orang lain (izin hanya untuk video, bukan untuk disebar di repo)
+proyek/kata-jadi-wajah-natty/aset/
+TegarVideo/VideoSoryy/Source Foto/
+
+# Cuplikan / tangkapan layar milik pihak lain
+proyek/gta-tidak-pernah-rilis/aset/game-asli/
+TegarVideo/VideoSoryy/rea-out/

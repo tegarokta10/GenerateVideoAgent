@@ -1,0 +1,3 @@
+- "Happy Quirky Loop" by ispeakwaves is licensed under CC BY 4.0. To view a copy of this license, visit https://creativecommons.org/licenses/by/4.0/. (https://freesound.org/people/ispeakwaves/sounds/384933) — berkas: audio/musik-happy-quirky-loop.mp3
+- Suara tokoh & efek suara dibuat dengan ElevenLabs (paket gratis: wajib mencantumkan "ElevenLabs" / "elevenlabs.io", non-komersial). Efek: audio/sfx/ (pop, seruput, getar-hp, ketuk-gelas, ding, pintu, klik-bohlam, piksel, whoosh, rimshot).
+- Narasi dibuat dengan Google AI Studio (Gemini TTS).

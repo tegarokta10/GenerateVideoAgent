@@ -11,7 +11,7 @@ description: Membuat karakteristik.md (gaya unik pengguna: ukuran, warna, font, 
    (Kalau pengguna sudah punya `karakteristik.md` dari video sebelumnya, tawarkan memakainya ulang.
    Kalau file lama belum punya bagian **Gerak**, tawarkan menambahkannya; warna, font, dan isi lain jangan diubah.)
 2. Tunjukkan `contoh/karakteristik-tegar.md` hanya sebagai gambaran. Jangan disalin isinya.
-   Tawarkan juga 5 gaya siap pakai di `gaya/` (blueprint, dark-keynote, marker-paper, chalkboard, neon-tubes; lihat `gaya/README.md`).
+   Tawarkan juga 6 gaya siap pakai di `gaya/` (blueprint, dark-keynote, marker-paper, chalkboard, neon-tubes, kata-jadi-wajah; lihat `gaya/README.md`).
    Kalau pengguna memilih satu, jadikan isinya titik awal `karakteristik.md`, lalu ajak pengguna mengubah warna, font, dan tokoh agar jadi milik sendiri.
    Jangan lupa menyebut sumbernya (Lemo-Opuscar, CC BY-NC 4.0) kalau ditanya.
 3. Isi bersama pengguna, satu kelompok per pertanyaan:
