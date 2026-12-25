@@ -2,6 +2,9 @@
 
 > v2 (25 Des): cerita diganti sesuai pengguna — **Tegar sebagai pecatur yang baru kalah**, mengikuti meme yang sedang ramai
 > (orang duduk lemas di lantai bersandar tembok + teks lirik *"it's stress relief from everything"*). v1 ("Pulang", berkendara) di `arsip/`.
+> **v2.3 (25 Des):** cerita sebenarnya = **wawancara kerja** (tahap akhir, ditolak). **Catur hanya perumpamaan.** Semua teks layar bahasa Inggris:
+> pembuka *"lost in the final round."*; notifikasi *Mom: "how did the interview go?"* → *HR Team: "thanks for your time today."* → *Mom: "it's okay. just come home."*;
+> email penolakan di atap; penutup *"You can lose. / But you can rise, again and again."* Adegan menyetir diganti **Atap Kota**.
 > **Tujuan utama: engagement.** Video musik adalah konten paling ramai di IG @tegar.ov.
 
 - **ID:** `musik-tren-akhir-tahun` · **Gaya:** `karakteristik.md` ("Aula Sepi" → "Kaca Mobil Malam") · skill `lirik-kartu-cerita`
