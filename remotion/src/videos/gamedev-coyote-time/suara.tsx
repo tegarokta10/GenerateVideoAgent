@@ -2,7 +2,30 @@
 // File di proyek/gamedev-coyote-time/audio/ (disalin ke public oleh `npm run siapkan`).
 import React from "react";
 import { Audio, Sequence, getStaticFiles, interpolate, staticFile } from "remotion";
-import { DURASI, H, K, LAMA_KELUPAS, LEMBAR, NAMA } from "./gaya";
+import { DURASI, H, K, LAMA_KELUPAS, LEMBAR, NAMA, TRANSKRIP } from "./gaya";
+
+
+// ---------- ducking: musik turun saat VO bicara (dibaca dari transkrip) ----------
+const RENTANG_VO = (() => {
+  const hasil: { mulai: number; selesai: number }[] = [];
+  for (const k of TRANSKRIP.kata) {
+    const akhir = hasil[hasil.length - 1];
+    if (akhir && k.mulai - akhir.selesai < 0.35) akhir.selesai = Math.max(akhir.selesai, k.selesai);
+    else hasil.push({ mulai: k.mulai, selesai: k.selesai });
+  }
+  return hasil;
+})();
+/** 0 = jeda, 1 = sedang bicara (turun 0,1 dtk sebelum kata, naik pelan 0,35 dtk sesudahnya). */
+const bobotBicara = (f: number) => {
+  const t = f / 30;
+  let b = 0;
+  for (const r of RENTANG_VO) {
+    const naik = interpolate(t, [r.mulai - 0.12, r.mulai], [0, 1], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    const turun = interpolate(t, [r.selesai, r.selesai + 0.35], [1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+    b = Math.max(b, Math.min(naik, turun));
+  }
+  return b;
+};
 
 const ada = (file: string) => getStaticFiles().some((s) => s.name === `${NAMA}/audio/${file}`);
 
@@ -21,7 +44,7 @@ export const Suara: React.FC = () => {
   return (
     <>
       {ada("musik.mp3") ? (
-        <Audio src={staticFile(`${NAMA}/audio/musik.mp3`)} volume={(f) => interpolate(f, [0, 15, DURASI - 30, DURASI], [0, 0.16, 0.16, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
+        <Audio src={staticFile(`${NAMA}/audio/musik.mp3`)} volume={(f) => interpolate(f, [0, 15, DURASI - 30, DURASI], [0, 1, 1, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" }) * (0.14 - 0.08 * bobotBicara(f))} />
       ) : null}
       {/* kertas dikelupas di tiap pergantian lembar */}
       {LEMBAR.slice(0, 7).map(([, selesai], i) => (
