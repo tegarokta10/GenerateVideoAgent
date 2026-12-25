@@ -1,13 +1,41 @@
 {
   "efek": [
-    { "id": "spidol", "prompt": "marker pen scribbling quickly on paper, close up, short", "detik": 1.0 },
-    { "id": "kertas", "prompt": "single sheet of paper peeled off and flipped, crisp, short", "detik": 0.8 },
-    { "id": "lompat", "prompt": "cute 8-bit video game jump sound, short boing", "detik": 0.5 },
-    { "id": "koin", "prompt": "retro video game coin pickup chime, bright", "detik": 0.6 },
-    { "id": "jatuh", "prompt": "cartoon falling whistle then soft thud", "detik": 1.2 },
-    { "id": "sukses", "prompt": "cheerful success ding with small sparkle", "detik": 0.8 }
+    {
+      "id": "spidol",
+      "prompt": "marker pen scribbling quickly on paper, close up, short",
+      "detik": 1.0
+    },
+    {
+      "id": "kertas",
+      "prompt": "single sheet of paper peeled off and flipped, crisp, short",
+      "detik": 0.8
+    },
+    {
+      "id": "lompat",
+      "prompt": "cute 8-bit video game jump sound, short boing",
+      "detik": 0.5
+    },
+    {
+      "id": "koin",
+      "prompt": "retro video game coin pickup chime, bright",
+      "detik": 0.6
+    },
+    {
+      "id": "jatuh",
+      "prompt": "cartoon falling whistle then soft thud",
+      "detik": 1.2
+    },
+    {
+      "id": "sukses",
+      "prompt": "cheerful success ding with small sparkle",
+      "detik": 0.8
+    }
   ],
   "musik": [
-    { "id": "musik", "prompt": "playful lo-fi chiptune background music, light and curious, soft drums, no vocals, loopable", "detik": 46 }
+    {
+      "id": "musik-elevenlabs",
+      "prompt": "playful lo-fi chiptune background music for a game development explainer video, light, curious and warm, soft drums, gentle 8-bit melody, no vocals, steady energy, loopable",
+      "detik": 46
+    }
   ]
 }
