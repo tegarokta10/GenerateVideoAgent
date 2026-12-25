@@ -13,7 +13,7 @@ Terakhir diperbarui: Kamis 24 Des 2026 malam. Pengguna kembali **Jumat 25 Des pa
 ## Status per video (alur 7 langkah)
 | Video | Upload | Posisi |
 |---|---|---|
-| gamedev-coyote-time | **Sab 26 Des 19.00** | VO jadi (49,7 dtk, jeda dipangkas, tag terbaca dihapus), transkrip dikoreksi. Naskah v3.1 visual + klip SuperTux (GPL, bersumber). **Berikut: langkah 5** |
+| gamedev-coyote-time | **Sab 26 Des 19.00** | Langkah 5 SELESAI: `remotion/src/videos/gamedev-coyote-time/` (7 lembar, klip SuperTux), tsc lolos. **Langkah 6: pengguna cek di Studio**, lalu render Jumat malam. Musik/SFX CC0 belum (Openverse 429) |
 | gamedev-delta-time | Min 27 Des 19.00 | VO jadi (51,2 dtk), transkrip dikoreksi. Naskah v2.1 visual + gameplay Meowtroblast. Berikut: langkah 5 |
 | doom-end-of-the-world (versi penuh 2:47) | segera | Pengguna render sendiri. `caption-posting.md` sudah ada |
 | cerita-tahun-baru-ngelag | **Kam 31 Des 17.00 (tidak bisa digeser)** | Naskah v1 `TegarVideo/Ceritasukasuka/NaskahHitungMundurNgelag.md` menunggu persetujuan |
