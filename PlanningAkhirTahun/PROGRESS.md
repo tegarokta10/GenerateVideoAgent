@@ -18,7 +18,7 @@ Terakhir diperbarui: Kamis 24 Des 2026 malam. Pengguna kembali **Jumat 25 Des pa
 | doom-end-of-the-world (versi penuh 2:47) | segera | Pengguna render sendiri. `caption-posting.md` sudah ada |
 | cerita-tahun-baru-ngelag | **Kam 31 Des 17.00 (tidak bisa digeser)** | Naskah v1 `TegarVideo/Ceritasukasuka/NaskahHitungMundurNgelag.md` menunggu persetujuan |
 | cerita-npc-minta-cuti | Sen 28 Des (boleh mundur 2 Jan) | Plan narasi saja |
-| musik-tren-akhir-tahun | Rab 30 Des | Plan & art style DISETUJUI (hal. 10 asumsi). Rencana adegan dibuat (`rencana-adegan.md`, 1100 frame, ketukan 25,8 f) — **menunggu persetujuan**. Pengguna perlu cek lirik di `lirik-potongan.json` |
+| musik-tren-akhir-tahun | Rab 30 Des 20.00 | v2 "Kalah Satu Partai" (Tegar pecatur, momen meme stress relief). Langkah 5 SELESAI: kode di `remotion/src/videos/musik-tren-akhir-tahun/` (2D flat gaya doom + papan catur 3D three.js), 1100 frame, tsc lolos. Kode TIDAK di GitHub (baca lirik lokal). **Langkah 6: pengguna cek di Studio** |
 | **BARU 24 Des:** kata-jadi-wajah-natty (`TegarVideo/VideoSoryy/` + `proyek/kata-jadi-wajah-natty/`) | belum dijadwal (saran 1 Jan) | Izin Natty ADA. v2: tema sorry, teks Inggris, lagu Pamungkas (58–82 dtk) masuk langsung, wajah per-baris + nada foto. tsc lolos. Tata letak DISETUJUI (panel kode diturunkan ke Y 1340). **Tinggal render oleh pengguna** + caption posting |
 
 Semua folder sudah punya `plan.md` + `SUMBER-ASET.md` + `aset/`. Game dev sudah punya `naskah.md`, `karakteristik.md` (disetujui), `vo-template.md` (Gemini 3.1 Flash TTS, suara Umbriel).
