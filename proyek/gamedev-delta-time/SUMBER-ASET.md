@@ -14,3 +14,7 @@ Gambar di bawah hanya **acuan bentuk maskot** (tidak ditampilkan apa adanya di v
 **Masih dibutuhkan:**
 - `vo.wav` dari Google AI Studio (lihat `vo-template.md`).
 - Efek suara (goresan spidol, pop, whoosh): dicari bebas lisensi lewat `scripts/cari-audio.py` di langkah 5.
+
+## Kartu sumber di akhir video
+- Logo `aset/gambar/logo-meowtroblast.png` (dari `bullet-pooling/aset/gambar/Logo meow.png`, milik Tegar) + teks "Meowtroblast · game buatan Tegar".
+- Tautan game: isi `MEOWTROBLAST.tautan` di `remotion/src/videos/gamedev-delta-time/gaya.ts` (belum ada).

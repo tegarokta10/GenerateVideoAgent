@@ -8,6 +8,8 @@ import transkrip from "../../../../proyek/gamedev-delta-time/vo-transkrip.json";
 export const NAMA = "gamedev-delta-time";
 export const TRANSKRIP = transkrip;
 export const SERI = "Jurnal Belajar Video AI · hal. 9";
+/** Sumber gameplay di kartu penutup. Isi `tautan` (mis. itch.io / Play Store) bila sudah ada; kosong = tidak ditampilkan. */
+export const MEOWTROBLAST = { judul: "Meowtroblast", oleh: "game buatan Tegar", tautan: "" };
 
 export const W = {
   kertas: "#18336B",

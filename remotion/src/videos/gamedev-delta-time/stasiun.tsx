@@ -1,8 +1,8 @@
 // Tujuh stasiun di satu lembar cetak biru + kartu penutup (proyek/gamedev-delta-time/rencana-adegan.md).
 import React from "react";
-import { Freeze, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame } from "remotion";
+import { Freeze, Img, OffthreadVideo, Sequence, interpolate, spring, staticFile, useCurrentFrame } from "remotion";
 import { Bintang, Garis, KotakJudul, Narator, TegarPixel, Tulis, klem, maju, mulus } from "./alat";
-import { DURASI, FONT, FONT_TEGAR, FONT_UKUR, K, NAMA, PENUTUP, SERI, STASIUN, TINGGI_STASIUN, W } from "./gaya";
+import { DURASI, FONT, FONT_TEGAR, FONT_UKUR, K, MEOWTROBLAST, NAMA, PENUTUP, SERI, STASIUN, TINGGI_STASIUN, W } from "./gaya";
 
 const KLIP = staticFile(`${NAMA}/aset/meowtroblast-gameplay.mp4`);
 const T = TINGGI_STASIUN;
@@ -363,7 +363,16 @@ export const KartuPenutup: React.FC = () => {
         <div style={{ marginTop: 22, fontFamily: FONT_TEGAR, fontWeight: 600, fontSize: 30, color: W.garis, opacity: 0.8 }}>{SERI}</div>
       </div>
       <Narator x={790} bawah={1240} tinggi={330} mulai={PENUTUP} selesai={DURASI + 20} pose="keren" />
-      <div style={{ position: "absolute", left: 90, top: 1100, fontFamily: FONT, fontSize: 28, color: W.garis, opacity: 0.6 * maju(f, PENUTUP + 20, 10) }}>
+      {/* sumber gameplay: Meowtroblast, game milik Tegar */}
+      <div style={{ position: "absolute", left: 80, top: 905, width: 470, opacity: maju(f, PENUTUP + 10, 10), transform: `translateY(${(1 - maju(f, PENUTUP + 10, 10)) * 30}px)` }}>
+        <div style={{ fontFamily: FONT_UKUR, fontSize: 22, letterSpacing: 2, color: W.garis, opacity: 0.8 }}>GAMEPLAY DI VIDEO INI</div>
+        <Img src={staticFile(`${NAMA}/aset/gambar/logo-meowtroblast.png`)} style={{ width: 300, marginTop: 8 }} />
+        <div style={{ fontFamily: FONT, fontSize: 34, color: W.garis, marginTop: 4 }}>
+          {MEOWTROBLAST.judul} · {MEOWTROBLAST.oleh}
+        </div>
+        {MEOWTROBLAST.tautan ? <div style={{ fontFamily: FONT_UKUR, fontSize: 24, color: W.ungu, marginTop: 4 }}>{MEOWTROBLAST.tautan}</div> : null}
+      </div>
+      <div style={{ position: "absolute", left: 90, top: 1250, fontFamily: FONT, fontSize: 26, color: W.garis, opacity: 0.6 * maju(f, PENUTUP + 20, 10) }}>
         Musik: Juhani Junkala (CC0) · Efek: ElevenLabs
       </div>
     </div>
