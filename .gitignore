@@ -11,6 +11,7 @@ out/
 *.wav
 *.mp3
 *.m4a
+*.ogg
 
 # Salinan otomatis dari `npm run siapkan` (aslinya ada di proyek/<nama>/)
 remotion/public/*/

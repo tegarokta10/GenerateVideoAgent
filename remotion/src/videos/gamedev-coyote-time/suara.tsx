@@ -21,7 +21,7 @@ export const Suara: React.FC = () => {
   return (
     <>
       {ada("musik.mp3") ? (
-        <Audio src={staticFile(`${NAMA}/audio/musik.mp3`)} volume={(f) => interpolate(f, [0, 15, DURASI - 30, DURASI], [0, 0.12, 0.12, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
+        <Audio src={staticFile(`${NAMA}/audio/musik.mp3`)} volume={(f) => interpolate(f, [0, 15, DURASI - 30, DURASI], [0, 0.16, 0.16, 0], { extrapolateLeft: "clamp", extrapolateRight: "clamp" })} />
       ) : null}
       {/* kertas dikelupas di tiap pergantian lembar */}
       {LEMBAR.slice(0, 7).map(([, selesai], i) => (
