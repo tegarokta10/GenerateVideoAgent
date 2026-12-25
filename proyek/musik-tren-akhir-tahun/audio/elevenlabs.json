@@ -1,0 +1,8 @@
+{
+  "efek": [
+    { "id": "bidak", "prompt": "single wooden chess piece knocked over onto a wooden board, short clack", "detik": 0.6 },
+    { "id": "detak", "prompt": "soft mechanical chess clock tick, single", "detik": 0.5 },
+    { "id": "notif", "prompt": "soft gentle phone notification ping, warm", "detik": 0.6 },
+    { "id": "angin", "prompt": "car window rolling down then soft night wind rushing in", "detik": 2.0 }
+  ]
+}
