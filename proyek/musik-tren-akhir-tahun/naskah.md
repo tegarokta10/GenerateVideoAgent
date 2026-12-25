@@ -10,7 +10,7 @@
 - **ID:** `musik-tren-akhir-tahun` · **Gaya:** `karakteristik.md` ("Aula Sepi" → "Kaca Mobil Malam") · skill `lirik-kartu-cerita`
 - **Lagu:** *late night drive home — "Stress Relief"*, potongan **102,6–138,0 dtk** (`vo.mp3`, 35,4 dtk) + 1,3 dtk ekor. Tempo ±70 BPM.
 - **Lirik:** hanya di `lirik-potongan.json` (lokal). Baris meme di **14,2–17,3 dtk** sudah dikoreksi.
-- **Bahasa:** lirik Inggris; kartu monolog & notifikasi Indonesia.
+- **Bahasa:** semua teks di layar bahasa Inggris (lirik, kartu, notifikasi, penutup).
 
 ## Inti cerita
 Larut malam, Tegar **kalah di partai final**. Aula kosong, HP penuh pertanyaan, rating turun. Ia duduk di lantai, bersandar tembok
