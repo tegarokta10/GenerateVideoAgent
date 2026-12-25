@@ -1,4 +1,9 @@
-# Karakteristik Video — "Kaca Mobil Malam" (art style baru, video musik)
+# Karakteristik Video — "Aula Sepi" → "Kaca Mobil Malam" (art style baru, video musik)
+
+> **v2 (25 Des, cerita "Kalah Satu Partai"):** dua dunia. **Aula Sepi** (babak 1–3): pucat & dingin (abu kebiruan #9AA7B8, putih tembok #EDEFF2),
+> lantai kotak hitam-putih seperti papan catur, lampu neon. **Momen meme** (babak 3): tembok putih, lantai abu, tokoh kecil kiri bawah,
+> teks lirik **sans-serif hitam (Inter 700)** di kanan atas, butir film halus. **Kaca Mobil Malam** (babak 4–5): seperti di bawah.
+> Tokoh: **Tegar sang pecatur** (flat vector: rambut cokelat belah tengah, kemeja putih, dasi navy). Bidak raja putih tergantung di spion = simbol.
 
 > Gaya orisinal Tegar untuk video musik bercerita (keluarga `lirik-kartu-cerita`, seperti doom), tetapi suasananya **berkendara larut malam**.
 > Kamera ada **di dalam mobil**: dasbor, kaca depan berembun, wiper, lampu jalan yang lewat. Lirik muncul sebagai **pantulan di kaca**,
