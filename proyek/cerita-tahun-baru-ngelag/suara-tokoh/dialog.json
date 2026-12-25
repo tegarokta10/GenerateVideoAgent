@@ -1,0 +1,21 @@
+{
+  "model": "eleven_v3",
+  "takes": 2,
+  "voices": {
+    "CakWarkop": "pqHfZKP75CvOlQylNhV4",
+    "PakRT": "JBFqnCBsd6RMkjVDRZzb",
+    "WargaA": "CwhRBWXzGAHq8TQ4Fs17",
+    "WargaB": "pNInz6obpgDQGcFmaJgB",
+    "WargaC": "pFZP5JQG7iQjIQuC4Bku",
+    "WargaD": "iP95p4xoKVk53GoZ742B"
+  },
+  "lines": [
+    { "id": "01-warga", "voice": ["WargaA", "WargaB", "WargaC", "WargaD"], "text": "[excited] [shouts] Sepuluh... sembilan..." },
+    { "id": "03-warkop", "voice": "CakWarkop", "text": "[panicked] Rek, kembang apine macet!", "language_code": "jv" },
+    { "id": "06-pakrt", "voice": "PakRT", "text": "[confidently] Wis, pateni ae, terus uripno maneh.", "language_code": "jv" },
+    { "id": "11-warkop", "voice": "CakWarkop", "text": "[excited] Hapus utangku ae!", "language_code": "jv" },
+    { "id": "15-warga", "voice": ["WargaA", "WargaB", "WargaC", "WargaD"], "text": "[cheering] [shouts] Selamat Tahun Baru!" },
+    { "id": "18-warkop", "voice": "CakWarkop", "text": "[annoyed] Sopo sing njaluk iku?", "language_code": "jv" },
+    { "id": "20-warga", "voice": ["WargaA", "WargaB", "WargaC", "WargaD"], "text": "[excited] [shouts] Sepuluh..." }
+  ]
+}
