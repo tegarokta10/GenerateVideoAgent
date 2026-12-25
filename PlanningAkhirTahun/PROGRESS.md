@@ -14,7 +14,7 @@ Terakhir diperbarui: Kamis 24 Des 2026 malam. Pengguna kembali **Jumat 25 Des pa
 | Video | Upload | Posisi |
 |---|---|---|
 | gamedev-coyote-time | **Sab 26 Des 19.00** | v4: VO baru (43,3 dtk + kartu penutup 2,5 dtk = 45,8 dtk), transkrip dikoreksi, kode menyesuaikan otomatis, tsc lolos. **Langkah 6: pengguna cek di Studio lalu render** |
-| gamedev-delta-time | Min 27 Des 19.00 | VO jadi (51,2 dtk), transkrip dikoreksi. Naskah v2.1 visual + gameplay Meowtroblast. Berikut: langkah 5 |
+| gamedev-delta-time | Min 27 Des 19.00 | Langkah 5 SELESAI: `remotion/src/videos/gamedev-delta-time/` (7 stasiun blueprint, Meowtroblast, ciri khas Tegar, SFX ElevenLabs + musik CC0 Stage 1), 53,7 dtk, tsc lolos. **Langkah 6: pengguna cek di Studio** |
 | doom-end-of-the-world (versi penuh 2:47) | segera | Pengguna render sendiri. `caption-posting.md` sudah ada |
 | cerita-tahun-baru-ngelag | **Kam 31 Des 17.00 (tidak bisa digeser)** | Naskah v1 `TegarVideo/Ceritasukasuka/NaskahHitungMundurNgelag.md` menunggu persetujuan |
 | cerita-npc-minta-cuti | Sen 28 Des (boleh mundur 2 Jan) | Plan narasi saja |

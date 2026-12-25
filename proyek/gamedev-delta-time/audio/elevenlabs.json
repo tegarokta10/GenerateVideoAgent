@@ -1,0 +1,6 @@
+{
+  "efek": [
+    { "id": "stempel", "prompt": "heavy rubber stamp slammed on paper, single thud", "detik": 0.6 },
+    { "id": "garis", "prompt": "technical pencil drawing a long line on paper, short", "detik": 1.0 }
+  ]
+}
