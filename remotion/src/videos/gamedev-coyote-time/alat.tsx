@@ -1,9 +1,9 @@
 // Komponen dasar gaya marker-paper: goresan yang digambar bertahap, tulisan yang ditulis bertahap,
 // lembar kertas yang dikelupas, Tegar doodle, dan caption di potongan kertas sobek.
 import React, { useMemo } from "react";
-import { Easing, interpolate, random, useCurrentFrame } from "remotion";
+import { Easing, Img, interpolate, random, spring, staticFile, useCurrentFrame } from "remotion";
 import type { Kata } from "../../lib/transkrip";
-import { FONT, KATA_MERAH, KATA_UNGU, LAMA_KELUPAS, W } from "./gaya";
+import { FONT, FONT_TEGAR, KATA_BINTANG, KATA_MERAH, KATA_UNGU, LAMA_KELUPAS, NAMA, SERI, TRANSKRIP, W } from "./gaya";
 
 export const klem = { extrapolateLeft: "clamp", extrapolateRight: "clamp" } as const;
 export const mulus = Easing.inOut(Easing.cubic);
@@ -242,6 +242,7 @@ export const CaptionKertas: React.FC<{ kata: Kata[] }> = ({ kata }) => {
   if (t > akhir + 0.5) return null;
   const merah = new Set(KATA_MERAH);
   const ungu = new Set(KATA_UNGU);
+  const bintang = new Set(KATA_BINTANG);
   return (
     <div style={{ position: "absolute", left: 70, width: 860, bottom: 1920 - 1480, zIndex: 500 }}>
       {/* potongan kertas sobek */}
@@ -276,20 +277,30 @@ export const CaptionKertas: React.FC<{ kata: Kata[] }> = ({ kata }) => {
               const b = bersih(k.kata);
               const diucap = t >= k.mulai && t < k.selesai + 0.05;
               const warna = merah.has(b) ? W.merah : ungu.has(b) ? W.ungu : W.tinta;
+              const kunci = merah.has(b) || ungu.has(b) || bintang.has(b);
+              // Kata kunci melompat kecil saat diucapkan (ciri khas Tegar)
+              const fk = Math.round((t - k.mulai) * 30);
+              const lompat = kunci && fk >= 0 ? Math.sin(Math.min(1, fk / 10) * Math.PI) * 12 : 0;
+              const stabilo = bintang.has(b) && t >= k.mulai ? Math.min(1, (t - k.mulai) * 6) : 0;
               return (
                 <span
                   key={ki}
                   style={{
                     color: warna,
                     display: "inline-block",
+                    position: "relative",
                     marginRight: "0.26em",
-                    transform: diucap ? "translateY(-4px)" : "none",
-                    textDecoration: diucap ? "underline" : "none",
+                    transform: `translateY(${-lompat}px)`,
+                    backgroundImage: stabilo ? `linear-gradient(transparent 55%, ${W.kuning} 55%)` : "none",
+                    backgroundSize: `${stabilo * 100}% 100%`,
+                    backgroundRepeat: "no-repeat",
+                    textDecoration: diucap && !kunci ? "underline" : "none",
                     textDecorationThickness: 4,
                     textUnderlineOffset: 8,
                   }}
                 >
                   {k.kata}
+                  {bintang.has(b) && fk >= 0 && fk < 24 ? <Bintang x={-6} y={-30} mulai={0} f={fk} /> : null}
                 </span>
               );
             })}
@@ -300,12 +311,16 @@ export const CaptionKertas: React.FC<{ kata: Kata[] }> = ({ kata }) => {
   );
 };
 
-/** Wordmark TV. di kanan atas (titik ungu). */
-export const Wordmark: React.FC = () => (
-  <div style={{ position: "absolute", right: 150, top: 54, zIndex: 400, fontFamily: FONT, fontWeight: 700, fontSize: 46, color: W.tinta }}>
-    TV<span style={{ color: W.ungu }}>.</span>
-  </div>
-);
+/** Wordmark TV. di kanan atas: Poppins 800 ±76 px, Y 62–150, tidak melewati X 920 (ciri khas Tegar). */
+export const Wordmark: React.FC<{ sampai: number }> = ({ sampai }) => {
+  const f = useCurrentFrame();
+  if (f >= sampai) return null;
+  return (
+    <div style={{ position: "absolute", right: 160, top: 62, zIndex: 400, fontFamily: FONT_TEGAR, fontWeight: 800, fontSize: 76, lineHeight: 1, color: W.tinta }}>
+      TV<span style={{ color: W.ungu }}>.</span>
+    </div>
+  );
+};
 
 /** Kartu kertas tertempel selotip. */
 export const KartuSelotip: React.FC<{
@@ -338,6 +353,120 @@ export const KartuSelotip: React.FC<{
     >
       <div style={{ position: "absolute", left: "50%", top: -22, width: 150, height: 40, transform: "translateX(-50%) rotate(2deg)", background: "rgba(255,230,150,0.75)" }} />
       <div style={{ width: "100%", height: "100%", overflow: "hidden", position: "relative" }}>{children}</div>
+      {/* titik tanda tangan kuning berdenyut di sudut (ciri khas Tegar) */}
+      <div style={{ position: "absolute", right: -10, top: -10, width: 22, height: 22, borderRadius: 11, background: W.kuning, border: `3px solid ${W.tinta}`, transform: `scale(${1 + 0.18 * Math.sin(f / 6)})` }} />
+    </div>
+  );
+};
+
+// ---------- Percikan bintang (ciri khas Tegar) ----------
+export const Bintang: React.FC<{ x: number; y: number; mulai: number; f: number; ukuran?: number }> = ({ x, y, mulai, f, ukuran = 30 }) => {
+  const t = f - mulai;
+  if (t < 0 || t > 24) return null;
+  const p = Math.sin((t / 24) * Math.PI);
+  const titik = [
+    [0, 0, 1],
+    [ukuran * 0.9, ukuran * 0.5, 0.6],
+    [-ukuran * 0.5, ukuran * 0.8, 0.5],
+  ];
+  return (
+    <svg width={ukuran * 3} height={ukuran * 3} viewBox={`${-ukuran} ${-ukuran} ${ukuran * 3} ${ukuran * 3}`} style={{ position: "absolute", left: x, top: y, pointerEvents: "none", overflow: "visible" }}>
+      {titik.map(([cx, cy, s], i) => (
+        <path
+          key={i}
+          transform={`translate(${cx} ${cy}) scale(${p * s}) rotate(${t * 4})`}
+          d={`M 0 ${-ukuran / 2} L ${ukuran / 8} ${-ukuran / 8} L ${ukuran / 2} 0 L ${ukuran / 8} ${ukuran / 8} L 0 ${ukuran / 2} L ${-ukuran / 8} ${ukuran / 8} L ${-ukuran / 2} 0 L ${-ukuran / 8} ${-ukuran / 8} Z`}
+          fill={W.kuning}
+          stroke={W.tinta}
+          strokeWidth={2.5}
+        />
+      ))}
+    </svg>
+  );
+};
+
+/** Bintang yang muncul sendiri pada frame `mulai` (untuk dipakai di luar caption). */
+export const BintangDi: React.FC<{ x: number; y: number; mulai: number; ukuran?: number }> = ({ x, y, mulai, ukuran }) => {
+  const f = useCurrentFrame();
+  return <Bintang x={x} y={y} mulai={mulai} f={f} ukuran={ukuran} />;
+};
+
+// ---------- Badge hook + label seri (ciri khas Tegar) ----------
+export const BadgeHook: React.FC<{ teks: string; selesai: number }> = ({ teks, selesai }) => {
+  const f = useCurrentFrame();
+  if (f > selesai) return null;
+  const masuk = spring({ frame: f, fps: 30, config: { damping: 14 } });
+  const goyang = f < 30 ? Math.sin(f * 0.8) * 14 * (1 - f / 30) : 0;
+  return (
+    <div style={{ position: "absolute", left: 80, top: 235, zIndex: 300, transform: `scale(${0.7 + 0.3 * masuk})`, transformOrigin: "0 50%", opacity: masuk }}>
+      <div style={{ display: "flex", alignItems: "center", gap: 18, background: W.pink, color: "#FFFFFF", borderRadius: 26, padding: "14px 30px 14px 18px", fontFamily: FONT_TEGAR, fontWeight: 800, fontSize: 50, boxShadow: "0 10px 24px rgba(255,79,123,0.35)" }}>
+        <svg width={64} height={64} viewBox="0 0 64 64" style={{ transform: `rotate(${goyang}deg)` }}>
+          <circle cx={32} cy={32} r={28} fill="#FFFFFF" />
+          <path d="M 32 14 L 32 38" stroke={W.pink} strokeWidth={8} strokeLinecap="round" />
+          <circle cx={32} cy={49} r={5} fill={W.pink} />
+        </svg>
+        {teks}
+      </div>
+      <div style={{ marginTop: 14, marginLeft: 6, fontFamily: FONT_TEGAR, fontWeight: 600, fontSize: 28, color: W.tinta, opacity: 0.75 }}>{SERI}</div>
+    </div>
+  );
+};
+
+// ---------- AI Tegar (narator) dengan lip-sync ----------
+const RENTANG_BICARA = (() => {
+  const hasil: { mulai: number; selesai: number }[] = [];
+  for (const k of TRANSKRIP.kata) {
+    const akhir = hasil[hasil.length - 1];
+    if (akhir && k.mulai - akhir.selesai < 0.25) akhir.selesai = Math.max(akhir.selesai, k.selesai);
+    else hasil.push({ mulai: k.mulai, selesai: k.selesai });
+  }
+  return hasil;
+})();
+
+/**
+ * AI Tegar: gambar bicara di bawah, gambar diam di atas (opacity 0 saat bicara), crossfade per kalimat
+ * karena pose tangan berbeda. Melayang, miring halus, glow ungu, pill nama (TegarVideo/VideoPooling/SKILL.md §3).
+ */
+export const Narator: React.FC<{ x: number; bawah: number; tinggi: number; mulai: number; selesai: number; nama?: string }> = ({
+  x,
+  bawah,
+  tinggi,
+  mulai,
+  selesai,
+  nama = "Tegar",
+}) => {
+  const f = useCurrentFrame();
+  if (f < mulai || f > selesai) return null;
+  const t = f / 30;
+  let bicara = 0;
+  for (const r of RENTANG_BICARA) {
+    const naik = interpolate(t, [r.mulai - 0.12, r.mulai], [0, 1], klem);
+    const turun = interpolate(t, [r.selesai, r.selesai + 0.12], [1, 0], klem);
+    bicara = Math.max(bicara, Math.min(naik, turun));
+  }
+  const masuk = spring({ frame: f - mulai, fps: 30, config: { damping: 200 } });
+  const keluar = interpolate(f, [selesai - 8, selesai], [0, 1], klem);
+  const lebar = (tinggi * 711) / 900;
+  const melayang = Math.sin(f / 20) * 8;
+  const miring = Math.sin(f / 30) * 1.5;
+  return (
+    <div
+      style={{
+        position: "absolute",
+        left: x - lebar / 2,
+        top: bawah - tinggi + (1 - masuk) * 700 + keluar * 700 + melayang,
+        width: lebar,
+        height: tinggi,
+        zIndex: 350,
+        transform: `rotate(${miring}deg)`,
+      }}
+    >
+      <div style={{ position: "absolute", left: "10%", top: "20%", width: "80%", height: "70%", borderRadius: "50%", background: `radial-gradient(circle, rgba(82,33,230,${0.3 + 0.12 * Math.sin(f / 15)}) 0%, rgba(82,33,230,0) 70%)` }} />
+      <Img src={staticFile(`${NAMA}/aset/karakter/narator-bicara.png`)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} />
+      <Img src={staticFile(`${NAMA}/aset/karakter/narator-diam.png`)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", opacity: 1 - bicara }} />
+      <div style={{ position: "absolute", left: "50%", bottom: -6, transform: "translateX(-50%)", background: W.ungu, color: "#FFFFFF", fontFamily: FONT_TEGAR, fontWeight: 800, fontSize: Math.max(30, tinggi * 0.11), padding: "6px 24px", borderRadius: 999, whiteSpace: "nowrap" }}>
+        {nama}
+      </div>
     </div>
   );
 };

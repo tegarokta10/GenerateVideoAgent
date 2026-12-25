@@ -1,5 +1,15 @@
 # Rencana Adegan — gamedev-coyote-time
 
+## ⚠️ Pembaruan v4 (25 Des) — berlaku di atas tabel lama
+- **Waktu otomatis** dari `vo-transkrip.json` (`gaya.ts`), jadi tetap pas setelah VO direkam ulang. Detik di tabel bawah = rekaman lama.
+- **Lembar 1 diganti (hook B):** level game doodle (bukit, rumput, blok, jurang berduri, 3 koin berputar, musuh, bendera, awan bergeser).
+  Tegar doodle lari → lewat tepi → **zona coyote merah** menyala → tetap lompat, ambil koin (+3), mendarat ✓ + bintang. Kamera dorong pelan ke tepi.
+  Badge hook pink **"Kok bisa lompat?!"** + label **"Jurnal Belajar Video AI · hal. 8"**; **AI Tegar** (lip-sync) di kiri bawah.
+- **Lembar 2:** + tulisan "jeda sekejap = zona coyote".
+- **Lembar 3:** dua level mini: kiri tanpa zona → jatuh ke duri; kanan dengan zona → berhasil, koin, bintang.
+- **Ciri khas Tegar di semua lembar:** wordmark TV. (Poppins 800, Y 62–150), kata kunci melompat + stabilo kuning, percikan bintang, titik kuning berdenyut di sudut kartu.
+- **Lembar 8 baru: kartu penutup 2,5 dtk** — "AI yang nulis, *kamu yang ngerasain.*" + TV. + pill "Tegar Virdan" + label seri + AI Tegar + kredit SuperTux.
+
 Sumber waktu: `vo-transkrip.json` (49,7 dtk = **1490 frame** @30 fps). Naskah: `naskah.md` v3.1. Gaya: `karakteristik.md` (marker-paper versi Tegar).
 
 ## Aturan gerak dari gaya
