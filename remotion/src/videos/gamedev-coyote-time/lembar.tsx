@@ -2,7 +2,7 @@
 // Semua waktu dari gaya.ts (dibaca otomatis dari vo-transkrip.json).
 import React from "react";
 import { Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
-import { BadgeHook, BintangDi, Goresan, Kanvas, KartuSelotip, Lembar, Narator, TegarDoodle, Tulis, klem, maju, mulus } from "./alat";
+import { BadgeHook, BintangDi, Goresan, Kanvas, KartuSelotip, Lembar, Narator, TegarPixel, Tulis, klem, maju, mulus } from "./alat";
 import { DURASI, FONT, FONT_TEGAR, H, K, LEMBAR, NAMA, SERI, W } from "./gaya";
 import { LevelGame, SEBERANG, TEPI, jalurLompat } from "./level";
 
@@ -33,7 +33,7 @@ export const Lembar1: React.FC = () => {
         <Kanvas kunci="l1">
           <g transform={`translate(${L1.x} ${L1.y})`}>
             <LevelGame mulai={0} zona={H.tepi - 4} koinDiambil={koin} />
-            <TegarDoodle x={p.x} y={p.y} skala={0.5} pose={p.pose} mulai={jalur.mulaiLari} />
+            <TegarPixel x={p.x} y={p.y} tinggi={130} pose={p.pose} mulai={0} />
           </g>
         </Kanvas>
         <Tulis teks="!?" mulai={jalur.lompat} x={L1.x + TEPI.x + 40} y={L1.y + 70} ukuran={64} warna={W.merah} hurufPerFrame={1} />
@@ -103,12 +103,12 @@ export const Lembar3: React.FC = () => {
         <Goresan d="M 525 440 L 523 1080" mulai={K.tanpa} lama={10} tebal={5} />
         <g transform={`translate(${KIRI.x} ${KIRI.y}) scale(${MINI})`}>
           <LevelGame mulai={K.tanpa - 6} zona={null} />
-          <TegarDoodle x={kiri.x} y={kiri.y} skala={0.8} pose={poseKiri} mulai={K.tanpa + 2} />
+          <TegarPixel x={kiri.x} y={kiri.y} tinggi={150} pose={poseKiri} mulai={K.tanpa - 6} />
         </g>
         {f >= K.pemain - 8 ? (
           <g transform={`translate(${KANAN.x} ${KANAN.y}) scale(${MINI})`}>
             <LevelGame mulai={K.pemain - 8} zona={K.pemain + 10} koinDiambil={K.pemain + 36} />
-            <TegarDoodle x={kanan.x} y={kanan.y} skala={0.8} pose={kanan.pose} mulai={K.pemain} />
+            <TegarPixel x={kanan.x} y={kanan.y} tinggi={150} pose={kanan.pose} mulai={K.pemain - 8} />
           </g>
         ) : null}
         <Goresan d="M 150 870 Q 130 830 175 828 Q 185 795 230 810 Q 265 785 295 815 Q 340 815 322 855 Q 322 890 278 882 Q 240 905 205 885 Q 160 900 150 870" mulai={K.curang} lama={10} warna={W.merah} tebal={5} />
@@ -144,14 +144,12 @@ export const Lembar4: React.FC = () => {
           ))}
           <Goresan d="M 850 520 L 868 540 L 895 505" mulai={K.kodenya} lama={6} warna={W.merah} tebal={7} />
           <Goresan d="M 470 830 L 940 826" mulai={K.ai3 - 10} lama={8} tebal={6} />
-          {f < K.aneh ? (
             <Goresan d="M 650 770 Q 650 750 680 750 L 740 750 Q 770 750 770 770 L 775 805 Q 775 820 755 815 L 735 800 L 685 800 L 665 815 Q 645 820 645 805 Z M 680 768 L 680 782 M 673 775 L 687 775 M 740 772 L 742 774" mulai={K.ai3} lama={12} tebal={5} />
-          ) : null}
           <Goresan d="M 560 735 L 600 775 M 600 735 L 560 775" mulai={K.stiknya} lama={6} warna={W.merah} tebal={6} />
-          <TegarDoodle x={800} y={790} skala={0.55} pose={f >= K.aneh + 6 ? "pegang" : "diam"} mulai={K.aneh - 8} arah={-1} />
           <Goresan d="M 470 610 Q 560 580 690 640 M 668 620 L 690 640 L 664 652" mulai={K.kamu} lama={8} warna={W.merah} tebal={7} />
         </Kanvas>
-        <Tulis teks="kok aneh?" mulai={K.aneh + 4} x={700} y={560} ukuran={48} />
+        <Narator x={800} bawah={1000} tinggi={340} mulai={K.aneh - 10} selesai={LEMBAR[3][1] + 14} pose="hook" />
+        <Tulis teks="kok aneh?" mulai={K.aneh + 4} x={640} y={590} ukuran={48} />
         <Tulis teks="kamu" mulai={K.kamu + 4} x={420} y={560} ukuran={56} warna={W.merah} />
         <BintangDi x={400} y={520} mulai={K.kamu + 4} />
       </div>
@@ -217,13 +215,12 @@ export const Lembar6: React.FC = () => {
             <line x1={540} y1={550} x2={540 + 95 * Math.sin(jam / 12)} y2={550 - 95 * Math.cos(jam / 12)} />
           </g>
         ) : null}
-        <TegarDoodle x={230} y={1040} skala={0.5} mulai={K.lambat} />
-        <Goresan d="M 300 1000 L 380 990 M 300 1020 L 360 1012" mulai={K.lambat + 8} lama={6} tebal={4} />
         <Goresan d="M 650 900 L 910 904 L 906 990 L 652 986 Z" mulai={K.menyuruh2} lama={8} warna={W.ungu} tebal={6} />
       </Kanvas>
       <Tulis teks="lambat" mulai={K.lambat + 6} x={540} y={790} ukuran={56} warna={W.merah} rata="center" />
       <Tulis teks="buatkan ⚡" mulai={K.menyuruh2 + 4} x={780} y={915} ukuran={46} warna={W.ungu} rata="center" />
       <Tulis teks="cepat" mulai={K.menyuruh2 + 10} x={780} y={1000} ukuran={40} rata="center" />
+      <Narator x={240} bawah={1230} tinggi={330} mulai={LEMBAR[5][0]} selesai={LEMBAR[5][1] + 14} />
     </Lembar>
   );
 };
@@ -279,7 +276,7 @@ export const KartuPenutup: React.FC = () => {
         </div>
         <div style={{ marginTop: 22, fontFamily: FONT_TEGAR, fontWeight: 600, fontSize: 30, color: W.tinta, opacity: 0.7 }}>{SERI}</div>
       </div>
-      <Narator x={790} bawah={1240} tinggi={300} mulai={mulai} selesai={DURASI + 20} nama="Tegar" />
+      <Narator x={790} bawah={1240} tinggi={330} mulai={mulai} selesai={DURASI + 20} nama="Tegar" pose="keren" />
       <div style={{ position: "absolute", left: 90, top: 1100, fontFamily: FONT, fontSize: 30, color: "rgba(27,28,32,0.55)", opacity: maju(f, mulai + 20, 10) }}>
         Klip & gambar: SuperTux (GPL), Wikimedia Commons
       </div>

@@ -110,4 +110,4 @@ export const LAMA_KELUPAS = 14;
 export const KATA_UNGU = ["ai", "game", "kodenya", "menyuruh", "lompat"];
 export const KATA_MERAH = ["coyote", "time", "curang", "kamu", "anthropic", "paham", "kenapa", "tepat", "lambat", "enak", "tepi"];
 /** Kata penegas: diberi stabilo kuning + percikan bintang saat diucapkan. */
-export const KATA_BINTANG = ["berhasil", "kamu", "paham", "enak"];
+export const KATA_BINTANG = ["berhasil", "kamu", "paham", "rasa"];
