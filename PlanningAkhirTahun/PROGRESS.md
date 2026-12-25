@@ -13,10 +13,10 @@ Terakhir diperbarui: Kamis 24 Des 2026 malam. Pengguna kembali **Jumat 25 Des pa
 ## Status per video (alur 7 langkah)
 | Video | Upload | Posisi |
 |---|---|---|
-| gamedev-coyote-time | **Sab 26 Des 19.00** | **Naskah v3** (sudut pandang: kenapa belajar di zaman AI, riset Anthropic) menunggu persetujuan → lalu VO |
-| gamedev-delta-time | Min 27 Des 19.00 | Langkah 3 SELESAI (3 perbaikan, ±42–46 dtk). Langkah 4: VO |
+| gamedev-coyote-time | **Sab 26 Des 19.00** | VO jadi (49,7 dtk, jeda dipangkas, tag terbaca dihapus), transkrip dikoreksi. Naskah v3.1 visual + klip SuperTux (GPL, bersumber). **Berikut: langkah 5** |
+| gamedev-delta-time | Min 27 Des 19.00 | VO jadi (51,2 dtk), transkrip dikoreksi. Naskah v2.1 visual + gameplay Meowtroblast. Berikut: langkah 5 |
 | doom-end-of-the-world (versi penuh 2:47) | segera | Pengguna render sendiri. `caption-posting.md` sudah ada |
-| cerita-tahun-baru-ngelag | **Kam 31 Des 17.00 (tidak bisa digeser)** | Plan narasi saja; kerjakan **sebelum** NPC cuti |
+| cerita-tahun-baru-ngelag | **Kam 31 Des 17.00 (tidak bisa digeser)** | Naskah v1 `TegarVideo/Ceritasukasuka/NaskahHitungMundurNgelag.md` menunggu persetujuan |
 | cerita-npc-minta-cuti | Sen 28 Des (boleh mundur 2 Jan) | Plan narasi saja |
 | musik-tren-akhir-tahun | Rab 30 Des | Menunggu referensi baru + pilihan lagu |
 | **BARU 24 Des:** kata-jadi-wajah-natty (`TegarVideo/VideoSoryy/` + `proyek/kata-jadi-wajah-natty/`) | belum dijadwal (saran 1 Jan) | Izin Natty ADA. v2: tema sorry, teks Inggris, lagu Pamungkas (58–82 dtk) masuk langsung, wajah per-baris + nada foto. tsc lolos. Tata letak DISETUJUI (panel kode diturunkan ke Y 1340). **Tinggal render oleh pengguna** + caption posting |
