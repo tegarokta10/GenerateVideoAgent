@@ -1,10 +1,10 @@
-// Video "AI Bisa Bikin Game. Kenapa Aku Masih Belajar Ini?" (Coyote Time). Dibuka di Studio, TIDAK dirender oleh agen.
-// Naskah: proyek/gamedev-coyote-time/naskah.md (v3.1) · Rencana: rencana-adegan.md · Gaya: karakteristik.md
+// Video "Lompat Padahal Sudah Lewat Tepi?" (Coyote Time, Jurnal Belajar Video AI hal. 8). Dibuka di Studio, TIDAK dirender oleh agen.
+// Naskah: proyek/gamedev-coyote-time/naskah.md (v4) · Rencana: rencana-adegan.md · Gaya: karakteristik.md
 import React from "react";
 import { AbsoluteFill, Audio, staticFile } from "remotion";
 import { CaptionKertas, Wordmark } from "./alat";
-import { NAMA, TRANSKRIP, W } from "./gaya";
-import { Lembar1, Lembar2, Lembar3, Lembar4, Lembar5, Lembar6, Lembar7 } from "./lembar";
+import { LEMBAR, NAMA, TRANSKRIP, W } from "./gaya";
+import { KartuPenutup, Lembar1, Lembar2, Lembar3, Lembar4, Lembar5, Lembar6, Lembar7 } from "./lembar";
 
 export const CoyoteTime: React.FC = () => (
   <AbsoluteFill style={{ background: W.kertasBawah }}>
@@ -16,7 +16,8 @@ export const CoyoteTime: React.FC = () => (
     <Lembar5 />
     <Lembar6 />
     <Lembar7 />
-    <Wordmark />
+    <KartuPenutup />
+    <Wordmark sampai={LEMBAR[7][0] + 6} />
     <CaptionKertas kata={TRANSKRIP.kata} />
   </AbsoluteFill>
 );

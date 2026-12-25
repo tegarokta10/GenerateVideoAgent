@@ -1,8 +1,10 @@
-// Tujuh lembar sesuai proyek/gamedev-coyote-time/rencana-adegan.md.
+// Delapan lembar sesuai proyek/gamedev-coyote-time/rencana-adegan.md (v4: hook B + ciri khas Tegar).
+// Semua waktu dari gaya.ts (dibaca otomatis dari vo-transkrip.json).
 import React from "react";
-import { Easing, Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
-import { Goresan, Kanvas, KartuSelotip, Lembar, TegarDoodle, Tulis, klem, maju, mulus } from "./alat";
-import { K, LEMBAR, NAMA, W } from "./gaya";
+import { Img, OffthreadVideo, Sequence, interpolate, staticFile, useCurrentFrame } from "remotion";
+import { BadgeHook, BintangDi, Goresan, Kanvas, KartuSelotip, Lembar, Narator, TegarDoodle, Tulis, klem, maju, mulus } from "./alat";
+import { DURASI, FONT, FONT_TEGAR, H, K, LEMBAR, NAMA, SERI, W } from "./gaya";
+import { LevelGame, SEBERANG, TEPI, jalurLompat } from "./level";
 
 const KLIP = staticFile(`${NAMA}/aset/referensi/supertux-lompat-celah.mp4`);
 const SCREENSHOT = staticFile(`${NAMA}/aset/referensi/supertux-bonus-island.png`);
@@ -17,33 +19,31 @@ const KotakPrompt: React.FC<{ mulai: number }> = ({ mulai }) => (
   <Goresan d="M 90 200 L 890 204 L 886 330 L 92 326 Z" mulai={mulai} lama={16} warna={W.ungu} tebal={6} />
 );
 
-// ---------- LEMBAR 1: AI bikin game ----------
+// ---------- LEMBAR 1: hook B — "Kamu pernah lompat padahal kaki sudah lewat tepi?" ----------
+const L1 = { x: 100, y: 450 }; // posisi level di layar
 export const Lembar1: React.FC = () => {
   const f = useCurrentFrame();
-  const z = interpolate(f, [K.zoom, K.zoom + 28], [1, 2.2], { ...klem, easing: mulus });
-  const jarum = Math.min(360, Math.max(0, (f - K.menit) * 24));
+  const jalur = { mulaiLari: 10, diTepi: H.tepi, lompat: H.tepi + 12, mendarat: Math.max(H.tepi + 30, H.anehnya + 6) };
+  const p = jalurLompat(f, jalur);
+  const koin = Math.round((jalur.lompat + jalur.mendarat) / 2) - 4;
+  const dorong = interpolate(f, [H.tepi - 10, H.tepi + 10], [1, 1.12], { ...klem, easing: mulus });
   return (
     <Lembar mulai={LEMBAR[0][0]} selesai={LEMBAR[0][1]} urutan={0}>
-      <div style={{ position: "absolute", inset: 0, transform: `scale(${z})`, transformOrigin: "560px 700px" }}>
+      <div style={{ position: "absolute", inset: 0, transform: `scale(${dorong})`, transformOrigin: `${L1.x + TEPI.x}px ${L1.y + TEPI.y}px` }}>
         <Kanvas kunci="l1">
-          <KotakPrompt mulai={0} />
-          {/* jam "1 menit" */}
-          <Goresan d="M 835 235 A 30 30 0 1 1 834.9 235" mulai={K.menit} lama={8} tebal={5} />
-          {f >= K.menit ? (
-            <line x1={835} y1={265} x2={835 + 22 * Math.sin((jarum * Math.PI) / 180)} y2={265 - 22 * Math.cos((jarum * Math.PI) / 180)} stroke={W.tinta} strokeWidth={5} strokeLinecap="round" />
-          ) : null}
-          {/* layar game doodle */}
-          <Goresan d="M 90 400 L 890 404 L 888 900 L 92 896 Z" mulai={K.game} lama={8} tebal={6} />
-          <Goresan d="M 92 850 L 250 850 L 250 760 L 400 760 L 400 700 L 560 700 L 560 850 L 700 850 L 700 740 L 888 740" mulai={K.game + 4} lama={12} tebal={6} warna={W.ungu} />
-          <Goresan d="M 650 480 Q 680 450 715 470 Q 745 440 780 470 Q 810 470 800 500 L 660 500 Q 630 495 650 480" mulai={K.game + 10} lama={8} tebal={5} />
-          <TegarDoodle x={470} y={690} skala={0.32} mulai={K.game + 14} />
-          {/* tepi tebing dilingkari merah */}
-          <Goresan d="M 560 640 C 650 640 650 760 560 760 C 470 760 470 640 565 642" mulai={K.sekecil - 4} lama={10} warna={W.merah} tebal={6} />
+          <g transform={`translate(${L1.x} ${L1.y})`}>
+            <LevelGame mulai={0} zona={H.tepi - 4} koinDiambil={koin} />
+            <TegarDoodle x={p.x} y={p.y} skala={0.5} pose={p.pose} mulai={jalur.mulaiLari} />
+          </g>
         </Kanvas>
-        <Tulis teks="buatkan game lompat" mulai={K.ai} x={120} y={232} ukuran={60} warna={W.ungu} />
-        {f >= K.menit + 15 ? <Tulis teks="1 menit ✓" mulai={K.menit + 15} x={700} y={340} ukuran={36} /> : null}
-        <Tulis teks="!?" mulai={K.sekecil} x={610} y={590} ukuran={44} warna={W.merah} hurufPerFrame={1} />
+        <Tulis teks="!?" mulai={jalur.lompat} x={L1.x + TEPI.x + 40} y={L1.y + 70} ukuran={64} warna={W.merah} hurufPerFrame={1} />
+        <Kanvas kunci="l1b">
+          <Goresan d={`M ${L1.x + SEBERANG.x + 90} ${L1.y + 250} L ${L1.x + SEBERANG.x + 112} ${L1.y + 275} L ${L1.x + SEBERANG.x + 150} ${L1.y + 228}`} mulai={H.berhasil} lama={6} warna={W.merah} tebal={9} />
+        </Kanvas>
+        <BintangDi x={L1.x + SEBERANG.x + 40} y={L1.y + 170} mulai={H.berhasil} ukuran={40} />
       </div>
+      <BadgeHook teks="Kok bisa lompat?!" selesai={LEMBAR[0][1]} />
+      <Narator x={210} bawah={1235} tinggi={320} mulai={4} selesai={LEMBAR[0][1] + 10} />
     </Lembar>
   );
 };
@@ -53,69 +53,75 @@ export const Lembar2: React.FC = () => {
   const f = useCurrentFrame();
   const pasir = interpolate(f, [K.tepi - 24, K.tepi + 12], [1, 0], klem);
   const jamPasir = f >= K.tepi - 24 && f <= K.tepi + 30;
+  const m = K.klipMulai;
   return (
     <Lembar mulai={LEMBAR[1][0]} selesai={LEMBAR[1][1]} urutan={1}>
-      <Tulis teks="COYOTE TIME" mulai={K.namanya} x={90} y={150} ukuran={112} warna={W.merah} hurufPerFrame={0.9} />
-      <KartuSelotip x={90} y={380} w={900} h={506} masuk={K.klipMulai - 6}>
+      <Tulis teks="COYOTE TIME" mulai={K.namanya} x={90} y={170} ukuran={112} warna={W.merah} hurufPerFrame={0.9} />
+      <KartuSelotip x={90} y={390} w={900} h={506} masuk={m - 6}>
         {/* 0–0,4 dtk normal → 0,4–0,7 dtk diperlambat 0,25× (Tux di tepi) → lanjut normal */}
-        <Sequence from={K.klipMulai} durationInFrames={12} layout="none">
+        <Sequence from={m} durationInFrames={12} layout="none">
           <OffthreadVideo src={KLIP} muted style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </Sequence>
-        <Sequence from={K.klipMulai + 12} durationInFrames={36} layout="none">
+        <Sequence from={m + 12} durationInFrames={36} layout="none">
           <OffthreadVideo src={KLIP} muted trimBefore={12} playbackRate={0.25} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </Sequence>
-        <Sequence from={K.klipMulai + 48} durationInFrames={80} layout="none">
+        <Sequence from={m + 48} durationInFrames={80} layout="none">
           <OffthreadVideo src={KLIP} muted trimBefore={21} style={{ width: "100%", height: "100%", objectFit: "cover" }} />
         </Sequence>
       </KartuSelotip>
       <Kanvas kunci="l2">
-        <Goresan d="M 90 292 L 780 286" mulai={K.time} lama={8} warna={W.merah} tebal={6} />
-        <Goresan d="M 110 310 L 730 304" mulai={K.time + 6} lama={8} warna={W.merah} tebal={5} />
+        <Goresan d="M 90 312 L 780 306" mulai={K.time} lama={8} warna={W.merah} tebal={6} />
+        <Goresan d="M 110 330 L 730 324" mulai={K.time + 6} lama={8} warna={W.merah} tebal={5} />
         {jamPasir ? (
           <g>
-            <Goresan d="M 470 440 L 534 440 L 502 480 L 534 520 L 470 520 L 502 480 Z" mulai={K.tepi - 24} lama={8} warna={W.merah} tebal={6} />
-            <path d={`M ${502 - 24 * pasir} ${452 + 26 * (1 - pasir)} L ${502 + 24 * pasir} ${452 + 26 * (1 - pasir)} L 502 478 Z`} fill={W.merah} opacity={0.85} />
-            <path d={`M 480 516 L 524 516 L 502 ${516 - 30 * (1 - pasir)} Z`} fill={W.merah} opacity={0.85} />
+            <Goresan d="M 470 450 L 534 450 L 502 490 L 534 530 L 470 530 L 502 490 Z" mulai={K.tepi - 24} lama={8} warna={W.merah} tebal={6} />
+            <path d={`M ${502 - 24 * pasir} ${462 + 26 * (1 - pasir)} L ${502 + 24 * pasir} ${462 + 26 * (1 - pasir)} L 502 488 Z`} fill={W.merah} opacity={0.85} />
+            <path d={`M 480 526 L 524 526 L 502 ${526 - 30 * (1 - pasir)} Z`} fill={W.merah} opacity={0.85} />
           </g>
         ) : null}
-        <Goresan d="M 520 600 Q 640 470 760 590 M 742 568 L 760 590 L 734 596" mulai={K.lompat} lama={10} />
-        <Goresan d="M 860 400 L 885 428 L 935 372" mulai={K.sekejap} lama={6} warna={W.merah} tebal={8} />
+        <Goresan d="M 520 610 Q 640 480 760 600 M 742 578 L 760 600 L 734 606" mulai={K.lompat} lama={10} />
+        <Goresan d="M 860 410 L 885 438 L 935 382" mulai={K.lompat + 8} lama={6} warna={W.merah} tebal={8} />
       </Kanvas>
-      <Kredit teks={KREDIT_KLIP} y={902} mulai={K.klipMulai} />
+      <Kredit teks={KREDIT_KLIP} y={912} mulai={m} />
+      <Tulis teks="jeda sekejap = zona coyote" mulai={K.sekejap} x={540} y={980} ukuran={44} rata="center" warna={W.merah} hurufPerFrame={2} />
     </Lembar>
   );
 };
 
-// ---------- LEMBAR 3: tanpa jeda vs dengan jeda ----------
+// ---------- LEMBAR 3: tanpa jeda vs dengan jeda (dua level mini) ----------
+const MINI = 0.5;
+const KIRI = { x: 70, y: 560 };
+const KANAN = { x: 545, y: 560 };
 export const Lembar3: React.FC = () => {
   const f = useCurrentFrame();
-  // kiri: lari ke tepi lalu jatuh
-  const kx = interpolate(f, [K.tanpa + 4, K.tanpa + 30], [150, 375], klem);
-  const ky = interpolate(f, [K.tanpa + 30, K.tanpa + 50], [700, 1010], { ...klem, easing: Easing.in(Easing.quad) });
-  const poseKiri = f < K.tanpa + 30 ? "lari" : f < K.curang ? "jatuh" : "kesal";
-  // kanan: lari ke tepi lalu melompat ke seberang
-  const lx = interpolate(f, [K.pemain + 2, K.pemain + 24, K.pemain + 44], [610, 755, 885], klem);
-  const ly = f < K.pemain + 24 ? 700 : 760 - 60 * Math.sin(Math.PI * Math.min(1, (f - K.pemain - 24) / 20)) - (f < K.pemain + 44 ? 0 : 0);
-  const poseKanan = f < K.pemain + 24 ? "lari" : f < K.pemain + 44 ? "lompat" : "diam";
+  const kiri = jalurLompat(f, { mulaiLari: K.tanpa + 2, diTepi: K.tanpa + 24, lompat: K.tanpa + 26, mendarat: 0, jatuh: true });
+  const kanan = jalurLompat(f, { mulaiLari: K.pemain, diTepi: K.pemain + 20, lompat: K.pemain + 30, mendarat: K.pemain + 46 });
+  const poseKiri = f >= K.curang ? "kesal" : kiri.pose;
   return (
     <Lembar mulai={LEMBAR[2][0]} selesai={LEMBAR[2][1]} urutan={2} cara="dorong">
       <Kanvas kunci="l3">
-        <Goresan d="M 540 180 L 538 1080" mulai={K.tanpa} lama={10} tebal={5} />
-        <Goresan d="M 90 700 L 380 700 L 380 1060" mulai={K.tanpa} lama={10} warna={W.ungu} tebal={6} />
-        <TegarDoodle x={kx} y={poseKiri === "lari" ? 700 : ky} skala={0.45} pose={poseKiri} mulai={K.tanpa + 4} />
-        <Goresan d="M 140 520 Q 120 470 170 470 Q 180 430 230 450 Q 270 420 300 460 Q 350 460 330 510 Q 330 550 280 540 Q 240 570 200 545 Q 150 560 140 520" mulai={K.curang} lama={10} warna={W.merah} tebal={5} />
-        {f >= K.pemain ? <Goresan d="M 580 700 L 760 700 L 760 1060 M 860 760 L 940 760 L 940 1060" mulai={K.pemain} lama={10} warna={W.ungu} tebal={6} /> : null}
-        <TegarDoodle x={lx} y={ly} skala={0.45} pose={poseKanan} mulai={K.pemain + 2} />
-        <Goresan d="M 905 700 L 925 722 L 965 676" mulai={K.pemain + 46} lama={6} warna={W.merah} tebal={7} />
-        <Goresan d="M 740 560 Q 740 470 830 470 Q 920 470 920 545 Q 920 610 830 610 Q 790 610 770 600 L 740 630 L 752 590 Q 740 578 740 560" mulai={K.merasakannya - 20} lama={10} tebal={5} />
-        {f >= K.merasakannya ? <Goresan d="M 790 545 L 880 525" mulai={K.merasakannya} lama={5} warna={W.merah} tebal={6} /> : null}
+        <Goresan d="M 525 440 L 523 1080" mulai={K.tanpa} lama={10} tebal={5} />
+        <g transform={`translate(${KIRI.x} ${KIRI.y}) scale(${MINI})`}>
+          <LevelGame mulai={K.tanpa - 6} zona={null} />
+          <TegarDoodle x={kiri.x} y={kiri.y} skala={0.8} pose={poseKiri} mulai={K.tanpa + 2} />
+        </g>
+        {f >= K.pemain - 8 ? (
+          <g transform={`translate(${KANAN.x} ${KANAN.y}) scale(${MINI})`}>
+            <LevelGame mulai={K.pemain - 8} zona={K.pemain + 10} koinDiambil={K.pemain + 36} />
+            <TegarDoodle x={kanan.x} y={kanan.y} skala={0.8} pose={kanan.pose} mulai={K.pemain} />
+          </g>
+        ) : null}
+        <Goresan d="M 150 870 Q 130 830 175 828 Q 185 795 230 810 Q 265 785 295 815 Q 340 815 322 855 Q 322 890 278 882 Q 240 905 205 885 Q 160 900 150 870" mulai={K.curang} lama={10} warna={W.merah} tebal={5} />
+        <Goresan d="M 700 900 Q 700 840 790 840 Q 880 840 880 890 Q 880 940 790 940 Q 750 940 730 932 L 700 960 L 712 925 Q 700 915 700 900" mulai={K.merasakannya - 20} lama={10} tebal={5} />
+        {f >= K.merasakannya ? <Goresan d="M 745 890 L 835 872" mulai={K.merasakannya} lama={5} warna={W.merah} tebal={6} /> : null}
       </Kanvas>
-      <Tulis teks="tanpa jeda" mulai={K.tanpa + 2} x={110} y={190} ukuran={50} />
-      <Tulis teks="dengan jeda" mulai={K.pemain} x={580} y={190} ukuran={50} />
-      <Tulis teks="curang!" mulai={K.curang + 6} x={168} y={470} ukuran={54} warna={W.merah} />
-      <Tulis teks="??" mulai={K.merasakannya - 12} x={800} y={500} ukuran={56} />
-      <Tulis teks="enak!" mulai={K.merasakannya + 4} x={790} y={545} ukuran={46} warna={W.merah} />
-      <Tulis teks="Dipakai juga di Celeste (2018)" mulai={K.merasakannya + 6} x={540} y={1090} ukuran={34} tebal={400} rata="center" hurufPerFrame={3} />
+      <Tulis teks="tanpa jeda" mulai={K.tanpa + 2} x={90} y={450} ukuran={50} />
+      <Tulis teks="dengan jeda" mulai={K.pemain} x={560} y={450} ukuran={50} />
+      <Tulis teks="curang!" mulai={K.curang + 6} x={178} y={826} ukuran={50} warna={W.merah} />
+      <Tulis teks="??" mulai={K.merasakannya - 12} x={760} y={850} ukuran={52} />
+      <Tulis teks="enak!" mulai={K.merasakannya + 4} x={745} y={880} ukuran={44} warna={W.merah} />
+      <BintangDi x={800} y={780} mulai={K.merasakannya + 4} />
+      <Tulis teks="Dipakai juga di Celeste (2018)" mulai={K.merasakannya + 6} x={540} y={1060} ukuran={34} tebal={400} rata="center" hurufPerFrame={3} />
     </Lembar>
   );
 };
@@ -123,31 +129,31 @@ export const Lembar3: React.FC = () => {
 // ---------- LEMBAR 4: AI menulis kode, tidak memegang stik ----------
 export const Lembar4: React.FC = () => {
   const f = useCurrentFrame();
-  const z = interpolate(f, [K.stiknya, K.stiknya + 23], [1, 1.25], { ...klem, easing: mulus });
+  const z = interpolate(f, [K.stiknya, K.stiknya + 23], [1, 1.2], { ...klem, easing: mulus });
   const baris = [0, 1, 2, 3, 4, 5];
   return (
     <Lembar mulai={LEMBAR[3][0]} selesai={LEMBAR[3][1]} urutan={3}>
       <div style={{ position: "absolute", inset: 0, transform: `scale(${z})`, transformOrigin: "700px 790px" }}>
         <Kanvas kunci="l4">
-          {/* robot */}
           <Goresan d="M 220 420 L 380 420 L 380 540 L 220 540 Z M 300 420 L 300 370 M 290 362 L 310 362 M 255 470 L 255 485 M 345 470 L 345 485 M 265 515 L 335 515" mulai={K.ai2 - 10} lama={12} warna={W.ungu} tebal={6} />
           <Goresan d="M 200 560 L 400 560 L 410 800 L 190 800 Z" mulai={K.ai2 - 2} lama={10} warna={W.ungu} tebal={6} />
           <Goresan d="M 400 610 L 500 690 L 530 680" mulai={K.ai2 + 4} lama={8} warna={W.ungu} tebal={6} />
-          {/* layar kode */}
           <Goresan d="M 520 300 L 900 300 L 900 560 L 520 560 Z" mulai={K.ai2} lama={10} tebal={6} />
           {baris.map((i) => (
             <Goresan key={i} d={`M 545 ${335 + i * 36} L ${600 + ((i * 97) % 240)} ${335 + i * 36}`} mulai={K.ai2 + 10 + i * 6} lama={5} warna={i % 2 ? W.ungu : W.tinta} tebal={6} />
           ))}
           <Goresan d="M 850 520 L 868 540 L 895 505" mulai={K.kodenya} lama={6} warna={W.merah} tebal={7} />
-          {/* meja & stik */}
           <Goresan d="M 470 830 L 940 826" mulai={K.ai3 - 10} lama={8} tebal={6} />
-          {f < K.aneh ? <Goresan d="M 650 770 Q 650 750 680 750 L 740 750 Q 770 750 770 770 L 775 805 Q 775 820 755 815 L 735 800 L 685 800 L 665 815 Q 645 820 645 805 Z M 680 768 L 680 782 M 673 775 L 687 775 M 740 772 L 742 774" mulai={K.ai3} lama={12} tebal={5} /> : null}
+          {f < K.aneh ? (
+            <Goresan d="M 650 770 Q 650 750 680 750 L 740 750 Q 770 750 770 770 L 775 805 Q 775 820 755 815 L 735 800 L 685 800 L 665 815 Q 645 820 645 805 Z M 680 768 L 680 782 M 673 775 L 687 775 M 740 772 L 742 774" mulai={K.ai3} lama={12} tebal={5} />
+          ) : null}
           <Goresan d="M 560 735 L 600 775 M 600 735 L 560 775" mulai={K.stiknya} lama={6} warna={W.merah} tebal={6} />
           <TegarDoodle x={800} y={790} skala={0.55} pose={f >= K.aneh + 6 ? "pegang" : "diam"} mulai={K.aneh - 8} arah={-1} />
           <Goresan d="M 470 610 Q 560 580 690 640 M 668 620 L 690 640 L 664 652" mulai={K.kamu} lama={8} warna={W.merah} tebal={7} />
         </Kanvas>
         <Tulis teks="kok aneh?" mulai={K.aneh + 4} x={700} y={560} ukuran={48} />
         <Tulis teks="kamu" mulai={K.kamu + 4} x={420} y={560} ukuran={56} warna={W.merah} />
+        <BintangDi x={400} y={520} mulai={K.kamu + 4} />
       </div>
     </Lembar>
   );
@@ -163,7 +169,7 @@ export const Lembar5: React.FC = () => {
   return (
     <Lembar mulai={LEMBAR[4][0]} selesai={LEMBAR[4][1]} urutan={4}>
       <div style={{ position: "absolute", inset: 0, transform: `translateY(${geser}px)` }}>
-        <KartuSelotip x={90} y={160} w={900} h={210} masuk={K.studi - 6}>
+        <KartuSelotip x={90} y={180} w={900} h={210} masuk={K.studi - 6}>
           <Tulis teks="Anthropic · Jan 2026" mulai={K.studi} x={30} y={24} ukuran={58} hurufPerFrame={2} />
           <Tulis teks="uji acak · 52 developer" mulai={K.studi + 12} x={30} y={104} ukuran={44} tebal={400} hurufPerFrame={2} />
         </KartuSelotip>
@@ -171,13 +177,12 @@ export const Lembar5: React.FC = () => {
           <Goresan d="M 160 820 L 900 816" mulai={K.menyuruh - 6} lama={8} tebal={6} />
           {b1 > 0 ? <rect x={230} y={820 - b1} width={160} height={b1} fill={W.ungu} opacity={0.85} stroke={W.tinta} strokeWidth={5} /> : null}
           {b2 > 0 ? <rect x={560} y={820 - b2} width={160} height={b2} fill={W.merah} opacity={0.85} stroke={W.tinta} strokeWidth={5} /> : null}
-          {/* bohlam */}
           <Goresan d="M 270 1180 L 430 1180 L 425 1240 L 275 1240 Z" mulai={K.bertanya} lama={8} tebal={5} />
           <Goresan d="M 350 1120 A 45 45 0 1 1 349.9 1120 M 330 1215 L 370 1215" mulai={K.bertanya + 6} lama={8} warna="rgba(27,28,32,0.35)" tebal={5} />
           <Goresan d="M 720 1120 A 45 45 0 1 1 719.9 1120 M 700 1215 L 740 1215" mulai={K.kenapa + 4} lama={8} tebal={5} />
           {terang > 0 ? (
             <g opacity={terang} stroke={W.merah} strokeWidth={6} strokeLinecap="round">
-              <circle cx={720} cy={1165} r={38} fill="rgba(255,214,90,0.6)" stroke="none" />
+              <circle cx={720} cy={1165} r={38} fill="rgba(255,200,61,0.7)" stroke="none" />
               <path d="M 720 1090 L 720 1060 M 790 1110 L 812 1088 M 650 1110 L 628 1088 M 805 1165 L 835 1165 M 635 1165 L 605 1165" />
             </g>
           ) : null}
@@ -191,6 +196,7 @@ export const Lembar5: React.FC = () => {
         <Tulis teks="buatkan" mulai={K.bertanya + 2} x={350} y={1188} ukuran={36} rata="center" />
         <Tulis teks="kenapa?" mulai={K.kenapa} x={720} y={1232} ukuran={50} warna={W.merah} rata="center" />
         <Tulis teks="bertanya = tetap paham" mulai={K.paham + 4} x={540} y={1300} ukuran={44} rata="center" />
+        <BintangDi x={760} y={1040} mulai={K.paham} ukuran={36} />
       </div>
     </Lembar>
   );
@@ -199,8 +205,7 @@ export const Lembar5: React.FC = () => {
 // ---------- LEMBAR 6: belajar lebih lambat ----------
 export const Lembar6: React.FC = () => {
   const f = useCurrentFrame();
-  const sudut = Math.max(0, f - K.lambat) * 14;
-  const jam = (sudut * Math.PI) / 180;
+  const jam = ((Math.max(0, f - K.lambat) * 14) * Math.PI) / 180;
   return (
     <Lembar mulai={LEMBAR[5][0]} selesai={LEMBAR[5][1]} urutan={5}>
       <Kanvas kunci="l6">
@@ -242,6 +247,7 @@ export const Lembar7: React.FC = () => {
         <Kanvas kunci="l7b">
           <Goresan d="M 850 420 L 875 448 L 925 392" mulai={K.time2 + 8} lama={6} warna={W.merah} tebal={9} />
         </Kanvas>
+        <BintangDi x={820} y={350} mulai={K.time2 + 8} ukuran={40} />
         <Kredit teks={KREDIT_SS} y={922} mulai={K.time2} />
       </div>
       <Kanvas kunci="l7c">
@@ -251,3 +257,33 @@ export const Lembar7: React.FC = () => {
     </Lembar>
   );
 };
+
+// ---------- LEMBAR 8: kartu penutup 2,5 dtk (ciri khas Tegar) ----------
+export const KartuPenutup: React.FC = () => {
+  const [mulai] = LEMBAR[7];
+  const f = useCurrentFrame();
+  return (
+    <Lembar mulai={mulai} selesai={DURASI + 20} urutan={7}>
+      <Tulis teks="AI yang nulis," mulai={mulai + 4} x={540} y={330} ukuran={84} rata="center" hurufPerFrame={2} />
+      <Tulis teks="kamu yang ngerasain." mulai={mulai + 14} x={540} y={440} ukuran={84} rata="center" warna={W.merah} hurufPerFrame={2} />
+      <Kanvas kunci="l8">
+        <Goresan d="M 230 560 L 850 552" mulai={mulai + 26} lama={10} warna={W.merah} tebal={6} />
+      </Kanvas>
+      <BintangDi x={820} y={420} mulai={mulai + 30} ukuran={40} />
+      <div style={{ position: "absolute", left: 0, right: 0, top: 640, textAlign: "center", opacity: maju(f, mulai + 18, 10) }}>
+        <div style={{ fontFamily: FONT_TEGAR, fontWeight: 800, fontSize: 120, color: W.tinta, lineHeight: 1 }}>
+          TV<span style={{ color: W.ungu }}>.</span>
+        </div>
+        <div style={{ display: "inline-block", marginTop: 24, background: W.ungu, color: "#FFFFFF", fontFamily: FONT_TEGAR, fontWeight: 800, fontSize: 46, padding: "10px 34px", borderRadius: 999 }}>
+          Tegar Virdan
+        </div>
+        <div style={{ marginTop: 22, fontFamily: FONT_TEGAR, fontWeight: 600, fontSize: 30, color: W.tinta, opacity: 0.7 }}>{SERI}</div>
+      </div>
+      <Narator x={790} bawah={1240} tinggi={300} mulai={mulai} selesai={DURASI + 20} nama="Tegar" />
+      <div style={{ position: "absolute", left: 90, top: 1100, fontFamily: FONT, fontSize: 30, color: "rgba(27,28,32,0.55)", opacity: maju(f, mulai + 20, 10) }}>
+        Klip & gambar: SuperTux (GPL), Wikimedia Commons
+      </div>
+    </Lembar>
+  );
+};
+
