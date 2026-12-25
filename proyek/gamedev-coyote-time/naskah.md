@@ -29,7 +29,7 @@
 | 37,7–40,8 | KENDALA | Memang belajar lebih lambat daripada sekadar menyuruh. | Jam dinding doodle berputar cepat, Tegar mencoret catatan | — |
 | 41,5–44,7 | HASIL | Tapi karena tahu namanya, aku bisa minta dengan tepat. | Kotak prompt baru ditulis huruf demi huruf | — |
 | 45,0–46,1 | HASIL | Tambahkan coyote time. | Teks prompt: **"tambahkan coyote time"** → screenshot SuperTux (`supertux-bonus-island.png`) muncul dengan centang ✓ | Kredit kecil screenshot |
-| 46,9–49,2 | AJAKAN | Trik kecil apa lagi yang bikin game terasa enak? | Kotak komentar spidol: "Tulis di komentar ↓" | — |
+| 46,9–49,2 | AJAKAN | Trik kecil apa lagi yang bikin game punya rasa? | Kotak komentar spidol: "Tulis di komentar ↓" | — |
 
 Jumlah kata narasi: lihat `vo-template.md`. Setiap kalimat ≤ 64 karakter.
 

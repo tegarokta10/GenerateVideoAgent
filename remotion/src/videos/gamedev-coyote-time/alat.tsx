@@ -413,42 +413,38 @@ export const BadgeHook: React.FC<{ teks: string; selesai: number }> = ({ teks, s
 };
 
 // ---------- AI Tegar (narator) dengan lip-sync ----------
-const RENTANG_BICARA = (() => {
-  const hasil: { mulai: number; selesai: number }[] = [];
-  for (const k of TRANSKRIP.kata) {
-    const akhir = hasil[hasil.length - 1];
-    if (akhir && k.mulai - akhir.selesai < 0.25) akhir.selesai = Math.max(akhir.selesai, k.selesai);
-    else hasil.push({ mulai: k.mulai, selesai: k.selesai });
-  }
-  return hasil;
-})();
+// Set "GTA" dari video gta-tidak-pernah-rilis: gambar diam & bicara POSENYA SAMA, hanya mulut yang berubah,
+// jadi lip-sync per kata tidak membuat tangan muncul-hilang.
+const KATA_BICARA = TRANSKRIP.kata;
+const mulutBuka = (t: number) =>
+  KATA_BICARA.some((k) => {
+    if (t < k.mulai || t > k.selesai) return false;
+    const lama = (k.selesai - k.mulai) * 30;
+    const di = (t - k.mulai) * 30;
+    if (lama > 5 && di > lama - 2) return false; // tutup 2 frame terakhir kata
+    if (lama > 14 && Math.floor(di) % 11 >= 8) return false; // kata panjang: buka-tutup
+    return true;
+  });
 
-/**
- * AI Tegar: gambar bicara di bawah, gambar diam di atas (opacity 0 saat bicara), crossfade per kalimat
- * karena pose tangan berbeda. Melayang, miring halus, glow ungu, pill nama (TegarVideo/VideoPooling/SKILL.md §3).
- */
-export const Narator: React.FC<{ x: number; bawah: number; tinggi: number; mulai: number; selesai: number; nama?: string }> = ({
+type PoseNarator = "bicara" | "hook" | "keren";
+export const Narator: React.FC<{ x: number; bawah: number; tinggi: number; mulai: number; selesai: number; nama?: string; pose?: PoseNarator }> = ({
   x,
   bawah,
   tinggi,
   mulai,
   selesai,
   nama = "Tegar",
+  pose = "bicara",
 }) => {
   const f = useCurrentFrame();
   if (f < mulai || f > selesai) return null;
-  const t = f / 30;
-  let bicara = 0;
-  for (const r of RENTANG_BICARA) {
-    const naik = interpolate(t, [r.mulai - 0.12, r.mulai], [0, 1], klem);
-    const turun = interpolate(t, [r.selesai, r.selesai + 0.12], [1, 0], klem);
-    bicara = Math.max(bicara, Math.min(naik, turun));
-  }
+  const buka = pose === "bicara" && mulutBuka(f / 30);
   const masuk = spring({ frame: f - mulai, fps: 30, config: { damping: 200 } });
   const keluar = interpolate(f, [selesai - 8, selesai], [0, 1], klem);
-  const lebar = (tinggi * 711) / 900;
+  const lebar = (tinggi * 801) / 900;
   const melayang = Math.sin(f / 20) * 8;
   const miring = Math.sin(f / 30) * 1.5;
+  const gambar = pose === "bicara" ? (buka ? "gta-bicara" : "gta-diam") : `gta-${pose}`;
   return (
     <div
       style={{
@@ -461,12 +457,35 @@ export const Narator: React.FC<{ x: number; bawah: number; tinggi: number; mulai
         transform: `rotate(${miring}deg)`,
       }}
     >
-      <div style={{ position: "absolute", left: "10%", top: "20%", width: "80%", height: "70%", borderRadius: "50%", background: `radial-gradient(circle, rgba(82,33,230,${0.3 + 0.12 * Math.sin(f / 15)}) 0%, rgba(82,33,230,0) 70%)` }} />
-      <Img src={staticFile(`${NAMA}/aset/karakter/narator-bicara.png`)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} />
-      <Img src={staticFile(`${NAMA}/aset/karakter/narator-diam.png`)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%", opacity: 1 - bicara }} />
+      <div style={{ position: "absolute", left: "10%", top: "15%", width: "80%", height: "75%", borderRadius: "50%", background: `radial-gradient(circle, rgba(82,33,230,${0.3 + 0.12 * Math.sin(f / 15)}) 0%, rgba(82,33,230,0) 70%)` }} />
+      <Img src={staticFile(`${NAMA}/aset/karakter/${gambar}.png`)} style={{ position: "absolute", inset: 0, width: "100%", height: "100%" }} />
       <div style={{ position: "absolute", left: "50%", bottom: -6, transform: "translateX(-50%)", background: W.ungu, color: "#FFFFFF", fontFamily: FONT_TEGAR, fontWeight: 800, fontSize: Math.max(30, tinggi * 0.11), padding: "6px 24px", borderRadius: 999, whiteSpace: "nowrap" }}>
         {nama}
       </div>
     </div>
+  );
+};
+
+// ---------- Tegar pixel (tokoh di dalam level game) ----------
+// Dari video bullet-pooling (tegar-pixel-diam/bicara, 277x352). Dipakai di dalam <svg>; (x, y) = posisi kaki.
+type PosePixel = "diam" | "lari" | "lompat" | "jatuh" | "kesal";
+export const TegarPixel: React.FC<{ x: number; y: number; tinggi?: number; pose?: PosePixel; mulai?: number }> = ({
+  x,
+  y,
+  tinggi = 120,
+  pose = "diam",
+  mulai = 0,
+}) => {
+  const f = useCurrentFrame();
+  if (f < mulai) return null;
+  const lebar = (tinggi * 277) / 352;
+  const loncat = pose === "lari" ? Math.abs(Math.sin((f - mulai) * 0.7)) * 8 : 0;
+  const putar = pose === "lompat" ? -10 : pose === "jatuh" ? 25 + (f % 20) * 3 : 0;
+  const gambar = pose === "kesal" || pose === "jatuh" ? "pixel-bicara" : "pixel-diam";
+  return (
+    <g transform={`translate(${x} ${y - loncat}) rotate(${putar})`}>
+      <ellipse cx={0} cy={2} rx={lebar * 0.35} ry={6} fill="rgba(27,28,32,0.18)" />
+      <image href={staticFile(`${NAMA}/aset/karakter/${gambar}.png`)} x={-lebar / 2} y={-tinggi} width={lebar} height={tinggi} style={{ imageRendering: "pixelated" }} />
+    </g>
   );
 };
