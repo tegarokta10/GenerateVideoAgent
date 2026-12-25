@@ -1,0 +1,540 @@
+{
+  "durasi": 51.225,
+  "kata": [
+    {
+      "kata": "PC",
+      "mulai": 0.0,
+      "selesai": 0.28
+    },
+    {
+      "kata": "temanmu",
+      "mulai": 0.28,
+      "selesai": 0.84
+    },
+    {
+      "kata": "dua",
+      "mulai": 0.84,
+      "selesai": 1.14
+    },
+    {
+      "kata": "kali",
+      "mulai": 1.14,
+      "selesai": 1.4
+    },
+    {
+      "kata": "lebih",
+      "mulai": 1.4,
+      "selesai": 1.62
+    },
+    {
+      "kata": "kencang.",
+      "mulai": 1.62,
+      "selesai": 2.0
+    },
+    {
+      "kata": "Kenapa",
+      "mulai": 2.42,
+      "selesai": 2.76
+    },
+    {
+      "kata": "karakternya",
+      "mulai": 2.76,
+      "selesai": 3.34
+    },
+    {
+      "kata": "tidak",
+      "mulai": 3.34,
+      "selesai": 3.52
+    },
+    {
+      "kata": "lari",
+      "mulai": 3.52,
+      "selesai": 3.88
+    },
+    {
+      "kata": "dua",
+      "mulai": 3.88,
+      "selesai": 4.06
+    },
+    {
+      "kata": "kali",
+      "mulai": 4.06,
+      "selesai": 4.32
+    },
+    {
+      "kata": "lebih",
+      "mulai": 4.32,
+      "selesai": 4.5
+    },
+    {
+      "kata": "cepat?",
+      "mulai": 4.5,
+      "selesai": 4.86
+    },
+    {
+      "kata": "Jawabannya,",
+      "mulai": 5.8,
+      "selesai": 6.46
+    },
+    {
+      "kata": "delta",
+      "mulai": 6.82,
+      "selesai": 7.12
+    },
+    {
+      "kata": "time.",
+      "mulai": 7.12,
+      "selesai": 7.64
+    },
+    {
+      "kata": "Game",
+      "mulai": 8.06,
+      "selesai": 8.34
+    },
+    {
+      "kata": "menggambar",
+      "mulai": 8.34,
+      "selesai": 8.86
+    },
+    {
+      "kata": "ulang",
+      "mulai": 8.86,
+      "selesai": 9.16
+    },
+    {
+      "kata": "layar",
+      "mulai": 9.16,
+      "selesai": 9.54
+    },
+    {
+      "kata": "berkali-kali",
+      "mulai": 9.54,
+      "selesai": 10.24
+    },
+    {
+      "kata": "tiap",
+      "mulai": 10.24,
+      "selesai": 10.5
+    },
+    {
+      "kata": "detik.",
+      "mulai": 10.5,
+      "selesai": 10.82
+    },
+    {
+      "kata": "Tiap",
+      "mulai": 11.2,
+      "selesai": 11.52
+    },
+    {
+      "kata": "gambar",
+      "mulai": 11.52,
+      "selesai": 11.98
+    },
+    {
+      "kata": "disebut",
+      "mulai": 11.98,
+      "selesai": 12.4
+    },
+    {
+      "kata": "frame.",
+      "mulai": 12.4,
+      "selesai": 12.72
+    },
+    {
+      "kata": "Jumlahnya",
+      "mulai": 13.22,
+      "selesai": 13.8
+    },
+    {
+      "kata": "per",
+      "mulai": 13.8,
+      "selesai": 14.0
+    },
+    {
+      "kata": "detik",
+      "mulai": 14.0,
+      "selesai": 14.36
+    },
+    {
+      "kata": "FPS.",
+      "mulai": 14.36,
+      "selesai": 14.84
+    },
+    {
+      "kata": "Misalnya,",
+      "mulai": 15.62,
+      "selesai": 16.02
+    },
+    {
+      "kata": "tiap",
+      "mulai": 16.6,
+      "selesai": 16.9
+    },
+    {
+      "kata": "frame",
+      "mulai": 16.9,
+      "selesai": 17.26
+    },
+    {
+      "kata": "karakter",
+      "mulai": 17.26,
+      "selesai": 17.78
+    },
+    {
+      "kata": "maju",
+      "mulai": 17.78,
+      "selesai": 18.18
+    },
+    {
+      "kata": "lima",
+      "mulai": 18.18,
+      "selesai": 18.44
+    },
+    {
+      "kata": "langkah.",
+      "mulai": 18.44,
+      "selesai": 18.78
+    },
+    {
+      "kata": "Di",
+      "mulai": 19.22,
+      "selesai": 19.46
+    },
+    {
+      "kata": "120",
+      "mulai": 19.46,
+      "selesai": 19.88
+    },
+    {
+      "kata": "FPS,",
+      "mulai": 19.88,
+      "selesai": 20.66
+    },
+    {
+      "kata": "ia",
+      "mulai": 21.16,
+      "selesai": 21.3
+    },
+    {
+      "kata": "maju",
+      "mulai": 21.3,
+      "selesai": 21.6
+    },
+    {
+      "kata": "dua",
+      "mulai": 21.6,
+      "selesai": 21.78
+    },
+    {
+      "kata": "kali",
+      "mulai": 21.78,
+      "selesai": 22.1
+    },
+    {
+      "kata": "lebih",
+      "mulai": 22.1,
+      "selesai": 22.34
+    },
+    {
+      "kata": "jauh.",
+      "mulai": 22.34,
+      "selesai": 22.68
+    },
+    {
+      "kata": "Ini",
+      "mulai": 23.02,
+      "selesai": 23.22
+    },
+    {
+      "kata": "pernah",
+      "mulai": 23.22,
+      "selesai": 23.48
+    },
+    {
+      "kata": "terjadi",
+      "mulai": 23.48,
+      "selesai": 23.82
+    },
+    {
+      "kata": "sungguhan.",
+      "mulai": 23.82,
+      "selesai": 24.3
+    },
+    {
+      "kata": "Di",
+      "mulai": 24.68,
+      "selesai": 24.88
+    },
+    {
+      "kata": "Dark",
+      "mulai": 24.88,
+      "selesai": 25.06
+    },
+    {
+      "kata": "Souls",
+      "mulai": 25.06,
+      "selesai": 25.32
+    },
+    {
+      "kata": "2",
+      "mulai": 25.32,
+      "selesai": 25.66
+    },
+    {
+      "kata": "versi",
+      "mulai": 25.66,
+      "selesai": 26.14
+    },
+    {
+      "kata": "60",
+      "mulai": 26.14,
+      "selesai": 26.6
+    },
+    {
+      "kata": "FPS,",
+      "mulai": 26.6,
+      "selesai": 27.16
+    },
+    {
+      "kata": "senjata",
+      "mulai": 27.66,
+      "selesai": 28.02
+    },
+    {
+      "kata": "lebih",
+      "mulai": 28.02,
+      "selesai": 28.22
+    },
+    {
+      "kata": "cepat",
+      "mulai": 28.22,
+      "selesai": 28.48
+    },
+    {
+      "kata": "rusak.",
+      "mulai": 28.48,
+      "selesai": 28.82
+    },
+    {
+      "kata": "Kerusakannya",
+      "mulai": 28.82,
+      "selesai": 29.9
+    },
+    {
+      "kata": "ikut",
+      "mulai": 29.9,
+      "selesai": 30.32
+    },
+    {
+      "kata": "FPS.",
+      "mulai": 30.32,
+      "selesai": 30.66
+    },
+    {
+      "kata": "Akhirnya",
+      "mulai": 31.34,
+      "selesai": 31.86
+    },
+    {
+      "kata": "diperbaiki",
+      "mulai": 31.86,
+      "selesai": 32.66
+    },
+    {
+      "kata": "lewat",
+      "mulai": 32.66,
+      "selesai": 32.94
+    },
+    {
+      "kata": "patch.",
+      "mulai": 32.94,
+      "selesai": 33.26
+    },
+    {
+      "kata": "Solusinya",
+      "mulai": 33.74,
+      "selesai": 34.4
+    },
+    {
+      "kata": "gerakan",
+      "mulai": 34.4,
+      "selesai": 35.14
+    },
+    {
+      "kata": "dikali",
+      "mulai": 35.14,
+      "selesai": 35.58
+    },
+    {
+      "kata": "waktu",
+      "mulai": 35.58,
+      "selesai": 35.9
+    },
+    {
+      "kata": "antar",
+      "mulai": 35.9,
+      "selesai": 36.34
+    },
+    {
+      "kata": "frame.",
+      "mulai": 36.34,
+      "selesai": 36.6
+    },
+    {
+      "kata": "Frame",
+      "mulai": 36.94,
+      "selesai": 37.2
+    },
+    {
+      "kata": "cepat,",
+      "mulai": 37.2,
+      "selesai": 37.64
+    },
+    {
+      "kata": "langkah",
+      "mulai": 37.92,
+      "selesai": 38.16
+    },
+    {
+      "kata": "kecil.",
+      "mulai": 38.16,
+      "selesai": 38.52
+    },
+    {
+      "kata": "Frame",
+      "mulai": 38.96,
+      "selesai": 39.28
+    },
+    {
+      "kata": "lambat,",
+      "mulai": 39.28,
+      "selesai": 39.76
+    },
+    {
+      "kata": "langkah",
+      "mulai": 39.98,
+      "selesai": 40.26
+    },
+    {
+      "kata": "besar.",
+      "mulai": 40.26,
+      "selesai": 40.5
+    },
+    {
+      "kata": "Hasilnya",
+      "mulai": 41.06,
+      "selesai": 41.68
+    },
+    {
+      "kata": "satu",
+      "mulai": 41.68,
+      "selesai": 42.12
+    },
+    {
+      "kata": "detik",
+      "mulai": 42.12,
+      "selesai": 42.46
+    },
+    {
+      "kata": "tetap",
+      "mulai": 42.46,
+      "selesai": 42.82
+    },
+    {
+      "kata": "sama",
+      "mulai": 42.82,
+      "selesai": 42.96
+    },
+    {
+      "kata": "jauh.",
+      "mulai": 42.96,
+      "selesai": 43.62
+    },
+    {
+      "kata": "Tapi",
+      "mulai": 43.78,
+      "selesai": 44.1
+    },
+    {
+      "kata": "delta",
+      "mulai": 44.1,
+      "selesai": 44.5
+    },
+    {
+      "kata": "time",
+      "mulai": 44.5,
+      "selesai": 44.88
+    },
+    {
+      "kata": "tidak",
+      "mulai": 44.88,
+      "selesai": 45.08
+    },
+    {
+      "kata": "menambah",
+      "mulai": 45.08,
+      "selesai": 45.6
+    },
+    {
+      "kata": "FPS.",
+      "mulai": 45.6,
+      "selesai": 45.9
+    },
+    {
+      "kata": "Di",
+      "mulai": 46.62,
+      "selesai": 46.78
+    },
+    {
+      "kata": "PC",
+      "mulai": 46.78,
+      "selesai": 46.96
+    },
+    {
+      "kata": "lemah,",
+      "mulai": 46.96,
+      "selesai": 47.44
+    },
+    {
+      "kata": "game",
+      "mulai": 47.74,
+      "selesai": 47.92
+    },
+    {
+      "kata": "tetap",
+      "mulai": 47.92,
+      "selesai": 48.24
+    },
+    {
+      "kata": "patah-patah.",
+      "mulai": 48.24,
+      "selesai": 48.72
+    },
+    {
+      "kata": "Kamu",
+      "mulai": 49.14,
+      "selesai": 49.64
+    },
+    {
+      "kata": "main",
+      "mulai": 49.64,
+      "selesai": 49.92
+    },
+    {
+      "kata": "di",
+      "mulai": 49.92,
+      "selesai": 50.06
+    },
+    {
+      "kata": "berapa",
+      "mulai": 50.06,
+      "selesai": 50.24
+    },
+    {
+      "kata": "FPS?",
+      "mulai": 50.24,
+      "selesai": 50.62
+    }
+  ]
+}
