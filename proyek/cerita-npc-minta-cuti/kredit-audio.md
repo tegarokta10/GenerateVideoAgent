@@ -14,3 +14,4 @@
 - `audio/kardus.mp3` dibuat dengan ElevenLabs (paket free: wajib kredit "ElevenLabs", non-komersial). Prompt: cardboard box put over a head, soft cardboard rustle and thump
 - `audio/jangkrik.mp3`: disalin dari proyek Hitung Mundur Ngelag (ElevenLabs, paket gratis).
 - Openverse sempat dicoba dulu (26 Des) tapi kena batas 429, jadi efek di atas dibuat dengan ElevenLabs.
+- `audio/musik.mp3` (musik latar, diulang): "Comedy" by Aderito CARAPITO is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (https://www.jamendo.com/track/35451) — sama dengan Hitung Mundur Ngelag.

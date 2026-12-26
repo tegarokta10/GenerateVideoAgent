@@ -217,7 +217,7 @@ const EFEK: [string, number, number][] = [
   ["laptop-tutup", tutupLaptop + 0.22, 0.55],
 ];
 
-/** musik latar opsional (audio/musik.mp3): ducking saat ada suara, diam di "Bonus akhir tahun?" & sebelum punchline */
+/** musik latar: "Comedy" oleh Aderito CARAPITO (CC BY-SA 3.0, kredit di proyek/cerita-npc-minta-cuti/kredit-audio.md): ducking saat ada suara, diam di "Bonus akhir tahun?" & sebelum punchline */
 const bobotBicara = (t: number) => SUSUNAN.reduce((m, p) => Math.max(m, t >= p.mulai - 0.1 && t <= p.selesai + 0.15 ? 1 : 0), 0);
 const volumeMusik = (fr: number) => {
   const t = fr / FPS;
