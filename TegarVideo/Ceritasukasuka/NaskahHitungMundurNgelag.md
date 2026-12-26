@@ -24,7 +24,7 @@
 
 | # | Detik | Siapa | Kalimat | Cara baca | Visual (kejadian → akibat) |
 |---|---|---|---|---|---|
-| 1 | 0–3 | 💬 Warga | "Sepuluh… sembilan…" | Ramai, semangat | Gang kampung malam, warga mendongak. Kembang api meluncur → **membeku di udara**, lingkaran *loading* muncul di langit. Pop "!?" |
+| 1 | 0–2 | 💬 Warga | "…sembilan…" (lanjutan "Sepuluh…" dari akhir video) | Ramai, semangat | Gang kampung malam, warga mendongak. Kembang api meluncur → **membeku di udara**, lingkaran *loading* muncul di langit. Pop "!?" |
 | 2 | 3–6 | 🎙️ Narasi | Malam tahun baru. Langitnya ngelag. | Datar | Kamera naik ke langit: percikan kembang api diam seperti foto |
 | 3 | 6–9 | 💬 Cak Warkop | "Rek, kembang apine macet!" | Panik | Cak Warkop menusuk satu percikan yang mengambang pakai tusuk sate |
 | 4 | 9–10 | 🎙️ Narasi | Di langit muncul tulisan. | Datar | Bar raksasa mulai tergambar di langit |
