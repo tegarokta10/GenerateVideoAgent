@@ -41,7 +41,7 @@
 | 15 | 35–39 | 💬 Warga | "Selamat Tahun Baru!" | Bersorak | Semua kembang api yang membeku **meledak bersamaan**, langit penuh warna, tulisan **2027** |
 | 16 | 39–41 | 🎙️ Narasi | Lalu muncul catatan pembaruan. | Datar | Gulungan "Catatan Pembaruan 2027" turun dari langit |
 | 17 | 41–43 | 🎙️ Narasi | Perbaikan: hari Senin tetap ada. | Datar, jeda sebentar sebelumnya (punchline) | Baris terakhir disorot kuning, warga terdiam |
-| 18 | 43–46 | 💬 Cak Warkop | "Sopo sing njaluk iku?" | Kesal | Cak Warkop melempar sandal ke gulungan |
+| 18 | 43–46 | 💬 Cak Warkop | "Sopo sing jaluk iku?" | Kesal | Cak Warkop melempar sandal ke gulungan |
 | 19 | 46–50 | 🎙️ Narasi | Ya wis. Ayo ngitung maneh. | Datar, pasrah | Warga kembali mendongak |
 | 20 | 50–52 | 💬 Warga | "Sepuluh…" | Ramai | Kembang api meluncur → **membeku lagi**, lingkaran *loading* muncul → potong ke frame pertama (loop) |
 
@@ -55,7 +55,7 @@ Jumlah kata: ±95 (narasi ±60 + dialog ±35) → ±48–52 dtk dengan jeda tawa
 | Rek, kembang apine macet! | Kawan, kembang apinya macet! |
 | Wis, pateni ae, terus uripno maneh. | Sudah, matikan saja, lalu nyalakan lagi. |
 | Hapus utangku ae! | Hapus utangku saja! |
-| Sopo sing njaluk iku? | Siapa yang minta itu? |
+| Sopo sing jaluk iku? | Siapa yang minta itu? |
 | Ya wis. Ayo ngitung maneh. | Ya sudah. Ayo menghitung lagi. |
 
 ## Sumber fakta
