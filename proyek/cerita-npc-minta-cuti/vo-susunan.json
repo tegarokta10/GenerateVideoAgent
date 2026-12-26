@@ -1,0 +1,119 @@
+{
+ "durasi": 54.143,
+ "potongan": [
+  {
+   "baris": 1,
+   "siapa": "narasi",
+   "mulai": 0.0,
+   "selesai": 4.27
+  },
+  {
+   "baris": 2,
+   "siapa": "meow",
+   "mulai": 4.52,
+   "selesai": 6.384
+  },
+  {
+   "baris": 3,
+   "siapa": "narasi",
+   "mulai": 6.634,
+   "selesai": 10.204
+  },
+  {
+   "baris": 4,
+   "siapa": "peluru",
+   "mulai": 10.504,
+   "selesai": 15.383
+  },
+  {
+   "baris": 5,
+   "siapa": "narasi",
+   "mulai": 15.633,
+   "selesai": 19.003
+  },
+  {
+   "baris": 6,
+   "siapa": "peluru",
+   "mulai": 19.253,
+   "selesai": 21.323
+  },
+  {
+   "baris": 7,
+   "siapa": "narasi",
+   "mulai": 21.673,
+   "selesai": 23.283
+  },
+  {
+   "baris": 8,
+   "siapa": "narasi",
+   "mulai": 23.633,
+   "selesai": 24.423
+  },
+  {
+   "baris": 9,
+   "siapa": "narasi",
+   "mulai": 24.773,
+   "selesai": 25.923
+  },
+  {
+   "baris": 10,
+   "siapa": "meow",
+   "mulai": 26.823,
+   "selesai": 29.484
+  },
+  {
+   "baris": 11,
+   "siapa": "narasi",
+   "mulai": 30.034,
+   "selesai": 32.524
+  },
+  {
+   "baris": 12,
+   "siapa": "narasi",
+   "mulai": 32.824,
+   "selesai": 33.894
+  },
+  {
+   "baris": 13,
+   "siapa": "narasi",
+   "mulai": 34.144,
+   "selesai": 36.254
+  },
+  {
+   "baris": 14,
+   "siapa": "lembur",
+   "mulai": 36.504,
+   "selesai": 38.51
+  },
+  {
+   "baris": 15,
+   "siapa": "meow",
+   "mulai": 39.01,
+   "selesai": 41.934
+  },
+  {
+   "baris": 16,
+   "siapa": "narasi",
+   "mulai": 42.184,
+   "selesai": 44.774
+  },
+  {
+   "baris": 17,
+   "siapa": "peluru",
+   "mulai": 45.024,
+   "selesai": 46.363
+  },
+  {
+   "baris": 18,
+   "siapa": "narasi",
+   "mulai": 46.713,
+   "selesai": 50.883
+  },
+  {
+   "baris": 19,
+   "siapa": "narasi",
+   "mulai": 51.433,
+   "selesai": 53.243
+  }
+ ]
+}
