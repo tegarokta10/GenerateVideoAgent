@@ -1,0 +1,14 @@
+{
+  "efek": [
+    { "id": "laptop-buka", "prompt": "laptop lid opening with a soft hinge creak and a gentle startup chime", "detik": 1.0 },
+    { "id": "laptop-tutup", "prompt": "laptop lid snapping shut, single soft clack", "detik": 0.5 },
+    { "id": "koper", "prompt": "small suitcase wheels rolling briefly on a wooden desk", "detik": 1.0 },
+    { "id": "tembak", "prompt": "retro 8-bit video game shot, short pew", "detik": 0.5 },
+    { "id": "kena", "prompt": "retro 8-bit game character hit, damage sound with a cardboard thud", "detik": 0.6 },
+    { "id": "ngengat", "prompt": "tiny moth wings fluttering out of a wallet, comedic", "detik": 1.0 },
+    { "id": "retak", "prompt": "plastic card cracking in half, crisp snap", "detik": 0.5 },
+    { "id": "klakson", "prompt": "tiny toy bus beeping its horn twice, 8-bit style, cute", "detik": 0.8 },
+    { "id": "roda-selip", "prompt": "tiny toy wheels spinning in place and squeaking, stuck", "detik": 1.2 },
+    { "id": "kardus", "prompt": "cardboard box put over a head, soft cardboard rustle and thump", "detik": 0.6 }
+  ]
+}
