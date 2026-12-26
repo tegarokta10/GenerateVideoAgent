@@ -12,3 +12,4 @@
 - `audio/sorak.mp3` dibuat dengan ElevenLabs (paket free: wajib kredit "ElevenLabs", non-komersial). Prompt: small neighborhood crowd cheering happy new year with party horns blowing
 - `audio/gulungan.mp3` dibuat dengan ElevenLabs (paket free: wajib kredit "ElevenLabs", non-komersial). Prompt: paper scroll unrolling quickly, crisp paper rustle
 - `audio/sandal.mp3` dibuat dengan ElevenLabs (paket free: wajib kredit "ElevenLabs", non-komersial). Prompt: rubber flip flop sandal thrown, slaps paper then bonks a head, cartoon
+- "Comedy" by Aderito CARAPITO is licensed under CC BY-SA 3.0. To view a copy of this license, visit https://creativecommons.org/licenses/by-sa/3.0/. (https://www.jamendo.com/track/35451) — berkas: audio/musik.mp3 (musik latar, diulang)

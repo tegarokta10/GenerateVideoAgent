@@ -208,15 +208,16 @@ const EFEK: [string, number, number][] = [
   ["kembang-api-luncur", T.sepuluh - 0.1, 0.45],
 ];
 
-/** musik latar opsional (audio/musik.mp3, dipilih pengguna dari Openverse): ±0,12, turun saat ada suara (ducking),
+/** musik latar: "Comedy" oleh Aderito CARAPITO (CC BY-SA 3.0, Openverse/Jamendo; kredit di proyek/cerita-tahun-baru-ngelag/kredit-audio.md): ±0,12, turun saat ada suara (ducking),
  *  diam di "Masih 99%" dan sebelum "hari Senin", masuk pelan di awal & keluar pelan di akhir (loop) */
 const bobotBicara = (t: number) => SUSUNAN.reduce((m, p) => Math.max(m, t >= p.mulai - 0.1 && t <= p.selesai + 0.15 ? 1 : 0), 0);
 const volumeMusik = (fr: number) => {
   const t = fr / FPS;
   const hening = Math.min(1, (1 - seg(t, T.masih - 0.2, T.masih)) + seg(t, T.pesan - 0.3, T.pesan + 0.3)) * Math.min(1, (1 - seg(t, T.perbaikan, T.perbaikan + 0.3)) + seg(t, T.sopo - 0.2, T.sopo + 0.3));
   const tepi = seg(t, 0, 0.6) * (1 - seg(t, DURASI_DETIK - 0.6, DURASI_DETIK));
-  const pesta = t >= T.selamat && t < T.catatan ? 0.05 : 0;
-  return (0.12 - 0.07 * bobotBicara(t) + pesta) * Math.max(0, hening) * tepi;
+  const pesta = t >= T.selamat && t < T.catatan ? 0.08 : 0;
+  // musik "Comedy" ±1,6 dB lebih pelan dari VO: 0,12 saat bicara (±20 dB di bawah suara), 0,25 di jeda
+  return (0.25 - 0.13 * bobotBicara(t) + pesta) * Math.max(0, hening) * tepi;
 };
 
 export const HitungMundurNgelag: React.FC = () => {
