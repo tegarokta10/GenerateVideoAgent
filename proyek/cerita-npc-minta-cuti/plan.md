@@ -7,4 +7,4 @@
 - Tokoh Meowtroblast (milik Tegar): acuan gambar di `proyek/bullet-pooling/aset/gambar/`.
 
 ## Status
-- [ ] Langkah 1 naskah
+- [x] Langkah 1 naskah v1 ditulis 26 Des (menunggu persetujuan) → `TegarVideo/Ceritasukasuka/NaskahNPCMintaCuti.md`

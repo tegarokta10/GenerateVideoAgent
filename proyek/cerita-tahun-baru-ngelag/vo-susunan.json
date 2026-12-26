@@ -1,0 +1,125 @@
+{
+ "durasi": 54.368,
+ "potongan": [
+  {
+   "baris": 1,
+   "siapa": "warga",
+   "mulai": 0.0,
+   "selesai": 2.945
+  },
+  {
+   "baris": 2,
+   "siapa": "narasi",
+   "mulai": 3.195,
+   "selesai": 6.265
+  },
+  {
+   "baris": 3,
+   "siapa": "warkop",
+   "mulai": 6.515,
+   "selesai": 8.296
+  },
+  {
+   "baris": 4,
+   "siapa": "narasi",
+   "mulai": 8.546,
+   "selesai": 10.296
+  },
+  {
+   "baris": 5,
+   "siapa": "narasi",
+   "mulai": 10.446,
+   "selesai": 15.316
+  },
+  {
+   "baris": 6,
+   "siapa": "pakrt",
+   "mulai": 15.616,
+   "selesai": 18.753
+  },
+  {
+   "baris": 7,
+   "siapa": "narasi",
+   "mulai": 19.003,
+   "selesai": 22.033
+  },
+  {
+   "baris": 8,
+   "siapa": "narasi",
+   "mulai": 22.333,
+   "selesai": 24.623
+  },
+  {
+   "baris": 9,
+   "siapa": "narasi",
+   "mulai": 25.223,
+   "selesai": 28.653
+  },
+  {
+   "baris": 10,
+   "siapa": "narasi",
+   "mulai": 28.853,
+   "selesai": 30.783
+  },
+  {
+   "baris": 11,
+   "siapa": "warkop",
+   "mulai": 31.033,
+   "selesai": 32.924
+  },
+  {
+   "baris": 12,
+   "siapa": "narasi",
+   "mulai": 33.224,
+   "selesai": 34.214
+  },
+  {
+   "baris": 13,
+   "siapa": "narasi",
+   "mulai": 34.714,
+   "selesai": 38.024
+  },
+  {
+   "baris": 14,
+   "siapa": "narasi",
+   "mulai": 38.224,
+   "selesai": 40.054
+  },
+  {
+   "baris": 15,
+   "siapa": "warga",
+   "mulai": 40.304,
+   "selesai": 42.155
+  },
+  {
+   "baris": 16,
+   "siapa": "narasi",
+   "mulai": 42.455,
+   "selesai": 44.205
+  },
+  {
+   "baris": 17,
+   "siapa": "narasi",
+   "mulai": 44.405,
+   "selesai": 47.295
+  },
+  {
+   "baris": 18,
+   "siapa": "warkop",
+   "mulai": 47.545,
+   "selesai": 49.931
+  },
+  {
+   "baris": 19,
+   "siapa": "narasi",
+   "mulai": 50.331,
+   "selesai": 52.581
+  },
+  {
+   "baris": 20,
+   "siapa": "warga",
+   "mulai": 52.831,
+   "selesai": 53.968
+  }
+ ]
+}
