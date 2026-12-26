@@ -1,19 +1,21 @@
 {
   "model": "eleven_v3",
   "takes": 1,
+  "catatan": "v2 (26 Des): suara tokoh Jawa yang sudah ada (Pak RT, Cak Warkop, warga Hitung Mundur). 'Cak' ditulis 'Chak' supaya dibaca /c/ bukan /k/; aksen è/é seperti ep. 1. Teks caption tetap ejaan biasa (Cak, Sepurane).",
   "voices": {
-    "MonsterMeow": "nPczCjzI2devNBz1zQrb",
-    "PeluruA": "FGY2WhTYpPnrIDTdsKH5",
-    "PeluruB": "cgSgspJ2msm6clMCkdW9",
-    "PeluruC": "pFZP5JQG7iQjIQuC4Bku"
+    "MonsterMeow_PakRT": "JBFqnCBsd6RMkjVDRZzb",
+    "Lembur_CakWarkop": "pqHfZKP75CvOlQylNhV4",
+    "WargaA": "CwhRBWXzGAHq8TQ4Fs17",
+    "WargaB": "pNInz6obpgDQGcFmaJgB",
+    "WargaC": "pFZP5JQG7iQjIQuC4Bku"
   },
   "lines": [
-    { "id": "02-meow", "voice": "MonsterMeow", "text": "[calm] [politely] Cak, kami minta cuti akhir taun.", "language_code": "jv" },
-    { "id": "04-peluru", "voice": ["PeluruA", "PeluruB", "PeluruC"], "text": "[complaining] [shouts] Awak dhewe ditembakno, disimpen, ditembakno maneh!", "language_code": "jv" },
-    { "id": "06-peluru", "voice": "PeluruB", "text": "[whining] Gak tau mulih, Cak!", "language_code": "jv" },
-    { "id": "10-meow", "voice": "MonsterMeow", "text": "[deadpan] Iku lho, Cak. [short pause] Dompete.", "language_code": "jv" },
-    { "id": "14-lembur", "voice": "PeluruA", "text": "[deadpan] Sepurane, Cak. Tugas.", "language_code": "jv" },
-    { "id": "15-meow", "voice": "MonsterMeow", "text": "[excited] Ayo rek, bis mudike wis teko!", "language_code": "jv" },
-    { "id": "17-peluru", "voice": "PeluruC", "text": "[casually] Cak, tulung surungen!", "language_code": "jv" }
+    { "id": "02-meow", "voice": "MonsterMeow_PakRT", "text": "[calm] Chak, kami minta cuti akhir taun.", "language_code": "jv" },
+    { "id": "04-peluru", "voice": ["WargaA", "WargaB", "WargaC"], "text": "[complaining] [shouts] Awak dhéwé ditembakno, disimpen, ditembakno manèh!", "language_code": "jv" },
+    { "id": "06-peluru", "voice": "WargaC", "text": "[whining] Gak tau mulih, Chak!", "language_code": "jv" },
+    { "id": "10-meow", "voice": "MonsterMeow_PakRT", "text": "[flatly] Iku lho, Chak. Dompetè.", "language_code": "jv" },
+    { "id": "14-lembur", "voice": "Lembur_CakWarkop", "text": "[flatly] Sepuranè, Chak. Tugas.", "language_code": "jv" },
+    { "id": "15-meow", "voice": "MonsterMeow_PakRT", "text": "[excited] Ayo rèk, bis mudikè wis teko!", "language_code": "jv" },
+    { "id": "17-peluru", "voice": "WargaC", "text": "[casually] Chak, tulung surungen!", "language_code": "jv" }
   ]
 }

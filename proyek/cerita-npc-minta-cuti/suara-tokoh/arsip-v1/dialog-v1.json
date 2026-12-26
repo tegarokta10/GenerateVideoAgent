@@ -1,0 +1,19 @@
+{
+  "model": "eleven_v3",
+  "takes": 1,
+  "voices": {
+    "MonsterMeow": "nPczCjzI2devNBz1zQrb",
+    "PeluruA": "FGY2WhTYpPnrIDTdsKH5",
+    "PeluruB": "cgSgspJ2msm6clMCkdW9",
+    "PeluruC": "pFZP5JQG7iQjIQuC4Bku"
+  },
+  "lines": [
+    { "id": "02-meow", "voice": "MonsterMeow", "text": "[calm] [politely] Cak, kami minta cuti akhir taun.", "language_code": "jv" },
+    { "id": "04-peluru", "voice": ["PeluruA", "PeluruB", "PeluruC"], "text": "[complaining] [shouts] Awak dhewe ditembakno, disimpen, ditembakno maneh!", "language_code": "jv" },
+    { "id": "06-peluru", "voice": "PeluruB", "text": "[whining] Gak tau mulih, Cak!", "language_code": "jv" },
+    { "id": "10-meow", "voice": "MonsterMeow", "text": "[deadpan] Iku lho, Cak. [short pause] Dompete.", "language_code": "jv" },
+    { "id": "14-lembur", "voice": "PeluruA", "text": "[deadpan] Sepurane, Cak. Tugas.", "language_code": "jv" },
+    { "id": "15-meow", "voice": "MonsterMeow", "text": "[excited] Ayo rek, bis mudike wis teko!", "language_code": "jv" },
+    { "id": "17-peluru", "voice": "PeluruC", "text": "[casually] Cak, tulung surungen!", "language_code": "jv" }
+  ]
+}

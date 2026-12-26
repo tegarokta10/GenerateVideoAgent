@@ -1,6 +1,6 @@
 # Kredit audio
 
-- Dialog tokoh (`suara-tokoh/*-v1.mp3`): ElevenLabs, model eleven_v3, suara bawaan (paket gratis: wajib kredit "ElevenLabs", non-komersial). 7 baris, 26 Des 2026.
+- Dialog tokoh (`suara-tokoh/*-v1.mp3`): ElevenLabs, model eleven_v3, suara bawaan (paket gratis: wajib kredit "ElevenLabs", non-komersial). 7 baris, 26 Des 2026 (v2: suara Pak RT, Cak Warkop, dan warga dari Hitung Mundur; v1 di `suara-tokoh/arsip-v1/`).
 - Efek suara lama dari ep. 1 (`audio/sfx/`): ElevenLabs (paket gratis, wajib kredit, non-komersial).
 - `audio/laptop-buka.mp3` dibuat dengan ElevenLabs (paket free: wajib kredit "ElevenLabs", non-komersial). Prompt: laptop lid opening with a soft hinge creak and a gentle startup chime
 - `audio/laptop-tutup.mp3` dibuat dengan ElevenLabs (paket free: wajib kredit "ElevenLabs", non-komersial). Prompt: laptop lid snapping shut, single soft clack
