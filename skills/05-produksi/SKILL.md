@@ -21,7 +21,12 @@ Setelah disetujui:
 2. Baca `karakteristik.md`: warna, font, batas Y caption, gerak → jadikan konstanta di file video itu (atau `Gaya` lokal). Jangan ubah `remotion/src/brand.ts` bawaan kecuali pengguna minta.
 3. Impor transkrip: `import transkrip from "../../../../proyek/<nama>/vo-transkrip.json"`, ubah ke kata untuk `<Caption>`.
 4. Audio: `<Audio src={staticFile("<nama>/vo.mp3")} />`. (File disalin ke `remotion/public/<nama>/` oleh `npm run siapkan -- <nama>`; itu dijalankan pengguna.)
-   **Musik latar / efek suara (opsional):** cari audio bebas lisensi dengan
+   **Musik latar / efek suara (opsional): 2 cara, urutannya tetap.**
+   1. **Utamakan Openverse** (gratis, tanpa kredit).
+   2. **ElevenLabs** hanya kalau Openverse kena batas (429), error, atau tidak ada hasil yang cocok:
+      `python scripts/efek-elevenlabs.py proyek/<nama>` (daftar di `proyek/<nama>/audio/elevenlabs.json`;
+      paket gratis = non-komersial + wajib kredit "ElevenLabs"; musik via API perlu paket berbayar).
+   Cari di Openverse dengan
    `python scripts/cari-audio.py "<kata kunci Inggris>" --maks-detik 120` (Openverse; tambah `--kategori music` atau `sound_effect`).
    Tampilkan daftarnya ke pengguna, minta pilih, lalu unduh: `... --unduh 1 --proyek <nama>`.
    File masuk ke `proyek/<nama>/audio/` dan kredit otomatis tercatat di `proyek/<nama>/kredit-audio.md`.

@@ -1,0 +1,15 @@
+{
+  "efek": [
+    { "id": "kembang-api-luncur", "prompt": "several firework rockets whistling as they launch into the night sky", "detik": 1.2 },
+    { "id": "kembang-api-ledak", "prompt": "big celebratory firework bursts, many crackling explosions at once, night sky", "detik": 2.0 },
+    { "id": "macet", "prompt": "digital lag glitch stutter, short buffering sound, cartoonish", "detik": 0.6 },
+    { "id": "saklar", "prompt": "large heavy electrical lever switch pulled down, loud clunk, then electricity hum powering down", "detik": 1.2 },
+    { "id": "nyala", "prompt": "electricity powering back on, quick buzz and flickering fluorescent lights clicking on", "detik": 1.0 },
+    { "id": "jangkrik", "prompt": "awkward silence crickets chirping at night, comedic", "detik": 1.8 },
+    { "id": "buzzer", "prompt": "computer error buzzer, denied, short cartoon wrong answer sound", "detik": 0.6 },
+    { "id": "buang-sampah", "prompt": "computer file dropped into recycle bin, crumple paper whoosh then lid clank", "detik": 0.8 },
+    { "id": "sorak", "prompt": "small neighborhood crowd cheering happy new year with party horns blowing", "detik": 2.0 },
+    { "id": "gulungan", "prompt": "paper scroll unrolling quickly, crisp paper rustle", "detik": 0.8 },
+    { "id": "sandal", "prompt": "rubber flip flop sandal thrown, slaps paper then bonks a head, cartoon", "detik": 0.6 }
+  ]
+}
