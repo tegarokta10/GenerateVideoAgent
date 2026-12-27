@@ -42,7 +42,7 @@ Lirik tidak ditulis utuh di sini (hak cipta); kolom "baris" merujuk kata awal & 
 ## Catatan
 - **Hook ≤ 3 dtk:** foto pasangan muda di tangan keriput + kunang-kunang mendarat, langsung di detik 0,8.
 - **Bahasa:** semua teks layar Inggris (sesuai lagu). Tanpa narasi/VO.
-- **Tokoh Tegar:** tidak tampil sebagai tokoh (cerita kakek–nenek); tanda tangan cukup wordmark **TV.** kecil di kanan atas. Kalau mau, Tegar bisa muncul sebagai cucu yang lewat di penutup, beri tahu saja.
+- **Tokoh Tegar:** tidak tampil sebagai tokoh (cerita kakek–nenek). Tanda tangan = **watermark normal seperti video musik lirik sebelumnya**: TV. + TEGAR VIRDAN di kanan atas sepanjang video, plus kartu kredit penutup "lyric motion by TV. Tegar Virdan · @tegar.ov" di ±48,5–51,2 dtk.
 - **Lirik:** ditampilkan per kata dari `lirik-lagu.json` (sudah ditranskripsi, perlu dicocokkan dengan lirik resmi; Whisper salah dengar beberapa kata, mis. "here on a loop" seharusnya "here on earth").
 
 ## Catatan hak cipta

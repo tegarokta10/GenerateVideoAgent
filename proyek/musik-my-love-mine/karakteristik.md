@@ -26,7 +26,7 @@
 ## Font
 - Lirik: **Cormorant Garamond** italic 600 (anggun, seperti tulisan di surat lama)
 - Teks penutup & ajakan: **Cormorant Garamond** 700, 64–72 px; ajakan dengan kapsul gelap transparan supaya terbaca
-- Wordmark: **TV.** Poppins 800 (tanda tangan Tegar), kecil di kanan atas
+- Watermark: **TV.** + **TEGAR VIRDAN** Poppins 800/700 di kanan atas (lihat Gaya visual)
 
 ## Tokoh / Metafora
 - **Kakek** (orisinal): tubuh agak bungkuk, rambut putih tipis, kumis putih, kacamata bulat, kemeja batik cokelat pudar, sarung, sandal.
@@ -45,7 +45,10 @@
 - Tekstur: **butiran kertas** + **butiran film halus** di atas semua lapis; tepi bentuk sedikit tidak rata seperti kuas.
 - Atmosfer bergerak: debu cahaya di sorot senja, kelopak kamboja jatuh pelan, uap teh, burung pulang di langit.
 - Cahaya: sorot matahari miring (god rays tipis) di babak senja; lampu teras + bulan di babak malam; vignette lembut.
-- Tanda tangan Tegar: wordmark **TV.** kecil kanan atas (Y 62–150), sedikit transparan agar tidak mengganggu suasana.
+- **Tanda tangan Tegar (sama seperti video musik lirik sebelumnya, doom & World In The End):**
+  - Watermark **TV.** (Poppins 800, 38 px, titik berwarna emas `#F2B45A`) + **TEGAR VIRDAN** (Poppins 700, 15 px, spasi huruf 0,14 em) di **kanan atas** (top 146, right 64), opasitas 0,72, krem `#FFF4DE` dengan bayangan lembut.
+  - Tampil sepanjang video, hilang hanya saat kartu kredit penutup muncul.
+  - **Kartu kredit penutup** (detik ±48,5–51,2): judul lagu · MITSKI · "lyric motion by" · **TV. Tegar Virdan** · @tegar.ov · "Fan-made. Not affiliated with any label."
 
 ## Gerak
 - Tempo **tenang**: satu gerakan per 2–4 detik, tidak ada hentakan.
