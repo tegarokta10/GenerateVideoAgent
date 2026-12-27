@@ -53,10 +53,13 @@ Mine is for my grandma. She always sat by the window. 🤍 Who's yours?
 ## Hashtag tambahan (opsional)
 
 #oldlove #foreverlove #missingyou #warmvibes #illustration #animation #rindu
+#music #artvisual #motiongraphics #instagram #graphicdesigns #mitski #creators
 
-## Versi pendek (28,5 dtk)
-- Composition **`musik-my-love-mine-pendek`**. Caption utama & versi Indonesia di atas tetap cocok.
-- Kalau memakai lagu dari pustaka IG/TikTok: mulai dari **2:01,7** ("Could it shine down here for her?"). Lagu dari aplikasi tidak melompati reff kedua, jadi 7 dtk terakhir (rumah & teks penutup) akan diiringi reff kedua; itu tetap cocok.
+## Versi bulan (malam purnama hangat)
+- Composition **`musik-my-love-mine-bulan`** (51,2 dtk) dan **`musik-my-love-mine-bulan-pendek`** (28,5 dtk). Caption di atas tetap cocok; untuk versi ini kalimat pembuka bisa diganti:
+  "Every night he sits under the same moon, beside the same empty chair. 🌕"
+  (Indonesia: "Tiap malam ia duduk di bawah bulan yang sama, di samping kursi yang sama. 🌕")
+- Hashtag tambahan: #moon #fullmoon #bulan
 
 ## Catatan
 - **Tanpa ElevenLabs** di video ini (tidak ada efek suara), jadi tidak ada kewajiban kredit ElevenLabs.

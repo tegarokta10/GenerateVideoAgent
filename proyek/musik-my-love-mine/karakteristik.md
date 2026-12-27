@@ -23,6 +23,12 @@
 - **Kayu teras:** `#8A5A3B`, `#B07A52` · **Daun kamboja:** `#4E7A4A`, bunga `#FFF3E0` bermata kuning `#F7C948`
 - **Teks penutup:** krem `#FFF4DE`
 
+## Versi BULAN (27 Des) — Composition `musik-my-love-mine-bulan` & `-bulan-pendek`
+- Cerita, adegan, tokoh, dan waktu **sama**; yang berganti hanya suasana: **malam purnama** (terinspirasi komposisi video referensi) dengan palet **lebih hangat** dari referensi.
+- Kini: langit plum `#2E2142` → mauve `#7A4766` → cakrawala merah muda keemasan `#D98A6E`; bulan krem hangat `#FFE9C4` besar (kawah samar + halo); bintang selalu ada; lampu teras menyala sejak awal.
+- Kenangan: tetap keemasan (kilas balik ke sore hari). Malam larut: plum lebih dalam `#1E1632` → `#4E3458` → `#9A5A66`.
+- Di "shine": **sinar bulan memancar** (16 berkas). Tampak belakang: bulan besar di atas-tengah, kakek–nenek di bawahnya.
+
 ## Font
 - Lirik: **Cormorant Garamond** italic 600 (anggun, seperti tulisan di surat lama)
 - Teks penutup & ajakan: **Cormorant Garamond** 700, 64–72 px; ajakan dengan kapsul gelap transparan supaya terbaca
