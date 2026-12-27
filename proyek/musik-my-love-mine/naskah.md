@@ -1,13 +1,15 @@
-# Naskah — "Kursi yang Disisakan" (video musik pendek · v2, review langkah 3 diterapkan)
+# Naskah — "Kursi yang Disisakan" (video musik pendek · v2.1)
 
 > v1 di `arsip/naskah-v1-lama.md`. v2 (27 Des): frame pertama langsung foto, dua kursi rotan, montase 2 kenangan,
 > satu gerakan per adegan di babak "Kembali", lirik dikoreksi ke lirik resmi, penutup loop ke foto awal.
+> v2.1 (27 Des, setelah cek Studio + bedah referensi): klimaks & malam turun dari **belakang** kakek–nenek, tokoh bergaya **vektor bersih**
+> proporsi dewasa dengan ekspresi minimal, cincin kawin di foto, parallax diperkuat (lapis depan & jauh). Lihat `bedah-referensi.md`.
 
 - **ID proyek:** `musik-my-love-mine` · **Lagu:** Mitski – "My Love Mine All Mine" (berhak cipta; lihat Catatan hak cipta)
 - **Potongan:** lagu asli detik **108,8 → 160,0** = **51,2 dtk** (verse 2 → reff → reff → ekor instrumental), `vo.mp3`
 - **Format:** 1080×1920, 30 fps, lirik bahasa Inggris berjalan di bawah (dari transkrip), teks layar bahasa Inggris
 - **Gaya (baru):** *Senja Paralaks*: ilustrasi lukisan hangat & tenang, adegan berlapis 4–6 lapis (langit → jauh → tengah → tokoh → latar depan) yang bergerak beda kecepatan saat kamera geser/dorong; cahaya keemasan, butiran film halus, debu cahaya. Detail di langkah 2.
-- **Tokoh (orisinal):** **Kakek** (rambut putih tipis, kemeja batik pudar, kacamata, sandal), **Nenek** (rambut disanggul abu, kebaya krem, selendang rajut). Hanya muncul di kenangan.
+- **Tokoh (orisinal, vektor bersih, proporsi dewasa):** **Kakek** (rambut putih tipis, batik pudar, kacamata bulat, cincin kawin), **Nenek** (sanggul abu, kebaya krem, selendang rajut sage; hanya di kenangan). Ekspresi minimal: sedih saat menatap kursi kosong, tersenyum terpejam saat mengenang.
 - **Pemandu cahaya:** satu **kunang-kunang keemasan** = cinta nenek yang tetap tinggal. Selalu terlihat, hinggap di benda kenangan tepat sebelum benda itu "hidup".
 - **Benda kenangan:** foto lama, cangkir teh kedua, selendang rajut, radio tua, payung, dan **dua kursi rotan berdampingan** (satu disisakan).
 
@@ -25,7 +27,7 @@ Lirik tidak ditulis utuh di sini (hak cipta); kolom "baris" merujuk kata awal & 
 
 | Klip (dtk) | Lagu (dtk) | Baris (kata awal) | Cerita | Visual & lapisan parallax | Pemandu | Transisi |
 |---|---|---|---|---|---|---|
-| 0,0–0,8 | 108,8 | (intro) | **Frame pertama sudah bercerita** | Dekat: tangan keriput memegang **foto lama** cokelat (pasangan muda tertawa di sepeda), kilau kecil di sudut foto. Latar depan daun buram bergoyang, latar belakang teras senja (bokeh) | Kunang-kunang terbang masuk dari kilau foto | — |
+| 0,0–0,8 | 108,8 | (intro) | **Frame pertama sudah bercerita** | Dekat: tangan keriput **bercincin kawin** memegang **foto lama** cokelat (pasangan muda tertawa di sepeda), kilau kecil di sudut foto. Latar depan daun buram bergoyang, latar belakang teras senja (bokeh) | Kunang-kunang terbang masuk dari kilau foto | — |
 | 0,8–4,9 | 109,6 | "My baby…" | **Hook:** "kekasihku di bumi" | Kunang-kunang mendarat di sudut foto, foto berkilau; ibu jari kakek mengusap wajah si gadis di foto | Mendarat di foto | — |
 | 4,9–9,0 | 113,7 | "Showed me…" | Ia yang mengajarinya mencinta | **Kamera mundur pelan** (parallax dorong-tarik): tangan → kakek duduk di **kursi rotan** di teras kayu, senja jingga, pohon kamboja, pagar bambu | Terbang dari foto ke dada kakek | Larut fokus |
 | 9,0–12,9 | 117,8 | "So when it…" | Ia tahu gilirannya akan tiba | **Geser samping** memperlihatkan **kursi rotan kedua yang kosong**: selendang rajut tersampir di sandarannya, cangkir teh kedua mengepul di meja kecil | Hinggap di cangkir kedua | Melesat (geser) |
@@ -33,9 +35,9 @@ Lirik tidak ditulis utuh di sini (hak cipta); kolom "baris" merujuk kata awal & 
 | 17,5–21,5 | 126,3 | "'Cause my love…" | Kenangan terbuka | Kunang-kunang menyentuh cangkir → **cahaya mekar**, warna menghangat: kursi kosong kini diduduki nenek yang menuang teh; dua tangan tua bergenggaman di antara kursi | Menyentuh cangkir (pemicu) | **Balik suasana** (terang keemasan) |
 | 21,5–23,5 | 130,4 | (vokal panjang) | Kenangan 1: muda | Masuk ke **radio tua** di meja → dapur kayu: mereka muda **menari pelan** di depan radio | Melayang di atas radio | Tembus (zoom ke radio) |
 | 23,5–25,6 | 132,4 | (vokal panjang) | Kenangan 2: hujan | **Berbagi satu payung** di jalan desa saat hujan, tertawa | Berteduh di ujung payung | Larut fokus |
-| 25,6–30,0 | 134,4 | "Nothing in the world…" | **Klimaks** (puncak lagu) | Kembali ke teras kenangan: dua kursi rotan, nenek menyandarkan kepala di bahu kakek; kelopak kamboja paling banyak beterbangan di latar depan; kamera paling dekat | Diam di antara mereka berdua | Geser lapis |
+| 25,6–30,0 | 134,4 | "Nothing in the world…" | **Klimaks** (puncak lagu) | **Dari belakang:** dua kursi rotan menghadap senja, nenek menyandarkan kepala di bahu kakek, **matahari tepat di antara kepala mereka**; kelopak kamboja paling banyak; kamera dorong pelan | Diam di antara mereka berdua | Geser lapis (daun depan menyapu) |
 | 30,0–34,5 | 138,8 | "But my love…" | Yang tersisa hanya cintanya | Nenek **larut menjadi selendang** di kursinya; warna kembali tenang | Tetap di kursi nenek | Larut fokus |
-| 34,5–38,2 | 143,3 | "Nothing in the world…" | Ia memeluk kenangan | Malam mulai turun (langit ungu, lampu teras menyala). **Satu aksi:** kakek menyampirkan selendang ke bahunya | Pindah ke bahu kakek | Geser pelan ke atas |
+| 34,5–38,2 | 143,3 | "Nothing in the world…" | Ia memeluk kenangan | **Dari belakang:** malam turun (langit ungu, bintang). **Satu aksi:** kakek mengambil selendang dari kursi kosong di sebelahnya dan menyampirkannya ke bahu | Pindah ke bahu kakek | Larut ke tampak belakang |
 | 38,2–43,8 | 147,0 | "But my love…" | Tetap disisakan tempatnya | Bulan & bintang sudah di langit (latar). **Satu aksi:** kakek menuang teh ke cangkir kedua di depan kursi kosong → sekilas siluet cahaya nenek muncul di kursi itu, lalu hilang | Duduk di kursi kosong, membentuk siluet samar | — |
 | 43,8–48,5 | 152,6 | (instrumental) | Penutup | Kamera mundur jauh: rumah kayu kecil di bawah langit malam, dua kursi & dua cangkir di teras; kunang-kunang naik menjadi **bintang paling terang** | Naik ke langit | Mundur (parallax dalam) |
 | 48,5–51,2 | 157,3 | (ekor) | Kredit + **loop** | Kartu kredit penutup di langit; bintang paling terang berkilau lalu **larut menjadi kilau di sudut foto** = frame 0 | Bintang → kilau foto | Larut ke frame 0 |

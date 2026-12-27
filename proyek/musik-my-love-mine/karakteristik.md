@@ -28,21 +28,26 @@
 - Teks penutup & ajakan: **Cormorant Garamond** 700, 64–72 px; ajakan dengan kapsul gelap transparan supaya terbaca
 - Watermark: **TV.** + **TEGAR VIRDAN** Poppins 800/700 di kanan atas (lihat Gaya visual)
 
-## Tokoh / Metafora
-- **Kakek** (orisinal): tubuh agak bungkuk, rambut putih tipis, kumis putih, kacamata bulat, kemeja batik cokelat pudar, sarung, sandal.
-  Digambar lembut tanpa garis tinta tebal (tepi warna lebih gelap), wajah sederhana: mata garis/titik, senyum kecil.
-- **Nenek** (orisinal, hanya di kenangan): rambut abu disanggul, kebaya krem, selendang rajut hijau sage `#9DB08A`.
-- **Versi muda** (montase): gaya sama, rambut hitam, pakaian lebih cerah.
+## Tokoh / Metafora (v2, 27 Des — dari `bedah-referensi.md`)
+- **Gaya tokoh: vektor bersih**, bukan sapuan kuas. Proporsi **dewasa semi-realistis** (±6–7 kepala; kepala kecil, badan & kaki panjang).
+  Warna dasar + **sisi bayangan halus** (gelap dari kiri, cahaya senja/bulan dari kanan) + **garis cahaya tipis krem** `rgba(255,236,210,0.6)` 2–3 px di tepi (bukan garis tinta gelap).
+- **Wajah minimal tapi berekspresi:** mata titik (terbuka) / garis lengkung (tersenyum, terpejam saat mengenang), alis, hidung garis, senyum kecil, pipi merona tipis.
+  Ekspresi dipakai hemat: **sedih** saat menoleh ke kursi kosong & saat nenek larut, **tersenyum terpejam** saat mengenang. Emosi utama tetap dari postur & benda.
+- **Kakek** (orisinal): agak bungkuk, rambut putih menipis di ubun-ubun, kumis putih, kacamata bulat tipis, batik cokelat pudar bermotif halus, sarung, sandal. **Cincin kawin emas** di jari.
+- **Nenek** (orisinal, hanya di kenangan): rambut abu disanggul, kebaya krem, **selendang rajut sage bertekstur rajutan**.
+- **Versi muda** (montase): proporsi sama, rambut hitam, pakaian lebih cerah.
+- **Duduk:** pangkuan & lutut menghadap penonton, betis ke lantai, bantal dudukan; sandaran tangan kursi digambar **di depan** tokoh.
+- **Tampak belakang** dipakai untuk klimaks & malam turun (kepala, bahu, selendang di atas sandaran kursi).
 - **Pemandu cahaya:** kunang-kunang keemasan = cinta nenek; selalu terlihat, hinggap di benda tepat sebelum benda itu "hidup".
-- **Benda kenangan:** foto lama, cangkir teh kedua (mengepul), selendang rajut, radio tua, bangku kayu yang disisakan.
-- Semua tokoh **bernapas/bergerak kecil** (dada naik turun, kedip pelan, rambut/selendang tertiup angin).
+- **Benda kenangan:** foto lama, cangkir teh kedua (mengepul), selendang rajut, radio tua, dua kursi rotan.
+- Semua tokoh **bernapas/bergerak kecil** (dada naik turun, kedip pelan, kepala bergoyang halus).
 
 ## Gaya visual & parallax
 - 4–6 lapis per adegan: **langit** (gradasi + awan) → **jauh** (gunung/pepohonan siluet) → **tengah** (pagar bambu, pohon kamboja, rumah) →
   **tokoh & teras** → **latar depan** (daun/kelopak buram, bingkai jendela).
 - Kecepatan geser per lapis saat kamera bergerak: langit 0,05 · jauh 0,15 · tengah 0,4 · tokoh 1,0 · depan 1,6 (latar depan diburamkan 6–10 px).
 - Kedalaman ruang: lapis jauh sedikit pucat & kebiruan (kabut udara).
-- Tekstur: **butiran kertas** + **butiran film halus** di atas semua lapis; tepi bentuk sedikit tidak rata seperti kuas.
+- Tekstur: **butiran kertas** + **butiran film halus** di atas semua lapis. Latar: tepi bentuk **sedikit** tidak rata (kuas halus, v2 diperhalus); **tokoh tanpa efek kuas** (vektor bersih).
 - Atmosfer bergerak: debu cahaya di sorot senja, kelopak kamboja jatuh pelan, uap teh, burung pulang di langit.
 - Cahaya: sorot matahari miring (god rays tipis) di babak senja; lampu teras + bulan di babak malam; vignette lembut.
 - **Tanda tangan Tegar (sama seperti video musik lirik sebelumnya, doom & World In The End):**

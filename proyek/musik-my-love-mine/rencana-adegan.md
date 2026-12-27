@@ -50,6 +50,11 @@ Frame = detik × 30. Lirik selalu tampil di bawah dan tidak ditulis ulang di kol
 - **POV dari belakang** kakek & nenek: klimaks 762–905 (nenek bersandar di bahu kakek, matahari tepat di antara kepala mereka) dan malam turun 1035–1160 (kakek mengambil selendang dari kursi kosong lalu menyampirkannya). Adegan depan tetap untuk nenek larut (900–1035) dan menuang teh (1146–1314).
 - **Duduk lebih terasa:** pangkuan & lutut menghadap penonton, betis turun ke lantai, bantal dudukan, sandaran tangan kursi digambar **di depan** tokoh.
 
+### Revisi 27 Des (2) — bedah referensi (`bedah-referensi.md`)
+- Tokoh digambar ulang **vektor bersih** proporsi dewasa (±6–7 kepala), sisi bayangan halus + garis cahaya tipis, tanpa efek kuas; latar tetap, kuas latar diperhalus (skala 5 → 3).
+- Ekspresi minimal: kakek **sedih** saat menoleh ke kursi kosong (16,5–17,5 dtk) & saat nenek larut (30,8–34,5), **tersenyum terpejam** saat mengenang (18,7–21,3).
+- **Cincin kawin** emas di jari tangan yang memegang foto. Tekstur rajutan di selendang. Pemandu disesuaikan dengan tinggi tokoh baru (dapur, payung).
+
 ## E. Catatan
 - Sepertiga lebih adegan keluar dari "satu benda di tengah" (A4 dapur, A5 hujan, A8 penutup lebar), sesuai skill.
 - Pergantian suasana hanya saat emosi berganti: senja (kini) → kenangan (17,5) → senja (30) → malam (34,5).
