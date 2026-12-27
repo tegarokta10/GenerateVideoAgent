@@ -43,7 +43,9 @@ export const tutupLaptop = DURASI_DETIK - 0.85;
 export const bukaLaptop = (t: number) => (t < tutupLaptop ? eo(seg(t, 0.15, 1.1)) : 1 - io(seg(t, tutupLaptop, tutupLaptop + 0.28)));
 /** layar gelap sesaat di akhir (kardus dilepas dalam gelap) supaya frame terakhir sama dengan frame 0 */
 export const gelapAkhir = (t: number) => Math.sin(Math.PI * seg(t, tutupLaptop + 0.2, DURASI_DETIK - 0.02)) * 0.85;
-export const pakaiKardus = (t: number) => t >= T.monsternya + 0.1 && t < tutupLaptop + 0.5;
+/** kardus dilepas (diangkat ke atas) tepat sebelum "Lha aku cutine kapan?" supaya ekspresi wajahku terlihat di akhir */
+export const lepasKardus = T.lha - 0.45;
+export const pakaiKardus = (t: number) => t >= T.monsternya + 0.1 && t < lepasKardus + 0.35;
 
 // ---------------- kamera ----------------
 type V3 = [number, number, number];
@@ -156,7 +158,7 @@ export const keadaanAku = (t: number, f: number): KeadaanAku => {
   }
   const expr = urutan<Expr>(t, [[0, "content"], [T.cuti, "alarmed"], [T.meow, "confused"], [T.kutembak, "sheepish"], [T.peluruMulai, "puzzled"], [T.pooling, "thinking"],
     [T.mulih, "awkward"], [T.xp - 0.3, "smile"], [T.dobel, "sheepish"], [T.skin, "smile"], [T.bonus, "nervous"], [T.iku, "awkward"], [T.dompete, "gloom"],
-    [T.yaWis, "tired"], [T.ayo, "dazed"], [T.busnya, "unamused"], [T.tulung, "tired"], [T.npc, "unamused"], [T.lha, "deadpan"], [tutupLaptop + 0.3, "content"]]);
+    [T.yaWis, "tired"], [T.ayo, "dazed"], [T.busnya, "unamused"], [T.tulung, "tired"], [T.npc, "unamused"], [lepasKardus, "tired"], [T.cutine, "pout"], [tutupLaptop + 0.3, "content"]]);
   const pegang = (t >= T.xp - 0.3 && t < T.iku + 0.1) || (t >= T.dompete - 0.5 && t < T.yaWis);
   const dorong = t >= T.surungen - 0.25 && t < T.surungen + 0.4;
   const kaget = hop(t, T.cuti, 0.4, 0.05);

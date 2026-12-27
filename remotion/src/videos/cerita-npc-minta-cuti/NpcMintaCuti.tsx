@@ -13,7 +13,7 @@ import { DURASI_DETIK, DURASI_FRAME, F, FPS, GAYA, SUSUNAN, T, TRANSKRIP } from 
 import { Dunia, LAPTOP, MEJA_Y, X_GAME } from "./dunia";
 import { Kartu, OUTFIT, SKALA } from "./tokoh";
 import { KartuMeow, KartuPeluru } from "./meow";
-import { MEOW_DARAT, TANGAN, BURAM, BUS_DATANG, BUS_NYANGKUT, DALAM_GAME, LAYAR, POOL, bukaLaptop, eo, gelapAkhir, io, kameraPada, keadaanAku, keadaanLembur, keadaanMeow, keadaanPeluru, pakaiKardus, peluruJendela, pop, seg, tutupLaptop } from "./adegan";
+import { MEOW_DARAT, TANGAN, BURAM, BUS_DATANG, BUS_NYANGKUT, DALAM_GAME, LAYAR, POOL, bukaLaptop, eo, gelapAkhir, io, kameraPada, keadaanAku, keadaanLembur, keadaanMeow, keadaanPeluru, lepasKardus, pakaiKardus, peluruJendela, pop, seg, tutupLaptop } from "./adegan";
 import { CaptionKartun } from "./CaptionKartun";
 
 export const DURASI_NPC = DURASI_FRAME;
@@ -123,11 +123,12 @@ const Adegan: React.FC = () => {
   }
 
   // ---------- kardus kepala kucing (turun di "monsternya", penyok setelah ditembak) ----------
-  dunia.kardus.visible = pakaiKardus(t); // dilepas saat kamar paling gelap (lihat gelapAkhir)
+  dunia.kardus.visible = pakaiKardus(t); // dilepas sebelum punchline: wajahku terlihat di "Lha aku cutine kapan?"
   if (dunia.kardus.visible) {
     const turun = eo(seg(t, T.monsternya + 0.1, T.monsternya + 0.45)), penyok = t >= T.tugas + 0.1 ? 1 : 0;
     const s = 1.35 * (aku.mesh.scale.y / SKALA.aku);
-    dunia.kardus.position.copy(keKamera(kepalaAku, 0.04)).add(new THREE.Vector3(0, -0.2 * s + (1 - turun) * 0.35, 0));
+    const angkat = io(seg(t, lepasKardus, lepasKardus + 0.35)); // diangkat ke atas lalu hilang
+    dunia.kardus.position.copy(keKamera(kepalaAku, 0.04)).add(new THREE.Vector3(0, -0.2 * s + (1 - turun) * 0.35 + angkat * 0.6, 0));
     dunia.kardus.rotation.set(0, Math.atan2(cam.position.x - kepalaAku.x, cam.position.z - kepalaAku.z), sa.roll * 0.8 + penyok * 0.15 + Math.sin(f * 0.6) * 0.03 * (duduk ? 0 : 1));
     dunia.kardus.scale.set(s * (1 + 0.06 * penyok), s * (1 - 0.15 * penyok), s);
   }
