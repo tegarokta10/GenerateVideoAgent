@@ -55,7 +55,7 @@ Lirik tidak ditulis utuh di sini (hak cipta); kolom "baris" merujuk kata awal & 
 
 ## Versi pendek (< 30 dtk) — Composition `musik-my-love-mine-pendek`
 - **28,45 dtk.** Audio `audio/vo-pendek.mp3` = klip 12,9–34,2 dtk ("Could it shine…" → reff pertama sampai "But my love, mine, all mine") + klip 43,8–51,2 dtk (ekor instrumental), disilang 0,25 dtk. Reff kedua dilewati.
-- Visual = adegan versi panjang yang sama, tetap pas dengan lirik: kursi kosong di sorot matahari → cahaya mekar & kenangan → dapur & hujan → klimaks dari belakang → nenek larut jadi selendang → (larut 0,5 dtk) rumah di bawah bintang + teks penutup + kredit → larut kembali ke frame pertama (loop).
+- Visual = adegan versi panjang yang sama, tetap pas dengan lirik: kursi kosong di sorot matahari → cahaya mekar & kenangan → dapur & hujan → klimaks dari belakang → nenek larut jadi selendang → (larut 0,5 dtk) **penutup: kakek & nenek dari belakang menghadap bulan purnama besar** (nenek sedikit bercahaya sebagai kenangan, bersandar di bahu kakek yang memakai selendangnya; kamera naik pelan ke bulan, kunang-kunang masuk ke bulan) + teks penutup di atas bulan + kredit → larut kembali ke frame pertama (loop). Berlaku untuk versi pendek senja & bulan.
 - Hook di frame pertama: kakek di kursi rotan, kursi di sebelahnya kosong dengan selendang & cangkir kedua.
 
 ## Catatan hak cipta
