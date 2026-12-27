@@ -45,7 +45,12 @@ Frame = detik × 30. Lirik selalu tampil di bawah dan tidak ditulis ulang di kol
 - Hanya lagu (`vo.mp3`, potongan 108,8–160,0 dengan fade masuk 0,4 dtk & keluar 2,5 dtk). Tanpa efek suara supaya tetap tenang.
 - Lagu berhak cipta: saat upload, paling aman ekspor tanpa audio lalu tambahkan lagu dari fitur musik IG/TikTok (detik 1:48,8 lagu).
 
-## D. Catatan
+## D. Revisi 27 Des (masukan pengguna)
+- **Parallax lebih terasa:** kamera selalu melayang halus (±30 px), lapis baru **pepohonan jauh** (0,25), lapis **paling depan** rumpun kamboja buram (2,0) yang menyapu cepat saat kamera geser, sedikit buram di lapis jauh (kedalaman fokus).
+- **POV dari belakang** kakek & nenek: klimaks 762–905 (nenek bersandar di bahu kakek, matahari tepat di antara kepala mereka) dan malam turun 1035–1160 (kakek mengambil selendang dari kursi kosong lalu menyampirkannya). Adegan depan tetap untuk nenek larut (900–1035) dan menuang teh (1146–1314).
+- **Duduk lebih terasa:** pangkuan & lutut menghadap penonton, betis turun ke lantai, bantal dudukan, sandaran tangan kursi digambar **di depan** tokoh.
+
+## E. Catatan
 - Sepertiga lebih adegan keluar dari "satu benda di tengah" (A4 dapur, A5 hujan, A8 penutup lebar), sesuai skill.
 - Pergantian suasana hanya saat emosi berganti: senja (kini) → kenangan (17,5) → senja (30) → malam (34,5).
 - Agen tidak merender. Pemeriksaan tampilan di Remotion Studio (langkah 6).
