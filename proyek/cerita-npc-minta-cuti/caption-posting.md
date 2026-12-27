@@ -1,7 +1,7 @@
 # Caption posting — "NPC Minta Cuti" (Cerita Suka-Suka · ep. 3)
 
-Upload: **Sabtu 2 Jan 2027, 19.00 WIB** (usulan; tema "NPC kembali dari cuti" tetap cocok) · IG Reels + TikTok · ±54,6 dtk, video loop.
-Cover: frame laptop terbuka dengan stiker "LAGI CUTI" + pop "!?" (detik ±3,3).
+Upload: **Sabtu 2 Jan 2027, 19.00 WIB** (usulan; tema "NPC kembali dari cuti" tetap cocok) · IG Reels + TikTok · ±49,1 dtk, video loop.
+Cover: frame laptop terbuka dengan stiker "LAGI CUTI" + pop "!?" (detik ±3).
 
 ---
 
