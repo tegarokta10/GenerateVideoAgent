@@ -189,6 +189,8 @@ const Glitch: React.FC = () => {
   );
 };
 
+/** pengali semua efek suara (revisi 27 Des: efek & musik terlalu keras dibanding narator & tokoh) */
+const SFX = 0.6;
 /** efek suara: [berkas, detik, volume]. audio/<id>.mp3 = ElevenLabs (kredit "ElevenLabs"), audio/sfx/ dari ep. 1 (ElevenLabs) */
 const EFEK: [string, number, number][] = [
   ["macet", T.ngelag, 0.5],
@@ -215,9 +217,9 @@ const volumeMusik = (fr: number) => {
   const t = fr / FPS;
   const hening = Math.min(1, (1 - seg(t, T.masih - 0.2, T.masih)) + seg(t, T.pesan - 0.3, T.pesan + 0.3)) * Math.min(1, (1 - seg(t, T.perbaikan, T.perbaikan + 0.3)) + seg(t, T.sopo - 0.2, T.sopo + 0.3));
   const tepi = seg(t, 0, 0.6) * (1 - seg(t, DURASI_DETIK - 0.6, DURASI_DETIK));
-  const pesta = t >= T.selamat && t < T.catatan ? 0.08 : 0;
-  // musik "Comedy" ±1,6 dB lebih pelan dari VO: 0,12 saat bicara (±20 dB di bawah suara), 0,25 di jeda
-  return (0.25 - 0.13 * bobotBicara(t) + pesta) * Math.max(0, hening) * tepi;
+  const pesta = t >= T.selamat && t < T.catatan ? 0.05 : 0;
+  // musik "Comedy": 0,06 saat bicara (±25 dB di bawah suara), 0,14 di jeda (revisi 27 Des: lebih pelan)
+  return (0.14 - 0.08 * bobotBicara(t) + pesta) * Math.max(0, hening) * tepi;
 };
 
 export const HitungMundurNgelag: React.FC = () => {
@@ -229,7 +231,7 @@ export const HitungMundurNgelag: React.FC = () => {
       {adaMusik && <Audio src={staticFile(`${NAMA}/audio/musik.mp3`)} loop volume={volumeMusik} />}
       {EFEK.map(([nama, detik, vol], i) => (
         <Sequence key={i} from={Math.max(0, F(detik))} durationInFrames={F(2.5)} layout="none">
-          <Audio src={staticFile(`${NAMA}/audio/${nama}.mp3`)} volume={vol} />
+          <Audio src={staticFile(`${NAMA}/audio/${nama}.mp3`)} volume={vol * SFX} />
         </Sequence>
       ))}
       {siap && (

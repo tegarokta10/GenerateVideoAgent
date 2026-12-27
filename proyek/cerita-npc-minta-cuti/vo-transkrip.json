@@ -1,470 +1,470 @@
 {
-  "durasi": 54.595,
+  "durasi": 49.056,
   "kata": [
     {
       "kata": "Aku",
       "mulai": 0.0,
-      "selesai": 0.18
+      "selesai": 0.161
     },
     {
       "kata": "buka",
-      "mulai": 0.18,
-      "selesai": 0.46
+      "mulai": 0.161,
+      "selesai": 0.411
     },
     {
       "kata": "game",
-      "mulai": 0.46,
-      "selesai": 0.64
+      "mulai": 0.411,
+      "selesai": 0.571
     },
     {
       "kata": "buatanku.",
-      "mulai": 0.64,
-      "selesai": 1.34
+      "mulai": 0.571,
+      "selesai": 1.196
     },
     {
       "kata": "Isinya",
-      "mulai": 1.8,
-      "selesai": 2.22
+      "mulai": 1.607,
+      "selesai": 1.982
     },
     {
       "kata": "cuma:",
-      "mulai": 2.22,
-      "selesai": 2.5
+      "mulai": 1.982,
+      "selesai": 2.232
     },
     {
       "kata": "lagi",
-      "mulai": 2.5,
-      "selesai": 3.26
+      "mulai": 2.232,
+      "selesai": 2.911
     },
     {
       "kata": "cuti.",
-      "mulai": 3.26,
-      "selesai": 4.12
+      "mulai": 2.911,
+      "selesai": 3.679
     },
     {
       "kata": "\"Cak,",
-      "mulai": 4.54,
-      "selesai": 4.893
+      "mulai": 4.044,
+      "selesai": 4.375
     },
     {
       "kata": "kami",
-      "mulai": 4.923,
-      "selesai": 5.213
+      "mulai": 4.405,
+      "selesai": 4.676
     },
     {
       "kata": "minta",
-      "mulai": 5.243,
-      "selesai": 5.597
+      "mulai": 4.706,
+      "selesai": 5.037
     },
     {
       "kata": "cuti",
-      "mulai": 5.627,
-      "selesai": 5.916
+      "mulai": 5.067,
+      "selesai": 5.338
     },
     {
       "kata": "akhir",
-      "mulai": 5.946,
-      "selesai": 6.3
+      "mulai": 5.368,
+      "selesai": 5.699
     },
     {
       "kata": "taun.\"",
-      "mulai": 6.33,
-      "selesai": 6.747
+      "mulai": 5.729,
+      "selesai": 6.12
     },
     {
       "kata": "Itu",
-      "mulai": 7.157,
-      "selesai": 7.366
+      "mulai": 6.471,
+      "selesai": 6.654
     },
     {
       "kata": "monster",
-      "mulai": 7.396,
-      "selesai": 7.843
+      "mulai": 6.684,
+      "selesai": 7.08
     },
     {
       "kata": "dari",
-      "mulai": 7.873,
-      "selesai": 8.141
+      "mulai": 7.11,
+      "selesai": 7.347
     },
     {
       "kata": "gameku.",
-      "mulai": 8.171,
-      "selesai": 8.618
+      "mulai": 7.377,
+      "selesai": 7.773
     },
     {
       "kata": "Musuh",
-      "mulai": 8.648,
-      "selesai": 8.976
+      "mulai": 7.803,
+      "selesai": 8.092
     },
     {
       "kata": "yang",
-      "mulai": 9.006,
-      "selesai": 9.274
+      "mulai": 8.122,
+      "selesai": 8.359
     },
     {
       "kata": "tiap",
-      "mulai": 9.304,
-      "selesai": 9.572
+      "mulai": 8.389,
+      "selesai": 8.625
     },
     {
       "kata": "hari",
-      "mulai": 9.602,
-      "selesai": 9.871
+      "mulai": 8.655,
+      "selesai": 8.891
     },
     {
       "kata": "kutembak.",
-      "mulai": 9.901,
-      "selesai": 10.467
+      "mulai": 8.921,
+      "selesai": 9.424
     },
     {
       "kata": "\"Awak",
-      "mulai": 10.967,
-      "selesai": 11.454
+      "mulai": 9.85,
+      "selesai": 10.309
     },
     {
       "kata": "dhewe",
-      "mulai": 11.484,
-      "selesai": 11.972
+      "mulai": 10.339,
+      "selesai": 10.797
     },
     {
       "kata": "ditembakno,",
-      "mulai": 12.002,
-      "selesai": 13.006
+      "mulai": 10.827,
+      "selesai": 11.775
     },
     {
       "kata": "disimpen,",
-      "mulai": 13.036,
-      "selesai": 13.869
+      "mulai": 11.805,
+      "selesai": 12.589
     },
     {
       "kata": "ditembakno",
-      "mulai": 13.899,
-      "selesai": 14.817
+      "mulai": 12.619,
+      "selesai": 13.485
     },
     {
       "kata": "maneh!\"",
-      "mulai": 14.847,
-      "selesai": 15.507
+      "mulai": 13.515,
+      "selesai": 14.137
     },
     {
       "kata": "Namanya",
-      "mulai": 15.917,
-      "selesai": 16.597
+      "mulai": 14.488,
+      "selesai": 15.096
     },
     {
       "kata": "object",
-      "mulai": 16.597,
-      "selesai": 16.997
+      "mulai": 15.096,
+      "selesai": 15.453
     },
     {
       "kata": "pooling.",
-      "mulai": 16.997,
-      "selesai": 17.517
+      "mulai": 15.453,
+      "selesai": 15.917
     },
     {
       "kata": "Pelurunya",
-      "mulai": 18.037,
-      "selesai": 18.357
+      "mulai": 16.381,
+      "selesai": 16.667
     },
     {
       "kata": "dipakai",
-      "mulai": 18.357,
-      "selesai": 18.637
+      "mulai": 16.667,
+      "selesai": 16.917
     },
     {
       "kata": "ulang.",
-      "mulai": 18.637,
-      "selesai": 19.057
+      "mulai": 16.917,
+      "selesai": 17.292
     },
     {
       "kata": "\"Gak",
-      "mulai": 19.477,
-      "selesai": 19.961
+      "mulai": 17.659,
+      "selesai": 18.112
     },
     {
       "kata": "tau",
-      "mulai": 19.991,
-      "selesai": 20.372
+      "mulai": 18.142,
+      "selesai": 18.498
     },
     {
       "kata": "mulih,",
-      "mulai": 20.402,
-      "selesai": 21.092
+      "mulai": 18.528,
+      "selesai": 19.174
     },
     {
       "kata": "Cak!\"",
-      "mulai": 21.122,
-      "selesai": 21.709
+      "mulai": 19.204,
+      "selesai": 19.754
     },
     {
       "kata": "Aku",
-      "mulai": 22.219,
-      "selesai": 22.499
+      "mulai": 20.185,
+      "selesai": 20.435
     },
     {
       "kata": "tawarkan",
-      "mulai": 22.499,
-      "selesai": 22.859
+      "mulai": 20.435,
+      "selesai": 20.757
     },
     {
       "kata": "XP",
-      "mulai": 22.859,
-      "selesai": 23.279
+      "mulai": 20.757,
+      "selesai": 21.132
     },
     {
       "kata": "dobel.",
-      "mulai": 23.279,
-      "selesai": 23.599
+      "mulai": 21.132,
+      "selesai": 21.418
     },
     {
       "kata": "Skin",
-      "mulai": 24.179,
-      "selesai": 24.399
+      "mulai": 21.914,
+      "selesai": 22.111
     },
     {
       "kata": "baru.",
-      "mulai": 24.399,
-      "selesai": 24.739
+      "mulai": 22.111,
+      "selesai": 22.414
     },
     {
       "kata": "Bonus",
-      "mulai": 25.319,
-      "selesai": 25.699
+      "mulai": 22.911,
+      "selesai": 23.251
     },
     {
       "kata": "akhir",
-      "mulai": 25.699,
-      "selesai": 25.899
+      "mulai": 23.251,
+      "selesai": 23.429
     },
     {
       "kata": "tahun?",
-      "mulai": 25.899,
-      "selesai": 26.239
+      "mulai": 23.429,
+      "selesai": 23.733
     },
     {
       "kata": "\"Iku",
-      "mulai": 27.309,
-      "selesai": 27.66
+      "mulai": 24.607,
+      "selesai": 24.93
     },
     {
       "kata": "lho,",
-      "mulai": 27.69,
-      "selesai": 28.042
+      "mulai": 24.96,
+      "selesai": 25.282
     },
     {
       "kata": "Cak.",
-      "mulai": 28.072,
-      "selesai": 28.423
+      "mulai": 25.312,
+      "selesai": 25.635
     },
     {
       "kata": "Dompete.\"",
-      "mulai": 28.453,
-      "selesai": 29.186
+      "mulai": 25.665,
+      "selesai": 26.34
     },
     {
       "kata": "Ya",
-      "mulai": 29.896,
-      "selesai": 30.156
+      "mulai": 26.931,
+      "selesai": 27.164
     },
     {
       "kata": "wis.",
-      "mulai": 30.156,
-      "selesai": 30.436
+      "mulai": 27.164,
+      "selesai": 27.414
     },
     {
       "kata": "Aku",
-      "mulai": 30.956,
-      "selesai": 31.216
+      "mulai": 27.878,
+      "selesai": 28.11
     },
     {
       "kata": "jadi",
-      "mulai": 31.216,
-      "selesai": 31.376
+      "mulai": 28.11,
+      "selesai": 28.253
     },
     {
       "kata": "monsternya",
-      "mulai": 31.376,
-      "selesai": 31.796
+      "mulai": 28.253,
+      "selesai": 28.628
     },
     {
       "kata": "sendiri.",
-      "mulai": 31.796,
-      "selesai": 32.156
+      "mulai": 28.628,
+      "selesai": 28.949
     },
     {
       "kata": "Jalanku",
-      "mulai": 32.686,
-      "selesai": 33.136
+      "mulai": 29.405,
+      "selesai": 29.804
     },
     {
       "kata": "kaku.",
-      "mulai": 33.166,
-      "selesai": 33.496
+      "mulai": 29.834,
+      "selesai": 30.125
     },
     {
       "kata": "Terus",
-      "mulai": 34.006,
-      "selesai": 34.246
+      "mulai": 30.554,
+      "selesai": 30.769
     },
     {
       "kata": "ada",
-      "mulai": 34.246,
-      "selesai": 34.906
+      "mulai": 30.769,
+      "selesai": 31.358
     },
     {
       "kata": "satu",
-      "mulai": 34.906,
-      "selesai": 35.166
+      "mulai": 31.358,
+      "selesai": 31.59
     },
     {
       "kata": "peluru",
-      "mulai": 35.166,
-      "selesai": 35.446
+      "mulai": 31.59,
+      "selesai": 31.84
     },
     {
       "kata": "lembur.",
-      "mulai": 35.446,
-      "selesai": 35.886
+      "mulai": 31.84,
+      "selesai": 32.233
     },
     {
       "kata": "\"Sepurane,",
-      "mulai": 36.306,
-      "selesai": 37.451
+      "mulai": 32.595,
+      "selesai": 33.682
     },
     {
       "kata": "Cak.",
-      "mulai": 37.481,
-      "selesai": 37.985
+      "mulai": 33.712,
+      "selesai": 34.189
     },
     {
       "kata": "Tugas.\"",
-      "mulai": 38.015,
-      "selesai": 38.84
+      "mulai": 34.219,
+      "selesai": 35.001
     },
     {
       "kata": "\"Ayo",
-      "mulai": 39.44,
-      "selesai": 39.81
+      "mulai": 35.501,
+      "selesai": 35.848
     },
     {
       "kata": "rek,",
-      "mulai": 39.84,
-      "selesai": 40.21
+      "mulai": 35.878,
+      "selesai": 36.225
     },
     {
       "kata": "bis",
-      "mulai": 40.24,
-      "selesai": 40.53
+      "mulai": 36.255,
+      "selesai": 36.527
     },
     {
       "kata": "mudike",
-      "mulai": 40.56,
-      "selesai": 41.091
+      "mulai": 36.557,
+      "selesai": 37.055
     },
     {
       "kata": "wis",
-      "mulai": 41.121,
-      "selesai": 41.411
+      "mulai": 37.085,
+      "selesai": 37.356
     },
     {
       "kata": "teko!\"",
-      "mulai": 41.441,
-      "selesai": 41.971
+      "mulai": 37.386,
+      "selesai": 37.884
     },
     {
       "kata": "Busnya",
-      "mulai": 42.381,
-      "selesai": 43.121
+      "mulai": 38.235,
+      "selesai": 38.896
     },
     {
       "kata": "macet.",
-      "mulai": 43.121,
-      "selesai": 43.521
+      "mulai": 38.896,
+      "selesai": 39.253
     },
     {
       "kata": "Nyangkut",
-      "mulai": 43.821,
-      "selesai": 44.181
+      "mulai": 39.521,
+      "selesai": 39.843
     },
     {
       "kata": "kabel",
-      "mulai": 44.181,
-      "selesai": 44.401
+      "mulai": 39.843,
+      "selesai": 40.039
     },
     {
       "kata": "charger.",
-      "mulai": 44.401,
-      "selesai": 44.741
+      "mulai": 40.039,
+      "selesai": 40.343
     },
     {
       "kata": "\"Cak,",
-      "mulai": 45.161,
-      "selesai": 45.532
+      "mulai": 40.698,
+      "selesai": 41.047
     },
     {
       "kata": "tulung",
-      "mulai": 45.562,
-      "selesai": 46.0
+      "mulai": 41.077,
+      "selesai": 41.489
     },
     {
       "kata": "surungen!\"",
-      "mulai": 46.03,
-      "selesai": 46.735
+      "mulai": 41.519,
+      "selesai": 42.183
     },
     {
       "kata": "Lalu",
-      "mulai": 47.245,
-      "selesai": 47.745
+      "mulai": 42.614,
+      "selesai": 43.061
     },
     {
       "kata": "muncul",
-      "mulai": 47.745,
-      "selesai": 48.245
+      "mulai": 43.061,
+      "selesai": 43.507
     },
     {
       "kata": "notifikasi:",
-      "mulai": 48.245,
-      "selesai": 48.905
+      "mulai": 43.507,
+      "selesai": 44.097
     },
     {
       "kata": "NPC",
-      "mulai": 49.245,
-      "selesai": 49.705
+      "mulai": 44.4,
+      "selesai": 44.811
     },
     {
       "kata": "kembali",
-      "mulai": 49.705,
-      "selesai": 50.365
+      "mulai": 44.811,
+      "selesai": 45.4
     },
     {
       "kata": "tahun",
-      "mulai": 50.365,
-      "selesai": 50.645
+      "mulai": 45.4,
+      "selesai": 45.65
     },
     {
       "kata": "depan.",
-      "mulai": 50.645,
-      "selesai": 51.185
+      "mulai": 45.65,
+      "selesai": 46.132
     },
     {
       "kata": "Lha",
-      "mulai": 51.965,
-      "selesai": 52.19
+      "mulai": 46.786,
+      "selesai": 46.984
     },
     {
       "kata": "aku",
-      "mulai": 52.22,
-      "selesai": 52.444
+      "mulai": 47.014,
+      "selesai": 47.211
     },
     {
       "kata": "cutine",
-      "mulai": 52.474,
-      "selesai": 52.89
+      "mulai": 47.241,
+      "selesai": 47.609
     },
     {
       "kata": "kapan?",
-      "mulai": 52.92,
-      "selesai": 53.335
+      "mulai": 47.639,
+      "selesai": 48.006
     }
   ]
 }

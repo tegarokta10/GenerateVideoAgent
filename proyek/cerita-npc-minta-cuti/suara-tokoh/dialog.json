@@ -13,7 +13,7 @@
     { "id": "02-meow", "voice": "MonsterMeow_PakRT", "text": "[calm] Chak, kami minta cuti akhir taun.", "language_code": "jv" },
     { "id": "04-peluru", "voice": ["WargaA", "WargaB", "WargaC"], "text": "[complaining] [shouts] Awak dhéwé ditembakno, disimpen, ditembakno manèh!", "language_code": "jv" },
     { "id": "06-peluru", "voice": "WargaC", "text": "[whining] Gak tau mulih, Chak!", "language_code": "jv" },
-    { "id": "10-meow", "voice": "MonsterMeow_PakRT", "text": "[flatly] Iku lho, Chak. Dompetè.", "language_code": "jv" },
+    { "id": "10-meow", "voice": "MonsterMeow_PakRT", "text": "[flatly] Iku lho, Chak. Dompeté.", "language_code": "jv" },
     { "id": "14-lembur", "voice": "Lembur_CakWarkop", "text": "[flatly] Sepuranè, Chak. Tugas.", "language_code": "jv" },
     { "id": "15-meow", "voice": "MonsterMeow_PakRT", "text": "[excited] Ayo rèk, bis mudikè wis teko!", "language_code": "jv" },
     { "id": "17-peluru", "voice": "WargaC", "text": "[casually] Chak, tulung surungen!", "language_code": "jv" }

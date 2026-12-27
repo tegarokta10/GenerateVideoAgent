@@ -8,7 +8,7 @@ import { texKain, texKayu, texKeramik, texTembok, ulang } from "./tekstur";
 export const X_GAME = 20;
 /** permukaan meja (y) dan titik-titik penting di meja */
 export const MEJA_Y = 0.4;
-export const LAPTOP: [number, number, number] = [0.08, MEJA_Y, -0.08];
+export const LAPTOP: [number, number, number] = [0.22, MEJA_Y, 0.02]; // depan-kanan, layar menghadap penonton; aku duduk di belakang meja
 
 const mat = (c: string, rough = 0.85, extra: THREE.MeshStandardMaterialParameters = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: rough, metalness: 0, ...extra });
 export const kotak = (p: THREE.Object3D, w: number, h: number, d: number, c: string | THREE.Material, x: number, y: number, z: number, ry = 0) => {
@@ -47,7 +47,7 @@ export class Dunia {
   engsel!: THREE.Group; layar!: { cv: HTMLCanvasElement; t: THREE.CanvasTexture; m: THREE.Mesh; kunci: string };
   // benda gag
   koper!: THREE.Group; surat!: THREE.Mesh; pool!: THREE.Group; kartuXP!: THREE.Group; gantungan!: THREE.Group;
-  dompet!: THREE.Group; ngengat!: THREE.Mesh; kardus!: THREE.Group; bus!: THREE.Group; roda: THREE.Mesh[] = []; termos!: THREE.Mesh;
+  dompet!: THREE.Group; amplop!: THREE.Group; ngengat!: THREE.Mesh; kardus!: THREE.Group; bus!: THREE.Group; roda: THREE.Mesh[] = []; termos!: THREE.Mesh;
   kabelBus!: THREE.Mesh; uap: THREE.Mesh[] = []; debu!: THREE.InstancedMesh; bintangGame!: THREE.InstancedMesh; hias: THREE.Mesh[] = [];
 
   constructor(mutu: "studio" | "render" = "studio") {
@@ -85,15 +85,15 @@ export class Dunia {
     for (const [x, z] of [[-0.78, -0.3], [0.78, -0.3], [-0.78, 0.3], [0.78, 0.3]]) kotak(k, 0.06, MEJA_Y - 0.05, 0.06, "#7a4f2a", x, (MEJA_Y - 0.05) / 2, z);
     // karpet + bantal duduk
     const karpet = kotak(k, 2.6, 0.015, 1.8, bahan(texKain("#8c3b4a", 5), 3, 2, 1), 0, 0.008, 0.4); karpet.castShadow = false;
-    kotak(k, 0.45, 0.08, 0.45, bahan(texKain("#e8c45a", 7), 1, 1, 1), -0.62, 0.05, 0.5);
+    kotak(k, 0.45, 0.08, 0.45, bahan(texKain("#e8c45a", 7), 1, 1, 1), -0.2, 0.05, -0.55);
     // lampu meja (praktis hangat #1)
     tabung(k, 0.06, 0.02, "#3a2a1e", -0.62, MEJA_Y + 0.01, -0.2, 12); tabung(k, 0.01, 0.32, "#3a2a1e", -0.62, MEJA_Y + 0.17, -0.2, 6);
     const kap = new THREE.Mesh(new THREE.ConeGeometry(0.1, 0.11, 16, 1, true), mat("#f3d9a8", 0.9, { side: THREE.DoubleSide, emissive: "#ffb45a", emissiveIntensity: 0.4 }));
     kap.position.set(-0.62, MEJA_Y + 0.37, -0.2); k.add(kap);
     const bh = new THREE.Mesh(new THREE.SphereGeometry(0.03, 10, 8), new THREE.MeshStandardMaterial({ color: "#fff1c0", emissive: "#ffc36a", emissiveIntensity: 3 })); bh.position.set(-0.62, MEJA_Y + 0.34, -0.2); k.add(bh);
     // gelas kopi + uap, toples, kaktus, kertas, buku
-    tabung(k, 0.035, 0.09, mat("#f4f1e6", 0.4), 0.55, MEJA_Y + 0.045, 0.12, 14); tabung(k, 0.03, 0.005, "#3b2416", 0.55, MEJA_Y + 0.088, 0.12, 12);
-    for (let i = 0; i < 3; i++) { const u = new THREE.Mesh(new THREE.SphereGeometry(0.018, 8, 6), new THREE.MeshBasicMaterial({ color: "#ffffff", transparent: true, opacity: 0.4 })); u.position.set(0.55, MEJA_Y + 0.12, 0.12); k.add(u); this.uap.push(u); }
+    tabung(k, 0.035, 0.09, mat("#f4f1e6", 0.4), 0.68, MEJA_Y + 0.045, -0.02, 14); tabung(k, 0.03, 0.005, "#3b2416", 0.68, MEJA_Y + 0.088, -0.02, 12);
+    for (let i = 0; i < 3; i++) { const u = new THREE.Mesh(new THREE.SphereGeometry(0.018, 8, 6), new THREE.MeshBasicMaterial({ color: "#ffffff", transparent: true, opacity: 0.4 })); u.position.set(0.68, MEJA_Y + 0.12, -0.02); k.add(u); this.uap.push(u); }
     tabung(k, 0.045, 0.1, mat("#e8f2f4", 0.1, { transparent: true, opacity: 0.5 }), 0.72, MEJA_Y + 0.05, -0.22, 12); tabung(k, 0.04, 0.05, "#d9962f", 0.72, MEJA_Y + 0.03, -0.22, 10);
     tabung(k, 0.035, 0.05, "#b5603a", -0.38, MEJA_Y + 0.025, -0.25, 10);
     const kaktus = new THREE.Mesh(new THREE.CapsuleGeometry(0.018, 0.05, 4, 8), mat("#4caf50", 0.8)); kaktus.position.set(-0.38, MEJA_Y + 0.09, -0.25); kaktus.castShadow = true; k.add(kaktus);
@@ -225,6 +225,12 @@ export class Dunia {
     const papanBus = kanvas(256, 64, (g) => { g.fillStyle = GAYA.dark; g.fillRect(0, 0, 256, 64); teksKanvas(g, "MUDIK", 128, 34, 34, GAYA.accent, GAYA.piksel, 400); });
     const pb = new THREE.Mesh(new THREE.PlaneGeometry(0.1, 0.025), new THREE.MeshBasicMaterial({ map: papanBus.t, toneMapped: false })); pb.position.set(0.151, 0.1, 0); pb.rotation.y = Math.PI / 2; this.bus.add(pb);
     for (const [x, z] of [[-0.09, 0.056], [0.09, 0.056], [-0.09, -0.056], [0.09, -0.056]]) { const rd = new THREE.Mesh(new THREE.CylinderGeometry(0.022, 0.022, 0.016, 8), mat("#1d1d22", 0.7)); rd.rotation.x = Math.PI / 2; rd.position.set(x, 0.022, z); rd.castShadow = true; this.bus.add(rd); this.roda.push(rd); }
+    // amplop merah "BONUS?" (dipegang aku di "Bonus akhir tahun?")
+    this.amplop = new THREE.Group(); r.add(this.amplop);
+    const am = kanvas(256, 170, (g) => { g.fillStyle = "#d7262e"; g.fillRect(0, 0, 256, 170); g.strokeStyle = "#ffd23f"; g.lineWidth = 8; g.strokeRect(6, 6, 244, 158);
+      g.fillStyle = "#b01c24"; g.beginPath(); g.moveTo(6, 6); g.lineTo(128, 80); g.lineTo(250, 6); g.closePath(); g.fill(); teksKanvas(g, "BONUS?", 128, 120, 48, "#ffd23f"); });
+    const amm = new THREE.Mesh(new THREE.PlaneGeometry(0.1, 0.066), new THREE.MeshStandardMaterial({ map: am.t, roughness: 0.7, side: THREE.DoubleSide, emissive: "#ffffff", emissiveMap: am.t, emissiveIntensity: 0.35 }));
+    amm.castShadow = true; this.amplop.add(amm);
     // termos peluru lembur
     this.termos = tabung(r, 0.008, 0.03, "#c0353a", 0, -5, 0, 8);
   }
@@ -253,7 +259,7 @@ export class Dunia {
     this.hemi.color.set(dalamGame ? "#3ab0c8" : "#4a5aa8"); this.hemi.intensity = dalamGame ? 0.9 : 0.5;
     for (const h of this.hias) (h.material as THREE.MeshStandardMaterial).emissiveIntensity = 2.4 * (0.6 + 0.4 * Math.sin(f * 0.15 + (h.userData.i as number) * 1.4));
     // uap kopi
-    this.uap.forEach((u, i) => { const p = (f / 45 + i / 3) % 1; u.position.set(0.55 + Math.sin(p * 6 + i) * 0.01, MEJA_Y + 0.1 + p * 0.12, 0.12); u.scale.setScalar(0.6 + p); (u.material as THREE.MeshBasicMaterial).opacity = 0.4 * (1 - p); });
+    this.uap.forEach((u, i) => { const p = (f / 45 + i / 3) % 1; u.position.set(0.68 + Math.sin(p * 6 + i) * 0.01, MEJA_Y + 0.1 + p * 0.12, -0.02); u.scale.setScalar(0.6 + p); (u.material as THREE.MeshBasicMaterial).opacity = 0.4 * (1 - p); });
     // debu di sorot lampu meja
     const m4 = new THREE.Matrix4();
     for (let i = 0; i < this.debu.count; i++) {

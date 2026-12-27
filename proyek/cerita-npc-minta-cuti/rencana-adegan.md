@@ -56,7 +56,15 @@ Sudah ada (`audio/sfx/`, ElevenLabs ep. 1): pop, whoosh, piksel, ding, rimshot.
 Masih perlu: laptop dibuka/ditutup, memanjat/plop keluar layar, koper beroda, tembakan piksel, "-1 HP"/kena, jangkrik (bisa pakai dari Hitung Mundur), ngengat terbang, kartu retak, klakson bus piksel + mesin, roda selip, ketukan kardus.
 Musik latar: jenaka santai (cari di Openverse dulu), ducking saat ada suara, berhenti di "Bonus akhir tahun?" dan sebelum punchline.
 
-## D. Catatan
+## D. Revisi 27 Des (masukan pengguna)
+
+- **Tata letak vertikal:** aku duduk di **belakang** meja menghadap kamera (wajah di atas bingkai), laptop di depan-kanan dengan layar menghadap penonton, tokoh kecil di depan meja. Versi lama (aku di samping meja) membuat wajahku & benda di tanganku keluar bingkai 9:16.
+- Semua shot dicek dengan hitungan proyeksi kamera (tanpa render): wajahku, layar, kartu XP, gantungan, **amplop "BONUS?"** (baru), dompet, ngengat, bus, dan peluru lembur ada di dalam bingkai pada momennya.
+- Layar laptop tidak lagi di-zoom terlalu dekat (layar utuh ±1,1 m). Shot dompet dari kanan atas supaya Monster Meow tidak menutupi. "Lha aku cutine kapan?" = wajahku di tengah.
+- Benda di tangan diperbesar 1,8×. VO: narasi +12 % lebih cepat & lebih keras, dialog +6 %, jeda −20 % (54,6 → 49,1 dtk). "Dompeté" (é tertutup).
+- Mix: efek suara ×0,6, musik 0,14 di jeda / 0,06 saat bicara.
+
+## E. Catatan
 
 - Durasi 54,14 dtk (< 60 dtk, sesuai aturan 3D).
 - Tokoh Meowtroblast milik Tegar; karakter utama berambut merah **tidak** dipakai (belum dikonfirmasi).

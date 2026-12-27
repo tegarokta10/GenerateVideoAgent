@@ -13,7 +13,7 @@ import { DURASI_DETIK, DURASI_FRAME, F, FPS, GAYA, SUSUNAN, T, TRANSKRIP } from 
 import { Dunia, LAPTOP, MEJA_Y, X_GAME } from "./dunia";
 import { Kartu, OUTFIT, SKALA } from "./tokoh";
 import { KartuMeow, KartuPeluru } from "./meow";
-import { BURAM, BUS_DATANG, BUS_NYANGKUT, DALAM_GAME, LAYAR, POOL, bukaLaptop, eo, gelapAkhir, io, kameraPada, keadaanAku, keadaanLembur, keadaanMeow, keadaanPeluru, pakaiKardus, peluruJendela, pop, seg, tutupLaptop } from "./adegan";
+import { MEOW_DARAT, TANGAN, BURAM, BUS_DATANG, BUS_NYANGKUT, DALAM_GAME, LAYAR, POOL, bukaLaptop, eo, gelapAkhir, io, kameraPada, keadaanAku, keadaanLembur, keadaanMeow, keadaanPeluru, pakaiKardus, peluruJendela, pop, seg, tutupLaptop } from "./adegan";
 import { CaptionKartun } from "./CaptionKartun";
 
 export const DURASI_NPC = DURASI_FRAME;
@@ -77,7 +77,8 @@ const Adegan: React.FC = () => {
   const duduk = !(t >= DALAM_GAME[0] && t < DALAM_GAME[1]);
   const kepalaAku = new THREE.Vector3(sa.x, sa.y + (duduk ? 0.535 : 0.81) * (aku.mesh.scale.y / SKALA.aku), sa.z);
   const keKamera = (p: THREE.Vector3, d: number) => p.clone().add(cam.position.clone().sub(p).setY(0).normalize().multiplyScalar(d));
-  const tanganAku = keKamera(new THREE.Vector3(sa.x + 0.2, sa.y + 0.4, sa.z), 0.06);
+  const tanganAku = new THREE.Vector3(...TANGAN); // benda yang kupegang: di depan dadaku, di atas tepi belakang meja
+  const BESAR = 1.8; // benda pegangan diperbesar supaya terbaca di bingkai vertikal
 
   // ---------- Monster Meow ----------
   const sm = keadaanMeow(t, f);
@@ -100,15 +101,18 @@ const Adegan: React.FC = () => {
   dunia.kartuXP.visible = t >= T.xp - 0.3 && t < T.dobel + 0.9;
   if (dunia.kartuXP.visible) {
     const naik = io(seg(t, T.xp - 0.3, T.xp + 0.1)), r = seg(t, T.dobel, T.dobel + 0.8);
-    dunia.kartuXP.position.copy(tanganAku).add(new THREE.Vector3(0, 0.08 * naik, 0)); dunia.kartuXP.lookAt(cam.position);
+    dunia.kartuXP.position.copy(tanganAku).add(new THREE.Vector3(0, 0.05 * naik, 0)); dunia.kartuXP.lookAt(cam.position); dunia.kartuXP.scale.setScalar(BESAR);
     dunia.kartuXP.children.forEach((h, i) => { const s = i ? 1 : -1; h.position.set(s * 0.02 * r, -0.25 * r * r, 0); h.rotation.z = s * 0.8 * r; });
   }
   dunia.gantungan.visible = t >= T.skin - 0.15 && t < T.bonus + 0.3;
   if (dunia.gantungan.visible) { dunia.gantungan.position.copy(tanganAku).add(new THREE.Vector3(0, 0.02, 0)); dunia.gantungan.rotation.set(0, Math.atan2(cam.position.x - tanganAku.x, cam.position.z - tanganAku.z), Math.sin(f * 0.2) * 0.1);
-    dunia.gantungan.scale.setScalar(pop(t, T.skin - 0.15, 0.3)); }
+    dunia.gantungan.scale.setScalar(BESAR * pop(t, T.skin - 0.15, 0.3)); }
+  // amplop BONUS? diangkat di "Bonus akhir tahun?", semua menatapnya lalu diam (jangkrik)
+  dunia.amplop.visible = t >= T.bonus - 0.1 && t < T.iku + 0.1;
+  if (dunia.amplop.visible) { dunia.amplop.position.copy(tanganAku).add(new THREE.Vector3(0, 0.03 + 0.005 * Math.sin(f * 0.3), 0)); dunia.amplop.lookAt(cam.position); dunia.amplop.scale.setScalar(BESAR * pop(t, T.bonus - 0.1, 0.3)); }
   dunia.dompet.visible = t >= T.dompete - 0.5 && t < T.yaWis + 0.2;
   if (dunia.dompet.visible) { dunia.dompet.position.copy(tanganAku); dunia.dompet.rotation.set(0.5, Math.atan2(cam.position.x - tanganAku.x, cam.position.z - tanganAku.z), 0);
-    (dunia.dompet.userData.atas as THREE.Group).rotation.x = -1.6 * eo(seg(t, T.dompete, T.dompete + 0.2)); }
+    (dunia.dompet.userData.atas as THREE.Group).rotation.x = -1.6 * eo(seg(t, T.dompete, T.dompete + 0.2)); dunia.dompet.scale.setScalar(BESAR); }
   const tNg = T.dompete + 0.05;
   dunia.ngengat.visible = t >= tNg && t < tutupLaptop;
   if (dunia.ngengat.visible) {
@@ -150,7 +154,7 @@ const Adegan: React.FC = () => {
 
   // ---------- tulisan pop ----------
   tampilSprite(sp.kaget, t, T.cuti, T.cuti + 1.4, kepalaAku.clone().add(new THREE.Vector3(0, 0.32, 0)), 0.11);
-  tampilSprite(sp.label, t, T.meowSelesai + 0.2, T.peluruMulai - 0.2, new THREE.Vector3(MEOW_LABEL[0], MEJA_Y + 0.34, MEOW_LABEL[1]), 0.03);
+  tampilSprite(sp.label, t, T.meowSelesai + 0.2, T.peluruMulai - 0.2, new THREE.Vector3(MEOW_DARAT[0], MEJA_Y + 0.34, MEOW_DARAT[1]), 0.03);
   tampilSprite(sp.bar, t, DALAM_GAME[0] + 0.2, T.tugas + 0.1, kepalaAku.clone().add(new THREE.Vector3(0, 0.55, 0)), 0.07);
   tampilSprite(sp.bar2, t, T.tugas + 0.1, DALAM_GAME[1], kepalaAku.clone().add(new THREE.Vector3(0, 0.55, 0)), 0.07);
   tampilSprite(sp.hp, t, T.tugas + 0.1, T.tugas + 1.3, kepalaAku.clone().add(new THREE.Vector3(0.15, 0.4 + 0.3 * seg(t, T.tugas + 0.1, T.tugas + 1.3), 0)), 0.12);
@@ -169,7 +173,6 @@ const Adegan: React.FC = () => {
     </>
   );
 };
-const MEOW_LABEL: [number, number] = [0.3, 0.04];
 
 const useFontSiap = () => {
   const [siap, setSiap] = useState(false);
@@ -203,6 +206,8 @@ const Ajakan: React.FC = () => {
 /** kamar menggelap sesaat setelah laptop menutup (kardus dilepas dalam gelap), lalu terang lagi = frame 0 */
 const Gelap: React.FC = () => { const o = gelapAkhir(useCurrentFrame() / FPS); return o > 0.001 ? <AbsoluteFill style={{ background: "#05060c", opacity: o }} /> : null; };
 
+/** pengali semua efek suara (revisi 27 Des: efek & musik terlalu keras dibanding narator & tokoh) */
+const SFX = 0.6;
 /** efek suara: [berkas, detik, volume]. audio/<id>.mp3 = ElevenLabs (kredit "ElevenLabs"); jangkrik dari Hitung Mundur (ElevenLabs) */
 const EFEK: [string, number, number][] = [
   ["laptop-buka", 0.1, 0.5], ["sfx/pop", T.cuti, 0.45],
@@ -223,7 +228,7 @@ const volumeMusik = (fr: number) => {
   const t = fr / FPS;
   const hening = Math.min(1, (1 - seg(t, T.bonus - 0.2, T.bonus)) + seg(t, T.iku - 0.3, T.iku + 0.2)) * Math.min(1, (1 - seg(t, T.lha - 0.6, T.lha - 0.3)) + seg(t, tutupLaptop + 0.3, tutupLaptop + 0.6));
   const tepi = seg(t, 0, 0.6) * (1 - seg(t, DURASI_DETIK - 0.6, DURASI_DETIK));
-  return (0.25 - 0.13 * bobotBicara(t)) * Math.max(0, hening) * tepi;
+  return (0.14 - 0.08 * bobotBicara(t)) * Math.max(0, hening) * tepi;
 };
 
 export const NpcMintaCuti: React.FC = () => {
@@ -237,7 +242,7 @@ export const NpcMintaCuti: React.FC = () => {
       {adaMusik && <Audio src={staticFile(`${NAMA}/audio/musik.mp3`)} loop volume={volumeMusik} />}
       {EFEK.map(([nama, detik, vol], i) => (
         <Sequence key={i} from={Math.max(0, F(detik))} durationInFrames={F(2.5)} layout="none">
-          <Audio src={staticFile(`${NAMA}/audio/${nama}.mp3`)} volume={vol} />
+          <Audio src={staticFile(`${NAMA}/audio/${nama}.mp3`)} volume={vol * SFX} />
         </Sequence>
       ))}
       {siap && (

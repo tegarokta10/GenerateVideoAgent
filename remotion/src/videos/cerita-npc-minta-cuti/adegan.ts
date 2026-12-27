@@ -21,14 +21,17 @@ const bicara = (t: number, siapa: string, f: number) => {
 };
 
 // ---------------- tata letak ----------------
-export const AKU: [number, number] = [-0.6, 0.55];                 // duduk di bantal, kiri depan meja
+const AKU_X = -0.2, AKU_Z = -0.55;
+export const AKU: [number, number] = [-0.2, -0.55];                // duduk di BELAKANG meja menghadap kamera (komposisi vertikal: wajah di atas, meja di bawah)
 export const LAYAR: [number, number, number] = [LAPTOP[0], LAPTOP[1] + 0.14, LAPTOP[2] - 0.13]; // tengah layar laptop (terbuka)
-export const MEOW_DARAT: [number, number] = [0.3, 0.04];
-export const POOL: [number, number] = [-0.12, 0.22];
+export const MEOW_DARAT: [number, number] = [0.04, 0.24];
+export const POOL: [number, number] = [-0.24, 0.25];
 /** barisan peluru di meja (x, z) */
-export const BARIS: [number, number][] = Array.from({ length: 6 }, (_, i) => [-0.36 + i * 0.055, 0.1 + (i % 2) * 0.03]);
-export const BUS_DATANG: [number, number] = [0.95, 0.25];
-export const BUS_NYANGKUT: [number, number] = [0.12, 0.25];
+export const BARIS: [number, number][] = Array.from({ length: 6 }, (_, i) => [-0.45 + i * 0.055, 0.14 + (i % 2) * 0.03]);
+export const BUS_DATANG: [number, number] = [0.95, 0.28];
+export const BUS_NYANGKUT: [number, number] = [0.22, 0.28];
+/** titik benda yang dipegang aku (kartu XP, gantungan, amplop bonus, dompet): di atas tepi belakang meja, di depan dadaku */
+export const TANGAN: [number, number, number] = [AKU_X + 0.2, 0.57, AKU_Z + 0.22];
 /** di dunia game */
 export const AKU_GAME0: [number, number] = [X_GAME - 0.9, 0.2];
 export const AKU_GAME1: [number, number] = [X_GAME + 0.15, 0.2];
@@ -46,49 +49,56 @@ export const pakaiKardus = (t: number) => t >= T.monsternya + 0.1 && t < tutupLa
 type V3 = [number, number, number];
 type Kunci = { t: number; pos: V3; look: V3; fov: number; cut?: boolean };
 const K = (t: number, pos: V3, look: V3, fov: number, cut = false): Kunci => ({ t, pos, look, fov, cut });
-const BUKA_POS: V3 = [0.28, 0.78, 1.45], BUKA_LOOK: V3 = [-0.08, 0.5, -0.05], BUKA_FOV = 40;
-const DEKAT_LAYAR = (z = 0.58): [V3, V3] => [[LAYAR[0] + 0.04, LAYAR[1] + 0.06, z], [LAYAR[0], LAYAR[1] - 0.01, LAYAR[2]]];
+const BUKA_POS: V3 = [0.08, 0.95, 1.8], BUKA_LOOK: V3 = [0.03, 0.5, -0.2], BUKA_FOV = 42;
+/** layar laptop utuh dalam bingkai (bukan terlalu dekat): jarak ±1,1 m */
+const DEKAT_LAYAR = (z = 1.05): [V3, V3] => [[LAYAR[0] + 0.02, LAYAR[1] + 0.08, z], [LAYAR[0], LAYAR[1], LAYAR[2]]];
+const WAJAH = (z = 0.75): [V3, V3] => [[AKU_X + 0.08, 0.66, z], [AKU_X, 0.56, AKU_Z]];
+const [TX, TY, TZ] = TANGAN;
 
 const KAMERA: Kunci[] = [
-  K(0, BUKA_POS, BUKA_LOOK, BUKA_FOV),                                   // cold_open: aku & laptop di meja
+  K(0, BUKA_POS, BUKA_LOOK, BUKA_FOV),                                   // cold_open: wajahku di atas, laptop & meja di bawah
   K(1.0, BUKA_POS, BUKA_LOOK, BUKA_FOV),
-  K(T.cuti - 0.2, ...DEKAT_LAYAR(0.62), 36),                            // dorong pelan ke layar "LAGI CUTI"
-  K(T.meow - 0.3, ...DEKAT_LAYAR(0.6), 35),
-  K(T.meow + 0.6, [0.32, 0.64, 1.0], [0.18, 0.5, -0.05], 40),           // mundur: Monster Meow memanjat keluar
-  K(T.meowSelesai + 0.2, [0.38, 0.6, 0.72], [0.28, 0.52, 0.02], 36),    // sorong ke Monster Meow + surat
-  K(T.peluruMulai - 0.2, [0.4, 0.58, 0.66], [0.28, 0.52, 0.02], 35),
-  K(T.peluruMulai + 0.1, [-0.1, 0.56, 0.72], [-0.18, 0.44, 0.1], 42, true), // group_tableau makro: peluru antre
-  K(T.pooling - 0.5, [-0.08, 0.57, 0.7], [-0.18, 0.44, 0.1], 41),
-  K(T.pooling - 0.2, [-0.12, 0.76, 0.62], [-0.13, 0.42, 0.2], 40),      // turun ke kolam POOL, sedikit dari atas
-  K(T.mulih - 0.2, [-0.12, 0.74, 0.6], [-0.13, 0.42, 0.2], 39),
-  K(T.mulih + 0.1, [-0.06, 0.48, 0.38], [-0.11, 0.45, 0.11], 34, true), // dekat: peluru berhanduk
-  K(T.xp - 0.45, [-0.06, 0.48, 0.37], [-0.11, 0.45, 0.11], 33),
-  K(T.xp - 0.3, [-0.05, 0.72, 1.45], [-0.18, 0.52, 0.15], 40, true),    // dua tokoh: aku & Monster Meow
-  K(T.bonus - 0.1, [-0.03, 0.72, 1.42], [-0.16, 0.52, 0.15], 40),
-  K(T.bonus + 0.1, [0.05, 0.74, 1.55], [-0.12, 0.5, 0.0], 44),          // tahan lebar: semua diam, jangkrik
-  K(T.iku - 0.2, [0.05, 0.74, 1.55], [-0.12, 0.5, 0.0], 44),
-  K(T.dompete - 0.4, [-0.38, 0.62, 0.98], [-0.45, 0.45, 0.55], 36),     // sorong ke dompet
-  K(T.dompete + 0.5, [-0.4, 0.65, 0.95], [-0.5, 0.62, 0.2], 38),        // ikuti ngengat ke lampu meja
-  K(T.yaWis - 0.1, [-0.42, 0.66, 0.95], [-0.6, 0.72, -0.1], 38),
-  K(T.yaWis + 0.15, [-0.42, 0.6, 1.25], [-0.6, 0.52, 0.55], 37, true),  // dekat ke wajahku -> kardus turun
-  K(T.jalanku - 0.75, [-0.44, 0.6, 1.2], [-0.6, 0.52, 0.55], 35),
-  K(DALAM_GAME[0] - 0.25, [...DEKAT_LAYAR(0.42)[0]] as V3, [...DEKAT_LAYAR()[1]] as V3, 30), // whip masuk layar
+  K(T.cuti - 0.2, ...DEKAT_LAYAR(), 36),                                // dorong pelan ke layar "LAGI CUTI" (layar utuh)
+  K(T.meow - 0.3, ...DEKAT_LAYAR(1.0), 36),
+  K(T.meow + 0.6, [0.12, 0.74, 1.3], [0.12, 0.5, 0.08], 40),            // mundur: Monster Meow memanjat keluar layar
+  K(T.meowSelesai + 0.2, [0.08, 0.66, 0.98], [0.07, 0.52, 0.16], 38),   // sorong ke Monster Meow + surat di keyboard
+  K(T.peluruMulai - 0.2, [0.08, 0.65, 0.95], [0.07, 0.52, 0.16], 37),
+  K(T.peluruMulai + 0.1, [-0.26, 0.62, 1.02], [-0.3, 0.45, 0.15], 40, true), // group_tableau: peluru antre di depan meja
+  K(T.pooling - 0.5, [-0.25, 0.62, 1.0], [-0.3, 0.45, 0.15], 40),
+  K(T.pooling - 0.2, [-0.24, 0.86, 0.86], [-0.24, 0.42, 0.25], 40),     // turun ke kolam POOL dari atas
+  K(T.mulih - 0.2, [-0.24, 0.85, 0.85], [-0.24, 0.42, 0.25], 39),
+  K(T.mulih + 0.1, [-0.32, 0.52, 0.64], [-0.34, 0.45, 0.15], 36, true), // dekat: peluru berhanduk (utuh, tidak terlalu dekat)
+  K(T.xp - 0.45, [-0.32, 0.52, 0.63], [-0.34, 0.45, 0.15], 36),
+  K(T.xp - 0.3, [-0.03, 1.08, 1.25], [-0.08, 0.56, -0.42], 32, true),    // kartu XP di tanganku + wajahku, dari agak atas (Monster Meow tidak menutupi)
+  K(T.dobel + 0.6, [-0.03, 1.07, 1.22], [-0.08, 0.56, -0.42], 32),
+  K(T.skin - 0.15, [-0.01, 1.08, 1.25], [-0.06, 0.56, -0.42], 32),         // gantungan skin
+  K(T.bonus - 0.2, [-0.01, 1.08, 1.25], [-0.06, 0.56, -0.42], 32),
+  K(T.bonus, [0.0, 0.82, 1.75], [-0.05, 0.5, -0.1], 42),                // mundur lebar: amplop BONUS, semua diam, jangkrik
+  K(T.iku - 0.2, [0.0, 0.82, 1.75], [-0.05, 0.5, -0.1], 42),
+  K(T.dompete - 0.45, [0.3, 0.98, 0.3], [TX, TY - 0.02, TZ], 40),       // sorong ke dompet di tanganku, dari kanan atas (Monster Meow tidak menutupi)
+  K(T.dompete + 0.05, [0.3, 0.98, 0.3], [TX, TY - 0.02, TZ], 40),
+  K(T.dompete + 0.6, [-0.12, 0.74, 0.62], [-0.4, 0.66, -0.25], 44),     // ikuti ngengat ke lampu meja (lebih lebar)
+  K(T.dompete + 1.3, [-0.18, 0.78, 0.62], [-0.55, 0.7, -0.15], 42),
+  K(T.yaWis - 0.1, [-0.2, 0.78, 0.55], [-0.52, 0.68, -0.22], 40),
+  K(T.yaWis + 0.15, ...WAJAH(), 38, true),                              // wajahku -> kardus turun
+  K(T.jalanku - 0.75, ...WAJAH(0.72), 37),
+  K(DALAM_GAME[0] - 0.25, ...DEKAT_LAYAR(0.62), 30),                    // whip masuk layar
   K(DALAM_GAME[0], [X_GAME - 0.6, 0.95, 3.0], [X_GAME - 0.6, 0.65, 0], 44, true), // dunia game: ikuti aku berjalan kaku
   K(T.terus - 0.1, [X_GAME + 0.15, 0.95, 2.9], [X_GAME + 0.15, 0.65, 0], 44),
   K(T.terus + 0.2, [X_GAME + 1.3, 0.62, 1.9], [X_GAME + 1.15, 0.42, 0], 40),     // sorong ke peluru lembur
   K(T.sepurane, [X_GAME + 1.3, 0.62, 1.85], [X_GAME + 1.15, 0.42, 0], 39),
-  K(T.tugas - 0.35, [X_GAME + 0.6, 0.85, 2.9], [X_GAME + 0.6, 0.55, 0], 46),     // lebar: tembakan
-  K(DALAM_GAME[1] - 0.2, [X_GAME + 0.55, 0.85, 3.0], [X_GAME + 0.5, 0.5, 0], 46),
-  K(DALAM_GAME[1], [0.3, 0.72, 1.35], [0.15, 0.46, 0.12], 42, true),             // keluar layar: bus datang di meja
-  K(T.busnya - 0.2, [0.3, 0.72, 1.3], [0.12, 0.46, 0.15], 42),
-  K(T.busnya + 0.2, [0.28, 0.5, 0.72], [0.12, 0.43, 0.25], 35),                  // dekat roda & kabel
-  K(T.tulung - 0.2, [0.27, 0.5, 0.7], [0.1, 0.43, 0.25], 35),
-  K(T.tulung + 0.1, [0.0, 0.62, 1.05], [-0.2, 0.44, 0.25], 40),                  // ikuti bus didorong
-  K(T.lalu - 0.1, [-0.15, 0.62, 1.05], [-0.4, 0.44, 0.25], 40),
-  K(T.lalu + 0.2, ...DEKAT_LAYAR(0.62), 37),                                      // dorong ke notifikasi
-  K(T.lha - 0.3, ...DEKAT_LAYAR(0.56), 35),
-  K(T.lha - 0.1, [-0.42, 0.62, 1.2], [-0.6, 0.55, 0.55], 36, true),               // dekat wajah (kardus), tahan
-  K(tutupLaptop - 0.1, [-0.43, 0.62, 1.18], [-0.6, 0.55, 0.55], 35),
+  K(T.tugas - 0.35, [X_GAME + 0.55, 1.0, 4.3], [X_GAME + 0.55, 0.55, 0], 46),    // lebar: aku & peluru lembur sama-sama terlihat
+  K(DALAM_GAME[1] - 0.2, [X_GAME + 0.5, 1.0, 4.3], [X_GAME + 0.5, 0.52, 0], 46),
+  K(DALAM_GAME[1], [0.3, 0.78, 1.5], [0.28, 0.47, 0.2], 42, true),               // keluar layar: bus datang, Monster Meow & peluru naik
+  K(T.busnya - 0.2, [0.25, 0.78, 1.45], [0.2, 0.47, 0.22], 42),
+  K(T.busnya + 0.2, [0.3, 0.56, 0.95], [0.22, 0.43, 0.28], 36),                  // roda & kabel charger
+  K(T.tulung - 0.2, [0.3, 0.56, 0.93], [0.2, 0.43, 0.28], 36),
+  K(T.tulung + 0.1, [0.06, 0.8, 1.65], [0.02, 0.5, -0.05], 42),                  // aku mendorong, bus melaju keluar meja (aku & bus dalam bingkai)
+  K(T.lalu - 0.1, [-0.05, 0.8, 1.65], [-0.12, 0.5, -0.05], 42),
+  K(T.lalu + 0.2, ...DEKAT_LAYAR(), 37),                                          // notifikasi di layar (utuh)
+  K(T.lha - 0.3, ...DEKAT_LAYAR(1.0), 36),
+  K(T.lha - 0.1, ...WAJAH(), 38, true),                                           // "Lha aku cutine kapan?": wajahku di tengah
+  K(tutupLaptop - 0.1, ...WAJAH(0.72), 37),
   K(tutupLaptop + 0.25, BUKA_POS, BUKA_LOOK, BUKA_FOV, true),                     // dalam gelap: kembali ke posisi pembuka
   K(DURASI_DETIK + 1, BUKA_POS, BUKA_LOOK, BUKA_FOV),
 ];
@@ -147,7 +157,7 @@ export const keadaanAku = (t: number, f: number): KeadaanAku => {
   const expr = urutan<Expr>(t, [[0, "content"], [T.cuti, "alarmed"], [T.meow, "confused"], [T.kutembak, "sheepish"], [T.peluruMulai, "puzzled"], [T.pooling, "thinking"],
     [T.mulih, "awkward"], [T.xp - 0.3, "smile"], [T.dobel, "sheepish"], [T.skin, "smile"], [T.bonus, "nervous"], [T.iku, "awkward"], [T.dompete, "gloom"],
     [T.yaWis, "tired"], [T.ayo, "dazed"], [T.busnya, "unamused"], [T.tulung, "tired"], [T.npc, "unamused"], [T.lha, "deadpan"], [tutupLaptop + 0.3, "content"]]);
-  const pegang = (t >= T.xp - 0.3 && t < T.bonus) || (t >= T.dompete - 0.5 && t < T.yaWis);
+  const pegang = (t >= T.xp - 0.3 && t < T.iku + 0.1) || (t >= T.dompete - 0.5 && t < T.yaWis);
   const dorong = t >= T.surungen - 0.25 && t < T.surungen + 0.4;
   const kaget = hop(t, T.cuti, 0.4, 0.05);
   return { x: AKU[0], y: kaget, z: AKU[1], sx: 1, sy: 1, roll: 0,

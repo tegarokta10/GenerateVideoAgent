@@ -1,119 +1,121 @@
 {
- "durasi": 54.595,
+ "durasi": 49.056,
+ "tempo_narasi": 1.12,
+ "tempo_dialog": 1.06,
  "potongan": [
   {
    "baris": 1,
    "siapa": "narasi",
    "mulai": 0.0,
-   "selesai": 4.27
+   "selesai": 3.824
   },
   {
    "baris": 2,
    "siapa": "meow",
-   "mulai": 4.52,
-   "selesai": 6.827
+   "mulai": 4.024,
+   "selesai": 6.2
   },
   {
    "baris": 3,
    "siapa": "narasi",
-   "mulai": 7.077,
-   "selesai": 10.647
+   "mulai": 6.4,
+   "selesai": 9.59
   },
   {
    "baris": 4,
    "siapa": "peluru",
-   "mulai": 10.947,
-   "selesai": 15.587
+   "mulai": 9.83,
+   "selesai": 14.217
   },
   {
    "baris": 5,
    "siapa": "narasi",
-   "mulai": 15.837,
-   "selesai": 19.207
+   "mulai": 14.417,
+   "selesai": 17.439
   },
   {
    "baris": 6,
    "siapa": "peluru",
-   "mulai": 19.457,
-   "selesai": 21.789
+   "mulai": 17.639,
+   "selesai": 19.834
   },
   {
    "baris": 7,
    "siapa": "narasi",
-   "mulai": 22.139,
-   "selesai": 23.749
+   "mulai": 20.114,
+   "selesai": 21.563
   },
   {
    "baris": 8,
    "siapa": "narasi",
-   "mulai": 24.099,
-   "selesai": 24.889
+   "mulai": 21.843,
+   "selesai": 22.56
   },
   {
    "baris": 9,
    "siapa": "narasi",
-   "mulai": 25.239,
-   "selesai": 26.389
+   "mulai": 22.84,
+   "selesai": 23.867
   },
   {
    "baris": 10,
    "siapa": "meow",
-   "mulai": 27.289,
-   "selesai": 29.266
+   "mulai": 24.587,
+   "selesai": 26.42
   },
   {
    "baris": 11,
    "siapa": "narasi",
-   "mulai": 29.816,
-   "selesai": 32.306
+   "mulai": 26.86,
+   "selesai": 29.094
   },
   {
    "baris": 12,
    "siapa": "narasi",
-   "mulai": 32.606,
-   "selesai": 33.676
+   "mulai": 29.334,
+   "selesai": 30.283
   },
   {
    "baris": 13,
    "siapa": "narasi",
-   "mulai": 33.926,
-   "selesai": 36.036
+   "mulai": 30.483,
+   "selesai": 32.375
   },
   {
    "baris": 14,
    "siapa": "lembur",
-   "mulai": 36.286,
-   "selesai": 38.92
+   "mulai": 32.575,
+   "selesai": 35.081
   },
   {
    "baris": 15,
    "siapa": "meow",
-   "mulai": 39.42,
-   "selesai": 42.051
+   "mulai": 35.481,
+   "selesai": 37.964
   },
   {
    "baris": 16,
    "siapa": "narasi",
-   "mulai": 42.301,
-   "selesai": 44.891
+   "mulai": 38.164,
+   "selesai": 40.478
   },
   {
    "baris": 17,
    "siapa": "peluru",
-   "mulai": 45.141,
-   "selesai": 46.815
+   "mulai": 40.678,
+   "selesai": 42.263
   },
   {
    "baris": 18,
    "siapa": "narasi",
-   "mulai": 47.165,
-   "selesai": 51.335
+   "mulai": 42.543,
+   "selesai": 46.275
   },
   {
    "baris": 19,
    "siapa": "narasi",
-   "mulai": 51.885,
-   "selesai": 53.695
+   "mulai": 46.715,
+   "selesai": 48.336
   }
  ]
 }
