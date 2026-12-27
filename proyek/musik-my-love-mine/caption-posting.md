@@ -54,6 +54,10 @@ Mine is for my grandma. She always sat by the window. 🤍 Who's yours?
 
 #oldlove #foreverlove #missingyou #warmvibes #illustration #animation #rindu
 
+## Versi pendek (28,5 dtk)
+- Composition **`musik-my-love-mine-pendek`**. Caption utama & versi Indonesia di atas tetap cocok.
+- Kalau memakai lagu dari pustaka IG/TikTok: mulai dari **2:01,7** ("Could it shine down here for her?"). Lagu dari aplikasi tidak melompati reff kedua, jadi 7 dtk terakhir (rumah & teks penutup) akan diiringi reff kedua; itu tetap cocok.
+
 ## Catatan
 - **Tanpa ElevenLabs** di video ini (tidak ada efek suara), jadi tidak ada kewajiban kredit ElevenLabs.
 - **Lagu berhak cipta:** paling aman ekspor video **tanpa audio**, lalu pilih lagu yang sama dari pustaka musik IG/TikTok (mulai dari detik **1:48,8** lagu, bagian "My baby here on Earth"). Kalau diunggah dengan audio, video bisa dibisukan/diklaim.

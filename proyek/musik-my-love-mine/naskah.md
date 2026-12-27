@@ -53,6 +53,11 @@ Lirik tidak ditulis utuh di sini (hak cipta); kolom "baris" merujuk kata awal & 
 - **Tokoh Tegar:** tidak tampil sebagai tokoh (cerita kakek–nenek). Tanda tangan = **watermark normal seperti video musik lirik sebelumnya**: TV. + TEGAR VIRDAN di kanan atas sepanjang video, plus kartu kredit penutup "lyric motion by TV. Tegar Virdan · @tegar.ov" di ±48,5–51,2 dtk.
 - **Lirik:** ditampilkan per kata dari `lirik-potongan.json` (lokal; waktu mulai 0 = detik 108,8 lagu). Sudah dikoreksi ke lirik resmi (mis. "on Earth", "was for", "'Cause my love is mine, all mine"); pengguna cek sekali baris "So when it…" & "Could it shine…".
 
+## Versi pendek (< 30 dtk) — Composition `musik-my-love-mine-pendek`
+- **28,45 dtk.** Audio `audio/vo-pendek.mp3` = klip 12,9–34,2 dtk ("Could it shine…" → reff pertama sampai "But my love, mine, all mine") + klip 43,8–51,2 dtk (ekor instrumental), disilang 0,25 dtk. Reff kedua dilewati.
+- Visual = adegan versi panjang yang sama, tetap pas dengan lirik: kursi kosong di sorot matahari → cahaya mekar & kenangan → dapur & hujan → klimaks dari belakang → nenek larut jadi selendang → (larut 0,5 dtk) rumah di bawah bintang + teks penutup + kredit → larut kembali ke frame pertama (loop).
+- Hook di frame pertama: kakek di kursi rotan, kursi di sebelahnya kosong dengan selendang & cangkir kedua.
+
 ## Catatan hak cipta
 - Lagu Mitski berhak cipta. Audio (`lagu-asli.mp3`, `vo.mp3`) dan lirik (`lirik-lagu.json`) **hanya di komputer**, tidak di-push ke GitHub (sudah di `.gitignore`).
 - Saat upload: paling aman **tambahkan lagunya lewat fitur musik IG/TikTok** dan ekspor video tanpa audio, atau terima risiko klaim/mute. Cantumkan kredit: *Music: Mitski – "My Love Mine All Mine"*.
