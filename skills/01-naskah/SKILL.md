@@ -10,8 +10,8 @@ description: Menulis naskah video vertikal dari topik pengguna. Pakai saat pengg
    - Tujuan (apa yang penonton harus lakukan/pahami setelah menonton)
    - Durasi (default 60–90 detik)
    - Penonton (siapa, level pengetahuan)
-2. Tentukan nama video (huruf kecil, tanda hubung), buat folder `proyek/<nama>/`.
-3. Salin `templates/naskah-TEMPLATE.md` ke `proyek/<nama>/naskah.md` lalu isi tabel: detik | label | narasi | visual.
+2. Tentukan nama video (huruf kecil, tanda hubung), pilih kategori (`cerita-suka-suka`, `naratif-edukatif`, `musik-lirik`, `recap`; lihat `AGENTS.md`), lalu buat folder `proyek/<kategori>/<nama>/`.
+3. Salin `templates/naskah-TEMPLATE.md` ke `proyek/<kategori>/<nama>/naskah.md` lalu isi tabel: detik | label | narasi | visual.
 4. Struktur wajib: **hook (≤8 dtk) → langkah → 1 kendala jujur → hasil → ajakan**.
    - **Kolom visual ditulis sebagai kejadian, bukan benda diam:** apa yang berubah dan apa akibatnya
      (bukan "gambar HP", tetapi "satu tombol ditekan → pesanan memenuhi layar").

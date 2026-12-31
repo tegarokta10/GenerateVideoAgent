@@ -1,7 +1,7 @@
 # Pilihan Gaya Siap Pakai
 
 Gaya visual yang bisa dipilih pada langkah `02-gaya-saya`. Setiap file memakai format yang sama dengan `templates/karakteristik-TEMPLATE.md`:
-salin isinya ke `proyek/<nama>/karakteristik.md`, lalu ubah warna, font, dan tokoh agar jadi milik Anda.
+salin isinya ke `proyek/<kategori>/<nama>/karakteristik.md`, lalu ubah warna, font, dan tokoh agar jadi milik Anda.
 
 | File | Suasana | Cocok untuk |
 |------|---------|-------------|

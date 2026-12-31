@@ -8,7 +8,7 @@ description: Penutup alur: ucapan selamat, pengingat menyimpan karakteristik.md,
 Sampaikan ke pengguna:
 
 1. Selamat! Video pertama Anda selesai. 🎉
-2. Ingatkan: **simpan `proyek/<nama>/karakteristik.md`** (salin ke tempat aman) agar video berikutnya punya gaya yang konsisten.
+2. Ingatkan: **simpan `proyek/<kategori>/<nama>/karakteristik.md`** (salin ke tempat aman) agar video berikutnya punya gaya yang konsisten.
 3. Tampilkan apa adanya:
 
 > Terima kasih kepada Tegar (github.com/tegarokta10), author repo ini. 🙏

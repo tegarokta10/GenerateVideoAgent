@@ -1,7 +1,7 @@
 # Gaya: Kata Jadi Wajah (kalimat menyusun potret)
 
-> Gaya orisinal Tegar Virdan (Desember 2026), bukan dari Lemo-Opuscar. Contoh pemakaian: `proyek/kata-jadi-wajah-natty/`
-> dan `remotion/src/videos/kata-jadi-wajah-natty/`.
+> Gaya orisinal Tegar Virdan (Desember 2026), bukan dari Lemo-Opuscar. Contoh pemakaian: `proyek/musik-lirik/kata-jadi-wajah-natty/`
+> dan `remotion/src/videos/musik-lirik/kata-jadi-wajah-natty/`.
 
 Ribuan kalimat pendek tersusun rapat per baris seperti halaman teks. Dari jauh, terang-gelap hurufnya membentuk **wajah seseorang**.
 Saat kamera zoom, kalimatnya terbaca. Di bawahnya, panel editor kode "mengetik" langkah-langkahnya. Satu shot tanpa potongan, bisa loop.

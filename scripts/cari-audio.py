@@ -8,8 +8,8 @@ Contoh:
   python scripts/cari-audio.py "rain" --kategori sound_effect --maks-detik 15
   python scripts/cari-audio.py "calm piano" --unduh 2 --proyek hemat-listrik
 
-Hasil unduhan: proyek/<proyek>/audio/<id>.<ekstensi>
-Kredit otomatis ditambahkan ke proyek/<proyek>/kredit-audio.md (WAJIB ditaruh di deskripsi video
+Hasil unduhan: proyek/<kategori>/<proyek>/audio/<id>.<ekstensi>
+Kredit otomatis ditambahkan ke proyek/<kategori>/<proyek>/kredit-audio.md (WAJIB ditaruh di deskripsi video
 untuk lisensi CC BY / CC BY-SA).
 """
 import argparse
@@ -73,13 +73,24 @@ def aman(nama):
     return re.sub(r"[^a-zA-Z0-9_-]", "", nama)
 
 
+def folder_proyek(nama):
+    """Cari proyek/<nama>/ atau proyek/<kategori>/<nama>/."""
+    induk = os.path.join(RAKIT, "proyek")
+    calon = [os.path.join(induk, nama)] + [os.path.join(induk, k, nama) for k in sorted(os.listdir(induk))]
+    ada = next((c for c in calon if os.path.isdir(c)), None)
+    if not nama or not ada:
+        sys.exit(f"Folder proyek/<kategori>/{nama} belum ada. Buat dulu foldernya.")
+    return ada
+
+
 def unduh(hasil, n, proyek):
     if not proyek:
         sys.exit("Isi --proyek <nama-video> untuk mengunduh.")
     pilih = hasil[:n]
-    folder = os.path.join(RAKIT, "proyek", aman(proyek), "audio")
+    induk = folder_proyek(aman(proyek))
+    folder = os.path.join(induk, "audio")
     os.makedirs(folder, exist_ok=True)
-    kredit = os.path.join(RAKIT, "proyek", aman(proyek), "kredit-audio.md")
+    kredit = os.path.join(induk, "kredit-audio.md")
     for h in pilih:
         ext = (h.get("filetype") or "mp3").lower()
         berkas = os.path.join(folder, f"{aman(h['id'])}.{ext}")

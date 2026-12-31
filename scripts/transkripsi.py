@@ -1,7 +1,7 @@
 """Transkripsi voice over dengan faster-whisper (cap waktu per kata).
 
 Pemakaian:
-    python scripts/transkripsi.py proyek/<nama>/vo.mp3 [bahasa]
+    python scripts/transkripsi.py proyek/<kategori>/<nama>/vo.mp3 [bahasa]
 
 Hasil: vo-transkrip.json di folder yang sama dengan file audio.
 Format: {"durasi": 12.3, "kata": [{"kata": "Halo", "mulai": 0.0, "selesai": 0.4}]}
@@ -39,7 +39,7 @@ def muat_audio_ffmpeg(path: Path, sample_rate: int = 16000):
 
 def main() -> None:
     if len(sys.argv) < 2:
-        print("Pemakaian: python scripts/transkripsi.py proyek/<nama>/vo.mp3 [bahasa]")
+        print("Pemakaian: python scripts/transkripsi.py proyek/<kategori>/<nama>/vo.mp3 [bahasa]")
         sys.exit(1)
 
     audio = Path(sys.argv[1])

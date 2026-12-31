@@ -1,9 +1,10 @@
-// Menyalin vo.mp3 (dan aset lain) dari proyek/<nama>/ ke remotion/public/<nama>/
+// Menyalin vo.mp3 (dan aset lain) dari proyek/<kategori>/<nama>/ ke remotion/public/<nama>/
 // agar bisa dipakai lewat staticFile("<nama>/vo.mp3").
 // Pemakaian: npm run siapkan -- <nama>
 import { cpSync, existsSync, mkdirSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
+import { cariProyek } from "./cari-proyek.mjs";
 
 const nama = process.argv[2];
 if (!nama) {
@@ -12,9 +13,9 @@ if (!nama) {
 }
 
 const akar = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
-const sumber = join(akar, "proyek", nama);
-if (!existsSync(sumber)) {
-  console.error(`Folder tidak ada: proyek/${nama}`);
+const sumber = cariProyek(akar, nama);
+if (!sumber) {
+  console.error(`Folder tidak ada: proyek/<kategori>/${nama}`);
   process.exit(1);
 }
 

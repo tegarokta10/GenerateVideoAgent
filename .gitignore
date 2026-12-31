@@ -13,7 +13,7 @@ out/
 *.m4a
 *.ogg
 
-# Salinan otomatis dari `npm run siapkan` (aslinya ada di proyek/<nama>/)
+# Salinan otomatis dari `npm run siapkan` (aslinya ada di proyek/<kategori>/<nama>/)
 remotion/public/*/
 !remotion/public/.gitkeep
 
@@ -25,39 +25,56 @@ remotion/public/*/
 
 # Lirik lagu hasil transkripsi (hak cipta lirik milik penciptanya)
 **/lirik-*.json
-proyek/cute-gangsta/vo-transkrip*.json
-proyek/doom-end-of-the-world/vo-transkrip*.json
-proyek/lyric-world-in-the-end/vo-transkrip*.json
-proyek/video-motion-music/vo-transkrip*.json
-proyek/video-negoroangin-2/vo-transkrip*.json
-TegarVideo/VideoMotionMusic/vo-transkrip*.json
-TegarVideo/VideoNegoroangin2/vo-transkrip*.json
+proyek/musik-lirik/cute-gangsta/vo-transkrip*.json
+proyek/musik-lirik/doom-end-of-the-world/vo-transkrip*.json
+proyek/musik-lirik/lyric-world-in-the-end/vo-transkrip*.json
+proyek/musik-lirik/video-motion-music/vo-transkrip*.json
+proyek/musik-lirik/video-negoroangin-2/vo-transkrip*.json
+TegarVideo/musik-lirik/VideoMotionMusic/vo-transkrip*.json
+TegarVideo/musik-lirik/VideoNegoroangin2/vo-transkrip*.json
 
 # Video lirik yang naskah/kodenya memuat baris lirik lagu
-proyek/cute-gangsta/naskah*.md
-TegarVideo/VideoCard1/naskah-cute-gangsta*.md
-remotion/src/videos/cute-gangsta/
-proyek/video-motion-music/
-proyek/video-negoroangin-2/
-remotion/src/videos/video-motion-music/
-remotion/src/videos/video-negoroangin-2/
-TegarVideo/VideoMotionMusic/
-TegarVideo/VideoNegoroangin2/
+proyek/musik-lirik/cute-gangsta/naskah*.md
+TegarVideo/musik-lirik/VideoCard1/naskah-cute-gangsta*.md
+remotion/src/videos/musik-lirik/cute-gangsta/
+proyek/musik-lirik/video-motion-music/
+proyek/musik-lirik/video-negoroangin-2/
+remotion/src/videos/musik-lirik/video-motion-music/
+remotion/src/videos/musik-lirik/video-negoroangin-2/
+TegarVideo/musik-lirik/VideoMotionMusic/
+TegarVideo/musik-lirik/VideoNegoroangin2/
 
 # Foto orang lain (izin hanya untuk video, bukan untuk disebar di repo)
-proyek/kata-jadi-wajah-natty/aset/
-TegarVideo/VideoSoryy/Source Foto/
+proyek/musik-lirik/kata-jadi-wajah-natty/aset/
+TegarVideo/musik-lirik/VideoSoryy/Source Foto/
 
 # Cuplikan / tangkapan layar milik pihak lain
-proyek/gta-tidak-pernah-rilis/aset/game-asli/
-TegarVideo/VideoSoryy/rea-out/
+proyek/naratif-edukatif/gta-tidak-pernah-rilis/aset/game-asli/
+TegarVideo/musik-lirik/VideoSoryy/rea-out/
 
 # Kode video lirik yang membaca transkrip lirik (tidak ikut diunggah) → tidak bisa dijalankan tanpa file itu
-remotion/src/videos/doom-end-of-the-world/
-remotion/src/videos/doom-end-of-the-world-70/
-remotion/src/videos/lyric-world-in-the-end/
+remotion/src/videos/musik-lirik/doom-end-of-the-world/
+remotion/src/videos/musik-lirik/doom-end-of-the-world-70/
+remotion/src/videos/musik-lirik/lyric-world-in-the-end/
 
 # Video musik: kodenya membaca lirik lokal (tidak diunggah)
-remotion/src/videos/musik-tren-akhir-tahun/
-remotion/src/videos/musik-my-love-mine/
+remotion/src/videos/musik-lirik/musik-tren-akhir-tahun/
+remotion/src/videos/musik-lirik/musik-my-love-mine/
 __pycache__/
+
+# Data Strava pribadi (rute GPS bisa menunjukkan lokasi rumah)
+proyek/**/data-strava/
+remotion/public/**/data-strava/
+
+# Foto asli Tegar (ada papan nama lokasi); yang dipakai di video hanya potongan profil.jpg
+proyek/recap/recap-run-2026/aset/Foto*
+
+# Data lari mentah milik siapa pun (berisi lokasi) dan bahan recap-lari: jangan pernah ikut ke GitHub
+data-saya/
+*.gpx
+*.tcx
+*.fit
+*.gpx.gz
+*.tcx.gz
+*.fit.gz
+export_*.zip

@@ -5,7 +5,7 @@ description: Memeriksa naskah: panjang kalimat, total durasi, istilah sulit, kla
 
 # 03 — Review Naskah
 
-Baca `proyek/<nama>/naskah.md` dan `karakteristik.md`. Periksa:
+Baca `proyek/<kategori>/<nama>/naskah.md` dan `karakteristik.md`. Periksa:
 
 1. **Panjang kalimat** — tiap kalimat narasi harus muat ≤ 2 baris caption (±32 karakter per baris, jadi ±64 karakter). Tandai yang lebih panjang.
 2. **Total durasi** — perkirakan ±2,5 kata per detik. Bandingkan dengan target.

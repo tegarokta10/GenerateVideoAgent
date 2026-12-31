@@ -6,6 +6,7 @@ Template untuk membuat **video vertikal (1080x1920)** bersama AI agent, **tanpa 
 
 | Apa | Isinya |
 |-----|--------|
+| 🏃 **Recap lari dari Strava** | Bikin video rangkuman larimu setahun dengan data sendiri. [Mulai di sini](#recap-lari-pakai-data-kamu-sendiri). |
 | 🎬 **Video kartun 3D** | Skill [`cartoon-3d-short`](skills/cartoon-3d-short/SKILL.md): tokoh chibi 2D di dunia 3D (three.js + Remotion), lengkap dengan tekstur, cahaya hangat, dan post-processing. Aturan khusus (Bahasa Indonesia, < 60 dtk, kocak) ada di `AGENTS.md`. |
 | 🎵 **Video lirik bercerita** | Skill [`lirik-kartu-cerita`](skills/lirik-kartu-cerita/SKILL.md): lagu ditafsirkan jadi cerita lewat kartu, simbol berulang, dan satu kalimat penutup. |
 | 🔤 **Gaya baru: Kata Jadi Wajah** | [`gaya/kata-jadi-wajah.md`](gaya/kata-jadi-wajah.md): ribuan kalimat menyusun potret, kamera zoom memperlihatkan kalimatnya, panel kode mengetik di bawahnya. |
@@ -14,6 +15,20 @@ Template untuk membuat **video vertikal (1080x1920)** bersama AI agent, **tanpa 
 | 🔍 **Bedah video referensi** | Opsional, pakai alat luar [rea-video](https://github.com/JuneYaooo/rea-video) (offline, gratis). Minta agen: *"Install rea-video lalu bedah video ini: <file>"*. Hasilnya: tiap shot dibuat dengan apa, ketukan musik, dan cara membuat ulang di Remotion. |
 | ⚙️ **Render 3D lebih stabil** | `remotion.config.ts` & `npm run render` memakai GPU (`angle`), concurrency 2, timeout 120 dtk. |
 | 📁 **Contoh proyek ikut di repo** | Naskah, gaya, rencana adegan, dan kode video Tegar kini ikut diunggah sebagai contoh. Yang tidak ikut: video jadi, semua audio (lagu, VO), lirik lagu, foto orang lain, dan cuplikan milik pihak lain. |
+
+## Recap lari: pakai data kamu sendiri
+
+Datang dari Instagram? Ini tempatnya. 🏃 Rute larimu setahun jadi video vertikal sekitar 18 detik, tanpa coding.
+
+1. **Minta arsip data di strava.com** (gratis, dikirim lewat email).
+2. **Unduh repo ini** lalu buka di agen AI, misalnya Antigravity.
+3. **Kirim pesan:** *"Buatkan recap lari saya memakai template recap-lari"*, lalu cek totalnya dan render.
+
+👉 **[Tutorial lengkap + pesan siap salin](docs/TUTORIAL-RECAP-LARI.md)**: pakai laptop, dari HP dengan laptop menyala, atau HP saja (percobaan).
+
+Belum punya datanya? Ketik *"Coba template recap-lari dengan data contoh"*.
+
+> Jangan unggah data Strava ke GitHub, karena isinya lokasi larimu.
 
 ## Daftar isi
 
@@ -134,7 +149,7 @@ Simpan file gaya Anda (`karakteristik.md`) agar bisa dipakai lagi di video berik
 ### Langkah 5. Ikuti 7 langkah bersama agen
 
 Agen berhenti di tiap tahap dan menunggu persetujuan Anda (lihat [Alur 7 langkah](#4-alur-7-langkah)).
-Pada tahap suara, rekam voice over Anda lalu simpan sebagai `proyek/<nama>/vo.mp3`.
+Pada tahap suara, rekam voice over Anda lalu simpan sebagai `proyek/<kategori>/<nama>/vo.mp3`.
 
 ### Langkah 6. Render video (pilih salah satu)
 
@@ -144,7 +159,7 @@ Pada tahap suara, rekam voice over Anda lalu simpan sebagai `proyek/<nama>/vo.mp
 | **B. Render lewat agen** | Ketik: *"Saya izinkan kamu render videonya"* | ⚠️ **Boros token**: prosesnya lama, keluaran panjang, dan revisi berarti render ulang. |
 
 Agen akan mengingatkan soal token sebelum merender, dan hanya merender kalau Anda jawab "ya".
-Hasil: `proyek/<nama>/out/<nama>.mp4`.
+Hasil: `proyek/<kategori>/<nama>/out/<nama>.mp4`.
 
 > **Bagian terminal di bawah ini hanya untuk Anda yang ingin melakukannya sendiri.**
 > Pemula boleh melewatinya.
@@ -172,10 +187,10 @@ Setelah memasang, tutup lalu buka lagi terminalnya.
 
 Agen bisa mencarikan musik latar atau efek suara bebas lisensi dari [Openverse](https://openverse.org). Tanpa akun, tanpa pasang apa pun.
 Cukup minta di langkah produksi, misalnya: *"Carikan musik latar tenang, maksimal 2 menit"*.
-Agen menampilkan pilihan, Anda memilih, lalu file masuk ke `proyek/<nama>/audio/`.
+Agen menampilkan pilihan, Anda memilih, lalu file masuk ke `proyek/<kategori>/<nama>/audio/`.
 
 > **Penting:** kebanyakan audio berlisensi CC BY, artinya **wajib mencantumkan kredit**.
-> Agen mencatatnya di `proyek/<nama>/kredit-audio.md`. Tempel isinya ke deskripsi video Anda.
+> Agen mencatatnya di `proyek/<kategori>/<nama>/kredit-audio.md`. Tempel isinya ke deskripsi video Anda.
 
 ## 3. Memilih gaya video
 
@@ -196,12 +211,12 @@ Cukup bilang ke agen, misalnya: `Saya pilih gaya marker-paper`.
 
 | Gaya | Cara memulai | Contoh di repo |
 |------|--------------|----------------|
-| **Cerita suka-suka 3D** (chibi di dunia 3D, logat lokal, kocak) | *"Buat video 3D kartun tentang <cerita>"* | `proyek/rapat-gta-7/`, `TegarVideo/Ceritasukasuka/karakteristik.md` |
-| **Lirik kartu cerita** (lagu jadi cerita, tanpa VO) | *"Buat video lirik bercerita untuk lagu ini"* | `proyek/doom-end-of-the-world/`, `proyek/lyric-world-in-the-end/` |
-| **Pixel RPG** (HUD game, kotak dialog) | *"Pakai gaya pixel RPG seperti bullet-pooling"* | `proyek/bullet-pooling/` |
+| **Cerita suka-suka 3D** (chibi di dunia 3D, logat lokal, kocak) | *"Buat video 3D kartun tentang <cerita>"* | `proyek/cerita-suka-suka/rapat-gta-7/`, `TegarVideo/cerita-suka-suka/karakteristik.md` |
+| **Lirik kartu cerita** (lagu jadi cerita, tanpa VO) | *"Buat video lirik bercerita untuk lagu ini"* | `proyek/musik-lirik/doom-end-of-the-world/`, `proyek/musik-lirik/lyric-world-in-the-end/` |
+| **Pixel RPG** (HUD game, kotak dialog) | *"Pakai gaya pixel RPG seperti bullet-pooling"* | `proyek/naratif-edukatif/bullet-pooling/` |
 
-Gaya siap pakai juga bisa diubah jadi milik Anda. Contoh: `proyek/gamedev-coyote-time/` (marker-paper dengan ungu Tegar + maskot doodle)
-dan `proyek/gamedev-delta-time/` (blueprint dengan maskot sketsa).
+Gaya siap pakai juga bisa diubah jadi milik Anda. Contoh: `proyek/naratif-edukatif/gamedev-coyote-time/` (marker-paper dengan ungu Tegar + maskot doodle)
+dan `proyek/naratif-edukatif/gamedev-delta-time/` (blueprint dengan maskot sketsa).
 
 ## 4. Alur 7 langkah
 
@@ -215,8 +230,8 @@ dan `proyek/gamedev-delta-time/` (blueprint dengan maskot sketsa).
 | 6 | Review & render | Memperbaiki sesuai catatan | **Melihat di Studio & render** (sendiri, atau izinkan agen dengan peringatan token) |
 | 7 | Penutup | Ucapan selamat | Menyimpan `karakteristik.md` |
 
-Pada langkah 4, simpan rekaman Anda sebagai `proyek/<nama>/vo.mp3`.
-File kerja tiap video ada di `proyek/<nama>/`. Folder `contoh/` hanya contoh, jangan diubah.
+Pada langkah 4, simpan rekaman Anda sebagai `proyek/<kategori>/<nama>/vo.mp3`.
+File kerja tiap video ada di `proyek/<kategori>/<nama>/`. Folder `contoh/` hanya contoh, jangan diubah.
 
 ## 5. Motion agar video lebih hidup
 
@@ -241,7 +256,7 @@ Kalau mau menjalankannya sendiri, dari folder `remotion/`:
 ```
 npm run siapkan -- <nama>    # salin suara, aset, dan audio ke Studio
 npm run studio               # lihat & cek di browser
-npm run render -- <nama>     # hasil: proyek/<nama>/out/<nama>.mp4
+npm run render -- <nama>     # hasil: proyek/<kategori>/<nama>/out/<nama>.mp4
 ```
 
 `<nama>` adalah nama video (huruf kecil, pakai tanda hubung), misalnya `hemat-listrik`.
@@ -252,7 +267,7 @@ Render bisa makan beberapa menit; tunggu sampai terminal kembali menampilkan bar
 1. **`node`/`ffmpeg`/`git` tidak dikenali** — minta agen: "Periksa dan pasang alat yang kurang". Kalau manual, pasang ulang lalu tutup dan buka lagi terminalnya.
 2. **`pip` tidak dikenali** — pakai `python -m pip install faster-whisper` (Mac: `python3 -m pip ...`).
 3. **`npm install` gagal** — pastikan Node.js 20 ke atas (`node -v`), pastikan sedang di folder `remotion`, lalu coba lagi.
-4. **Whisper salah dengar nama** — normal. Koreksi kata di `proyek/<nama>/vo-transkrip.json` (jangan ubah angka waktu).
+4. **Whisper salah dengar nama** — normal. Koreksi kata di `proyek/<kategori>/<nama>/vo-transkrip.json` (jangan ubah angka waktu).
 5. **Warna video pucat/aneh (yuvj420p)** — skrip render sudah memaksa `yuv420p`. Untuk file lama: `ffmpeg -i in.mp4 -pix_fmt yuv420p -c:v libx264 -c:a copy out.mp4`.
 6. **Suara pecah / terlalu keras** — turunkan `volume` pada `<Audio>`, mis. `volume={0.8}`.
 7. **Caption terpotong** — cek batas Y di `karakteristik.md` (default 1500) dan maksimal 2 baris.

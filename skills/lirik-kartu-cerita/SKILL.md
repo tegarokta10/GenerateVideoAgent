@@ -55,7 +55,7 @@ Angka di kartu hanya ilustrasi cerita; jangan tampak seperti data nyata.
 5. **Pecah:** kartu retak, kepingannya terbang keluar.
 
 ## Langkah kerja (menyesuaikan alur 7 langkah)
-1. **Audio dulu.** Salin lagu ke `proyek/<nama>/vo.mp3`, transkripsi dengan bahasa lagunya (`python scripts/transkripsi.py ... en`).
+1. **Audio dulu.** Salin lagu ke `proyek/<kategori>/<nama>/vo.mp3`, transkripsi dengan bahasa lagunya (`python scripts/transkripsi.py ... en`).
    Vokal yang ditarik panjang sering salah; koreksi bersama pengguna. Whisper bisa mengarang kalimat di bagian instrumental
    ("Thank you", "Thanks for watching"): hapus. Minta pengguna mencocokkan dengan lirik resmi.
 2. **Ukur lagunya:** bagian instrumental, puncak, hening. Klimaks visual ditaruh di puncak, bukan ditebak.

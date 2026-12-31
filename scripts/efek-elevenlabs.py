@@ -1,10 +1,10 @@
 """Membuat efek suara (dan musik, kalau paket mengizinkan) dengan ElevenLabs.
 
-Pakai: python scripts/efek-elevenlabs.py proyek/<nama>
-- Daftar suara dibaca dari proyek/<nama>/audio/elevenlabs.json:
+Pakai: python scripts/efek-elevenlabs.py proyek/<kategori>/<nama>
+- Daftar suara dibaca dari proyek/<kategori>/<nama>/audio/elevenlabs.json:
     {"efek":  [{"id": "koin", "prompt": "retro coin pickup", "detik": 0.6}, ...],
      "musik": [{"id": "musik", "prompt": "playful lo-fi", "detik": 46}]}
-- Hasil: proyek/<nama>/audio/<id>.mp3. File yang sudah ada dilewati (kredit tidak terpakai dua kali).
+- Hasil: proyek/<kategori>/<nama>/audio/<id>.mp3. File yang sudah ada dilewati (kredit tidak terpakai dua kali).
 - Kunci API dari ELEVENLABS_API_KEY (lingkungan atau .env di akar repo). Kunci tidak pernah dicetak.
 - Paket gratis: wajib kredit "ElevenLabs" dan hanya non-komersial. Kredit ditulis ke audio/kredit-audio.md.
 """
@@ -50,7 +50,7 @@ def simpan(r, keluar):
 
 def main():
     if len(sys.argv) < 2:
-        sys.exit("Pakai: python scripts/efek-elevenlabs.py proyek/<nama>")
+        sys.exit("Pakai: python scripts/efek-elevenlabs.py proyek/<kategori>/<nama>")
     proyek = Path(sys.argv[1])
     folder = proyek / "audio"
     daftar = json.loads((folder / "elevenlabs.json").read_text(encoding="utf-8"))

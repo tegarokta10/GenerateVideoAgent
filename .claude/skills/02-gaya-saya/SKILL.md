@@ -7,7 +7,7 @@ description: Membuat karakteristik.md (gaya unik pengguna: ukuran, warna, font, 
 
 **Ingatkan pengguna:** "Video Anda sebaiknya punya gaya unik milik Anda sendiri, bukan meniru orang lain."
 
-1. Salin `templates/karakteristik-TEMPLATE.md` ke `proyek/<nama>/karakteristik.md`.
+1. Salin `templates/karakteristik-TEMPLATE.md` ke `proyek/<kategori>/<nama>/karakteristik.md`.
    (Kalau pengguna sudah punya `karakteristik.md` dari video sebelumnya, tawarkan memakainya ulang.
    Kalau file lama belum punya bagian **Gerak**, tawarkan menambahkannya; warna, font, dan isi lain jangan diubah.)
 2. Tunjukkan `contoh/karakteristik-tegar.md` hanya sebagai gambaran. Jangan disalin isinya.

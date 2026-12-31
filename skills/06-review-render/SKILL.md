@@ -13,13 +13,13 @@ description: Memandu pengguna melihat hasil di Remotion Studio, mencatat revisi,
    npm run siapkan -- <nama>
    npm run studio
    ```
-2. Tonton di browser. Salin `templates/catatan-review-TEMPLATE.md` ke `proyek/<nama>/catatan-review.md` (agen boleh membuatkan) dan isi: detik | masalah | perbaikan | status.
+2. Tonton di browser. Salin `templates/catatan-review-TEMPLATE.md` ke `proyek/<kategori>/<nama>/catatan-review.md` (agen boleh membuatkan) dan isi: detik | masalah | perbaikan | status.
 3. Beri tahu agen kalau catatan sudah diisi.
 
 ## Tugas agen
 - Baca `catatan-review.md`, perbaiki kode sesuai tiap baris berstatus BARU, ubah status jadi DIPERBAIKI. Ulangi sampai pengguna puas.
 - Kalau catatannya soal gerak (kaku, membosankan, transisi, kamera), pakai skill `motion-graphics`.
-- Kalau sudah oke, tawarkan dua pilihan render (hasil: `proyek/<nama>/out/<nama>.mp4`).
+- Kalau sudah oke, tawarkan dua pilihan render (hasil: `proyek/<kategori>/<nama>/out/<nama>.mp4`).
 
 ## Pilihan render
 **A. Pengguna render sendiri (disarankan, hemat token).** Dari folder `remotion/`:
