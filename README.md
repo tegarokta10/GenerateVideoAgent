@@ -92,21 +92,14 @@ Video berikut dibuat Tegar dengan alur di repo ini. Yang tampil hanya cuplikan p
       <sub>Video lirik, tipografi bergerak</sub>
     </td>
     <td align="center" width="33%">
-      <img src="docs/contoh-video/before-the-mask.gif" alt="Cuplikan video Before the Mask" width="100%"><br>
-      <b>Before the Mask</b><br>
-      <sub>Video lirik bercerita (fan-made)</sub>
+      <img src="docs/contoh-video/recap-lari.gif" alt="Cuplikan video recap lari 2026" width="100%"><br>
+      <b>My Runs in 2026</b><br>
+      <sub>Recap lari dari data Strava, <a href="#recap-lari-pakai-data-kamu-sendiri">bikin versimu</a></sub>
     </td>
     <td align="center" width="33%">
       <img src="docs/contoh-video/the-end-of-the-world.gif" alt="Cuplikan video The End of the World" width="100%"><br>
       <b>The End of the World</b><br>
       <sub>Lagu jadi cerita lewat kartu</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="33%">
-      <img src="docs/contoh-video/recap-lari.gif" alt="Cuplikan video recap lari 2026" width="100%"><br>
-      <b>My Runs in 2026</b><br>
-      <sub>Recap lari dari data Strava, <a href="#recap-lari-pakai-data-kamu-sendiri">bikin versimu</a></sub>
     </td>
   </tr>
 </table>

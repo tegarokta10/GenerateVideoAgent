@@ -5,6 +5,8 @@ Pakai: python scripts/olah-lari.py proyek/<kategori>/<nama> [tahun]
 - Opsional: <proyek>/data-strava/keputusan.json -> {"abaikan": [id, ...], "sorotan": id, "sambung": [id, ...]}
   "sambung" = rute tampil utuh TANPA potongan privasi dan ujungnya ditutup jadi satu putaran.
   Pakai hanya untuk lari yang tidak mulai/selesai di dekat rumah.
+  "lintasan": {"acuan": id, "lari": [id, ...]} = lari putaran di lintasan/stadion umum. Bentuknya diambil dari GPS
+  lari "acuan" (tanpa potongan privasi, karena lintasannya lebih kecil dari 300 m), dipakai juga oleh lari yang GPS-nya kosong.
 - Hasil: remotion/public/<nama>/data-strava/lari.json (tidak ikut ke GitHub)
 
 Privasi: titik dalam 300 m dari awal/akhir lari dibuang, lalu lintang/bujur diganti bentuk (-1..1).
@@ -94,6 +96,16 @@ def bentuk_titik(p, sambung=False):
     return [[round((x - cx) / r, 4), round((y - cy) / r, 4)] for x, y in q]
 
 
+def bentuk_lintasan(polyline):
+    """Beberapa putaran pertama (±1,3 km) dari lari di lintasan."""
+    p, jarak = urai_polyline(polyline), 0
+    for i in range(1, len(p)):
+        jarak += hypot((p[i][0] - p[i - 1][0]) * 111320, (p[i][1] - p[i - 1][1]) * 111320 * cos(radians(p[0][0])))
+        if jarak > 1300:
+            break
+    return bentuk_titik(p[: i + 1], True)
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     if len(sys.argv) < 2:
@@ -110,6 +122,12 @@ def main():
     lari = sorted((x for x in lari if x["id"] not in kep.get("abaikan", [])), key=lambda x: x["mulai"])
     isi = [{"id": x["id"], "bulan": int(x["mulai"][5:7]), "jarak": x["jarak_m"], "waktu": x["waktu_dtk"],
             "tanjakan": x["elevasi_m"], "rute": bentuk(x["rute"], x["id"] in kep.get("sambung", [])) if x["rute"] else None} for x in lari]
+    if "lintasan" in kep:
+        acuan = next(x for x in lari if x["id"] == kep["lintasan"]["acuan"])
+        trek = bentuk_lintasan(acuan["rute"])
+        for x in isi:
+            if x["id"] in (acuan["id"], *kep["lintasan"]["lari"]):
+                x["rute"] = trek
     ada_rute = [x for x in isi if x["rute"]]
     if not ada_rute:
         sys.exit("Tidak ada rute yang bisa digambar.")
