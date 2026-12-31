@@ -46,7 +46,7 @@ minta "video 3D kartun" / "cerita suka-suka". Skill ini berbahasa Inggris; **atu
 
 ### JALAN PINTAS: RECAP LARI
 
-Kalau pengguna berkata "Buatkan recap lari saya" atau "Coba template recap-lari", **jangan** pakai alur 7 langkah.
+Kalau pengguna berkata "Buatkan recap lari saya", "Ambilkan data Strava saya", atau "Coba template recap-lari", **jangan** pakai alur 7 langkah.
 Ikuti `docs/TUTORIAL-RECAP-LARI.md` bagian "Untuk agen": pasang alat yang kurang → `scripts/buat-recap.py` →
 laporkan total km, jumlah lari, dan catatan skrip → **berhenti, tunggu pengguna mencocokkan** → Studio → render (Aturan 1 tetap berlaku).
 - Jangan ubah `recap-run-2026` (video milik Tegar). ID template: `recap-lari`.

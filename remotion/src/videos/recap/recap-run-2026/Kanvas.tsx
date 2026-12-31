@@ -7,7 +7,6 @@ import {
   type DataLari, type TitikTampil,
 } from "./gerak";
 
-const BULAN = ["JAN", "FEB", "MAR", "APR", "MEI", "JUN", "JUL", "AGU", "SEP", "OKT", "NOV", "DES"];
 const LAPIS = 7;
 
 const rgb = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16));
@@ -69,7 +68,7 @@ const ujung = (k: CanvasRenderingContext2D, p: TitikTampil, warna: string, r: nu
 
 const potong = (titik: TitikTampil[], p: number) => titik.slice(0, Math.max(1, Math.ceil(p * titik.length)));
 
-const gambar = (k: CanvasRenderingContext2D, d: DataLari, jalur: ReturnType<typeof susunJalur>, t: number, w: Waktu, ungu: string) => {
+const gambar = (k: CanvasRenderingContext2D, d: DataLari, jalur: ReturnType<typeof susunJalur>, t: number, w: Waktu, ungu: string, bulan: string[]) => {
   const n = d.lari.length;
   const c = kameraPada(t, w);
   const denyut = denyutPada(t, w);
@@ -78,7 +77,7 @@ const gambar = (k: CanvasRenderingContext2D, d: DataLari, jalur: ReturnType<type
   k.clearRect(0, 0, 1080, 1920);
 
   // kotak bulan yang sedang terisi terangkat ke arah penonton
-  const angkat = BULAN.map((_, b) => {
+  const angkat = bulan.map((_, b) => {
     let x = 0;
     d.lari.forEach((l, i) => {
       if (l.bulan === b + 1) {
@@ -91,7 +90,7 @@ const gambar = (k: CanvasRenderingContext2D, d: DataLari, jalur: ReturnType<type
 
   const kotak = 1 - halus(seg(t, w.lepas - 0.05, w.lepas + 0.45));
   if (kotak > 0) {
-    BULAN.forEach((nama, b) => {
+    bulan.forEach((nama, b) => {
       const isi = d.lari.some((l) => l.bulan === b + 1);
       const m = pusatKotak(b + 1);
       const proy = (x: number, y: number) => keLayar(lihat([m[0] + x, m[1] + y, angkat[b]], c));
@@ -171,13 +170,13 @@ const gambar = (k: CanvasRenderingContext2D, d: DataLari, jalur: ReturnType<type
   }
 };
 
-export const Kanvas: React.FC<{ data: DataLari; t: number; w: Waktu; ungu: string; siap: boolean }> = ({ data, t, w, ungu, siap }) => {
+export const Kanvas: React.FC<{ data: DataLari; t: number; w: Waktu; ungu: string; bulan: string[]; siap: boolean }> = ({ data, t, w, ungu, bulan, siap }) => {
   const ref = useRef<HTMLCanvasElement>(null);
   const jalur = useMemo(() => susunJalur(data), [data]);
   useLayoutEffect(() => {
     const k = ref.current?.getContext("2d");
-    if (k) gambar(k, data, jalur, t, w, ungu);
-  }, [data, jalur, t, w, ungu, siap]); // siap: gambar ulang setelah huruf dimuat
+    if (k) gambar(k, data, jalur, t, w, ungu, bulan);
+  }, [data, jalur, t, w, ungu, bulan, siap]); // siap: gambar ulang setelah huruf dimuat
   return <canvas ref={ref} width={1080} height={1920} style={{ position: "absolute", inset: 0 }} />;
 };
 

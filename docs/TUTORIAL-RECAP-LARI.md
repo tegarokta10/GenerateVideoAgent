@@ -3,7 +3,20 @@
 Hasilnya video vertikal (1080x1920, sekitar 18 detik): semua rute larimu setahun muncul satu per satu di sebuah bola dunia,
 lengkap dengan total km, waktu, dan tanjakan. Kamu cukup menyiapkan data Strava. Sisanya dikerjakan agen AI.
 
-**Pilih jalanmu:**
+## Cara paling singkat: satu pesan
+
+Buka proyek ini di agen AI, lalu kirim:
+
+```text
+Baca docs/TUTORIAL-RECAP-LARI.md, lalu bantu saya dari mengambil
+data Strava tahun ini sampai videonya jadi.
+Tuntun saya satu langkah demi satu langkah.
+```
+
+Agen akan memandumu meminta arsip Strava, menanyakan akun dan label, mengolah data, lalu menampilkan videonya.
+Yang tetap kamu lakukan sendiri: masuk ke Strava, mengunduh ZIP dari email, dan mencocokkan total km.
+
+Mau tahu detail tiap langkahnya? **Pilih jalanmu:**
 
 | Kamu punya | Ikuti |
 |---|---|
@@ -138,6 +151,18 @@ Videonya tanpa suara. Paling gampang, tambahkan musik langsung di Instagram saat
 | Render gagal karena WebGL atau kartu grafis | `npm run render -- recap-lari --gl=swangle` (lebih lambat). |
 
 ## Untuk agen (dan yang suka terminal)
+
+Urutan kalau pengguna minta dibantu "dari ambil data sampai video jadi". Satu langkah per pesan, tunggu jawabannya:
+
+1. Cek `proyek/recap/recap-lari/data-saya/`. Ada data? Lanjut ke langkah 3.
+2. Belum ada: buat foldernya, lalu tuntun pengguna lewat bagian "Siapkan dulu: data Strava". Pengguna yang masuk ke Strava dan
+   mengunduh ZIP; jangan minta kata sandinya. Sambil menunggu email, tawarkan `--contoh`.
+3. Tanyakan sekaligus: akun, label, foto (opsional), dan sorotan (terjauh atau nanjak).
+4. Pasang alat yang kurang, jalankan `buat-recap.py`, laporkan total dan catatannya. **Berhenti** sampai pengguna bilang cocok.
+5. Buka Studio, minta pengguna melihat **recap-lari**, perbaiki kalau ada catatan.
+6. Tawarkan render: sendiri (hemat token) atau lewat agen dengan izin. Beri tahu letak file `.mp4`.
+
+### Perintahnya
 
 Perlu Node.js 20+ dan Python 3.10+. Jalankan dari folder utama repo:
 

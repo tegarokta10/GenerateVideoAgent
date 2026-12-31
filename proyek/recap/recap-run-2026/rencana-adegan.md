@@ -44,3 +44,30 @@ Kalender selesai di 5,9 dan semua waktu sesudahnya maju 3 detik.
 
 ## Yang perlu dicek nanti di Studio
 2,5 (hook hilang) · 9,5–11 (kalender ke bola) · 12–14,5 (sorotan) · 14,7 (sampul) · 15,5 (ajakan)
+
+## Pembaruan: musik "Negoro Angin" (31 Des 2026)
+
+Durasi jadi 20 detik supaya kalimat lagunya utuh. Waktu di bawah menggantikan waktu di atas.
+
+| Detik video | Musik | Gambar |
+|---|---|---|
+| 0–9,8 | reff masuk | kalender rute terisi |
+| 9,8–11,4 | awal birama | rute terbang jadi bola |
+| 12,8–15,2 | musik mengecil | sorotan Butterfly |
+| 15,7 | bass masuk lagi | bola berdenyut |
+| 16,7–20 | reff lanjut, mengecil di akhir | ajakan penutup |
+
+## Pembaruan: teks layar bahasa Inggris (31 Des 2026)
+
+Menggantikan teks Indonesia di `naskah.md`, `karakteristik.md`, dan tabel di atas. Template `recap-lari` tetap bahasa Indonesia.
+
+| Lama | Baru |
+|---|---|
+| Pelari Pemula | Beginner Runner |
+| SETAHUN LARI 2026 | MY RUNS IN 2026 |
+| Semua lariku setahun, jadi satu bola | A whole year of runs, in one globe |
+| LARI · WAKTU LARI · TANJAKAN | RUNS · TIME · ELEVATION |
+| PALING NANJAK · 21,90 km · naik 911 m | BIGGEST CLIMB · 21.90 km · 911 m climb |
+| Kamu lari berapa km tahun ini? | How many km did you run this year? |
+| MEI, AGU, OKT, DES | MAY, AUG, OCT, DEC |
+| 233,2 km · 32j 3m · 1.437 m | 233.2 km · 32h 3m · 1,437 m |

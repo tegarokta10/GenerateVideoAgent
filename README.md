@@ -18,15 +18,25 @@ Template untuk membuat **video vertikal (1080x1920)** bersama AI agent, **tanpa 
 
 ## Recap lari: pakai data kamu sendiri
 
+<img src="docs/contoh-video/recap-lari.gif" alt="Cuplikan video recap lari @tegar.ov" width="240" align="right">
+
 Datang dari Instagram? Ini tempatnya. 🏃 Rute larimu setahun jadi video vertikal sekitar 18 detik, tanpa coding.
 
-1. **Minta arsip data di strava.com** (gratis, dikirim lewat email).
-2. **Unduh repo ini** lalu buka di agen AI, misalnya Antigravity.
-3. **Kirim pesan:** *"Buatkan recap lari saya memakai template recap-lari"*, lalu cek totalnya dan render.
+1. **Unduh repo ini** lalu buka di agen AI, misalnya Antigravity.
+2. **Siapkan akun Strava.** Datanya diminta gratis di strava.com dan dikirim lewat email (bisa beberapa jam).
+3. **Kirim satu pesan ini**, lalu ikuti tuntunannya:
+
+   ```text
+   Baca docs/TUTORIAL-RECAP-LARI.md, lalu bantu saya dari mengambil
+   data Strava tahun ini sampai videonya jadi.
+   Tuntun saya satu langkah demi satu langkah.
+   ```
 
 👉 **[Tutorial lengkap + pesan siap salin](docs/TUTORIAL-RECAP-LARI.md)**: pakai laptop, dari HP dengan laptop menyala, atau HP saja (percobaan).
 
 Belum punya datanya? Ketik *"Coba template recap-lari dengan data contoh"*.
+
+📸 Contoh video lengkapnya ada di Instagram [@tegar.ov](https://www.instagram.com/tegar.ov).
 
 > Jangan unggah data Strava ke GitHub, karena isinya lokasi larimu.
 
@@ -55,6 +65,7 @@ naskah, gaya, review, suara, produksi, review render, penutup.
 ### Contoh hasil video
 
 Video berikut dibuat Tegar dengan alur di repo ini. Yang tampil hanya cuplikan pendek tanpa suara.
+📸 **Versi lengkapnya ada di Instagram [@tegar.ov](https://www.instagram.com/tegar.ov).**
 
 <table>
   <tr>
@@ -89,6 +100,13 @@ Video berikut dibuat Tegar dengan alur di repo ini. Yang tampil hanya cuplikan p
       <img src="docs/contoh-video/the-end-of-the-world.gif" alt="Cuplikan video The End of the World" width="100%"><br>
       <b>The End of the World</b><br>
       <sub>Lagu jadi cerita lewat kartu</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="33%">
+      <img src="docs/contoh-video/recap-lari.gif" alt="Cuplikan video recap lari 2026" width="100%"><br>
+      <b>My Runs in 2026</b><br>
+      <sub>Recap lari dari data Strava, <a href="#recap-lari-pakai-data-kamu-sendiri">bikin versimu</a></sub>
     </td>
   </tr>
 </table>

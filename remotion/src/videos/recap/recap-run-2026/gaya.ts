@@ -18,10 +18,22 @@ export const WARNA = {
   sepatu: "#F1DFC6",
 } as const;
 
+/** Teks layar per bahasa. Video Tegar = en, template recap-lari = id. */
 export const TEKS = {
-  judul: "SETAHUN LARI",
-  hook: "Semua lariku setahun, jadi satu bola",
-} as const;
+  id: {
+    judul: "SETAHUN LARI", hook: "Semua lariku setahun, jadi satu bola",
+    lari: "LARI", waktu: "WAKTU LARI", tanjakan: "TANJAKAN", kali: "×", jam: "j",
+    desimal: ",", ribuan: ".", naik: (m: string) => `naik ${m} m`,
+    bulan: ["JAN", "FEB", "MAR", "APR", "MEI", "JUN", "JUL", "AGU", "SEP", "OKT", "NOV", "DES"],
+  },
+  en: {
+    judul: "MY RUNS IN", hook: "A whole year of runs, in one globe",
+    lari: "RUNS", waktu: "TIME", tanjakan: "ELEVATION", kali: "", jam: "h",
+    desimal: ".", ribuan: ",", naik: (m: string) => `${m} m climb`,
+    bulan: ["JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC"],
+  },
+};
+export type Bahasa = keyof typeof TEKS;
 
 /** false = video tanpa Tegar mini di atas bola */
 export const PAKAI_PELARI = true;
@@ -39,15 +51,18 @@ export type Profil = {
   sorotan: string;
   detail: "tanjakan" | "waktu";
   ungu: string;
+  /** kosong = id */
+  bahasa?: Bahasa;
 };
 export const PROFIL_TEGAR: Profil = {
   akun: "@tegar.ov",
-  label: "Pelari Pemula",
+  label: "Beginner Runner",
   foto: "aset/profil.jpg",
-  ajakan: "Kamu lari berapa km tahun ini?",
-  sorotan: "PALING NANJAK",
+  ajakan: "How many km did you run this year?",
+  sorotan: "BIGGEST CLIMB",
   detail: "tanjakan",
   ungu: WARNA.ungu,
+  bahasa: "en",
 };
 
 const sudahDimuat = new Map<string, Promise<unknown>>();
@@ -69,8 +84,21 @@ export const muatHuruf = (folder: string) => {
   return janji;
 };
 
+/** Musik video Tegar (file lokal, tidak ikut ke GitHub). Tanpa file ini video tetap jalan, tanpa suara. */
+export const MUSIK = { file: "audio/negoro-angin.mp3", mulai: 3, volume: 0.8 } as const;
+
+/**
+ * Linimasa mengikuti musik (birama 1,97 dtk, dihitung dari detik ke-3 lagu):
+ * lepas = birama ke-6, sorotan = musik mengecil, denyut = bass masuk lagi, total = akhir baris lagu.
+ */
+const WAKTU_MUSIK = {
+  hookSelesai: 2.5, kalenderSelesai: 9.2, lepas: 9.83, bolaUtuh: 11.4, sorotan: 12.8,
+  sorotanPulang: 15.15, denyut: 15.74, ajakan: 16.7, total: 20,
+};
+
 /** Linimasa dalam detik. Kurang dari 25 lari: kalender dipersingkat 3 detik. */
-export const buatWaktu = (jumlahLari: number) => {
+export const buatWaktu = (jumlahLari: number, musik = false) => {
+  if (musik) return WAKTU_MUSIK;
   const g = jumlahLari < 25 ? 3 : 0;
   return {
     hookSelesai: 2.5,

@@ -1,17 +1,14 @@
 // "Setahun Lari 2026": kalender -> bola rute 3D -> sorotan -> denyut. Tanpa VO.
 // Rencana: proyek/recap/recap-run-2026/rencana-adegan.md. Agen tidak merender; cek di Remotion Studio.
 import React, { useEffect, useMemo, useState } from "react";
-import { AbsoluteFill, Img, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
-import { HURUF, PAKAI_PELARI, PROFIL_TEGAR, TEKS, TEPI, WARNA, buatWaktu, muatHuruf, type Profil } from "./gaya";
+import { AbsoluteFill, Audio, Img, continueRender, delayRender, staticFile, useCurrentFrame, useVideoConfig } from "remotion";
+import { HURUF, MUSIK, PAKAI_PELARI, PROFIL_TEGAR, TEKS, TEPI, WARNA, buatWaktu, muatHuruf, type Profil } from "./gaya";
 import { angkaPada, halus, keluar, seg, type DataLari } from "./gerak";
 import { Kanvas } from "./Kanvas";
 import { Pelari } from "./Pelari";
 
-export type PropsRecap = { data: DataLari | null; folder: string };
+export type PropsRecap = { data: DataLari | null; folder: string; musik: boolean };
 
-const ribuan = (x: number) => String(Math.floor(x + 1e-6)).replace(/\B(?=(\d{3})+$)/g, ".");
-const km = (m: number, desimal: number) => (m / 1000).toFixed(desimal).replace(".", ",");
-const jam = (dtk: number) => `${Math.floor(dtk / 3600)}j ${Math.floor((dtk % 3600) / 60)}m`;
 
 const teks = (ukuran: number, berat: 500 | 800 | 900, warna: string): React.CSSProperties => ({
   position: "absolute",
@@ -70,11 +67,15 @@ const TeksBawah: React.FC<{ isi: string; masuk: number; keluarnya: number }> = (
   </div>
 );
 
-export const RecapRun: React.FC<PropsRecap> = ({ data, folder }) => {
+export const RecapRun: React.FC<PropsRecap> = ({ data, folder, musik }) => {
   const { fps } = useVideoConfig();
   const t = useCurrentFrame() / fps;
-  const w = useMemo(() => buatWaktu(data?.lari.length ?? 99), [data]);
+  const w = useMemo(() => buatWaktu(data?.lari.length ?? 99, musik), [data, musik]);
   const profil = data?.profil ?? PROFIL_TEGAR;
+  const T = TEKS[profil.bahasa ?? "id"];
+  const ribuan = (x: number) => String(Math.floor(x + 1e-6)).replace(/\B(?=(\d{3})+$)/g, T.ribuan);
+  const km = (m: number, desimal: number) => (m / 1000).toFixed(desimal).replace(".", T.desimal);
+  const jam = (dtk: number) => `${Math.floor(dtk / 3600)}${T.jam} ${Math.floor((dtk % 3600) / 60)}m`;
   const [siap, setSiap] = useState(false);
   const [tunggu] = useState(() => delayRender("Memuat huruf"));
   useEffect(() => {
@@ -99,25 +100,32 @@ export const RecapRun: React.FC<PropsRecap> = ({ data, folder }) => {
   const terpilih = data.lari.find((l) => l.sorotan);
   const sorot = keluar(seg(t, w.sorotan + 0.25, w.sorotan + 0.65)) * (1 - halus(seg(t, w.sorotanPulang, w.sorotanPulang + 0.3)));
   const kolom = [
-    ["LARI", `${a.jumlah}×`],
-    ["WAKTU LARI", jam(a.waktu)],
-    ["TANJAKAN", `${ribuan(a.tanjakan)} m`],
+    [T.lari, `${a.jumlah}${T.kali}`],
+    [T.waktu, jam(a.waktu)],
+    [T.tanjakan, `${ribuan(a.tanjakan)} m`],
   ];
 
   return (
     <AbsoluteFill style={{ background: latar }}>
-      <Kanvas data={data} t={t} w={w} ungu={profil.ungu} siap={siap} />
+      {musik ? (
+        <Audio
+          src={staticFile(`${folder}/${MUSIK.file}`)}
+          startFrom={Math.round(MUSIK.mulai * fps)}
+          volume={(f) => MUSIK.volume * (1 - halus(seg(f / fps, w.total - 0.6, w.total - 0.03)))}
+        />
+      ) : null}
+      <Kanvas data={data} t={t} w={w} ungu={profil.ungu} bulan={T.bulan} siap={siap} />
       {PAKAI_PELARI ? <Pelari t={t} w={w} /> : null}
 
       <Kepala profil={profil} folder={folder} />
       <div style={{ ...teks(38, 800, WARNA.oranyeTeks), left: TEPI, top: 284 }}>
-        {TEKS.judul} {data.tahun}
+        {T.judul} {data.tahun}
       </div>
       {terpilih && sorot > 0 ? (
         <div style={{ opacity: sorot, transform: `translateX(${(1 - sorot) * 24}px)` }}>
           <div style={{ ...teks(30, 800, profil.ungu), right: TEPI, top: 278 }}>{profil.sorotan}</div>
           <div style={{ ...teks(30, 800, WARNA.gelap), right: TEPI, top: 318 }}>
-            {km(terpilih.jarak, 2)} km · {profil.detail === "tanjakan" ? `naik ${ribuan(terpilih.tanjakan)} m` : jam(terpilih.waktu)}
+            {km(terpilih.jarak, 2)} km · {profil.detail === "tanjakan" ? T.naik(ribuan(terpilih.tanjakan)) : jam(terpilih.waktu)}
           </div>
         </div>
       ) : null}
@@ -135,7 +143,7 @@ export const RecapRun: React.FC<PropsRecap> = ({ data, folder }) => {
         </div>
       ))}
 
-      <TeksBawah isi={TEKS.hook} masuk={1} keluarnya={halus(seg(t, w.hookSelesai, w.hookSelesai + 0.27))} />
+      <TeksBawah isi={T.hook} masuk={1} keluarnya={halus(seg(t, w.hookSelesai, w.hookSelesai + 0.27))} />
       <TeksBawah isi={profil.ajakan} masuk={keluar(seg(t, w.ajakan, w.ajakan + 0.4))} keluarnya={0} />
     </AbsoluteFill>
   );

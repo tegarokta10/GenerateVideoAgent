@@ -1,5 +1,7 @@
 # Naskah v2 — "Setahun Lari 2026"
 
+> **Teks layar kini bahasa Inggris dan durasi 20 detik.** Lihat bagian "Pembaruan" di `rencana-adegan.md`.
+>
 > Status: **v2: enam perbaikan review disetujui Tegar 31 Des 2026** (v1 di `arsip/`). `{...}` = angka/teks yang diisi kode dari data Strava, tidak ditebak.
 
 - **ID proyek:** `recap-run-2026` · **Format:** 1080×1920, 30 fps, **18 detik** (15 detik kalau larinya kurang dari 25 kali), tanpa VO

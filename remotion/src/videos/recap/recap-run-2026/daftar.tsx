@@ -1,7 +1,7 @@
 import React from "react";
 import { Composition, staticFile, type CalculateMetadataFunction } from "remotion";
 import { FPS, LEBAR, TINGGI } from "../../../lib/ukuran";
-import { NAMA, buatWaktu } from "./gaya";
+import { MUSIK, NAMA, buatWaktu } from "./gaya";
 import type { DataLari } from "./gerak";
 import { RecapRun, type PropsRecap } from "./RecapRun";
 
@@ -14,7 +14,18 @@ const hitung: CalculateMetadataFunction<PropsRecap> = async ({ props }) => {
   } catch {
     data = null;
   }
-  return { props: { ...props, data }, durationInFrames: Math.round(buatWaktu(data?.lari.length ?? 99).total * FPS) };
+  let musik = false;
+  if (props.folder === NAMA) {
+    try {
+      musik = (await fetch(staticFile(`${NAMA}/${MUSIK.file}`), { method: "HEAD" })).ok;
+    } catch {
+      musik = false;
+    }
+  }
+  return {
+    props: { ...props, data, musik },
+    durationInFrames: Math.round(buatWaktu(data?.lari.length ?? 99, musik).total * FPS),
+  };
 };
 
 // NAMA = video Tegar. "recap-lari" = template untuk siapa saja (scripts/buat-recap.py).
@@ -25,7 +36,7 @@ const Daftar: React.FC = () => (
         key={id}
         id={id}
         component={RecapRun}
-        defaultProps={{ data: null, folder: id }}
+        defaultProps={{ data: null, folder: id, musik: false }}
         calculateMetadata={hitung}
         durationInFrames={18 * FPS}
         fps={FPS}
