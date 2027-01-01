@@ -1,234 +1,170 @@
 <p align="center">
-  <img src="docs/banner.jpg" alt="GenerateVideoAgent: ketik idenya, jadi videonya" width="100%">
+  <img src="docs/banner-en.jpg" alt="GenerateVideoAgent: type the idea, get the video" width="100%">
 </p>
 
 <p align="center">
-  <b>Ubah ide jadi video vertikal 1080x1920 bersama agen AI. Anda cukup mengobrol, agen yang menulis kodenya.</b>
+  <b>Turn an idea into a 1080x1920 vertical video by chatting with your AI agent. You talk, it writes the code.</b>
 </p>
 
 <p align="center">
-  <a href="https://github.com/tegarokta10/GenerateVideoAgent"><img src="https://img.shields.io/badge/Suka%3F-Beri%20bintang-FFC928?logo=github&logoColor=white&labelColor=17130A" alt="Beri bintang di GitHub"></a>
-  <a href="#lisensi"><img src="https://img.shields.io/badge/Kode-MIT-17130A" alt="Lisensi kode MIT"></a>
-  <a href="https://www.remotion.dev"><img src="https://img.shields.io/badge/Dibuat%20dengan-Remotion-0B84F3" alt="Dibuat dengan Remotion"></a>
+  <a href="https://github.com/tegarokta10/GenerateVideoAgent"><img src="https://img.shields.io/badge/Like%20it%3F-Star%20this%20repo-FFC928?logo=github&logoColor=white&labelColor=17130A" alt="Star this repo on GitHub"></a>
+  <a href="#license"><img src="https://img.shields.io/badge/Code-MIT-17130A" alt="Code license: MIT"></a>
+  <a href="https://www.remotion.dev"><img src="https://img.shields.io/badge/Built%20with-Remotion-0B84F3" alt="Built with Remotion"></a>
   <a href="https://www.instagram.com/tegar.ov"><img src="https://img.shields.io/badge/Instagram-%40tegar.ov-E4405F" alt="Instagram @tegar.ov"></a>
 </p>
 
 <p align="center">
-  <a href="#contoh-hasil">Contoh hasil</a> ·
-  <a href="#mulai-dalam-3-langkah">Mulai</a> ·
-  <a href="#bisa-bikin-apa-saja">Bisa bikin apa</a> ·
-  <a href="#recap-lari-pakai-data-kamu-sendiri">Recap lari</a> ·
-  <a href="#panduan-lengkap">Panduan lengkap</a>
+  <b>English</b> · <a href="README.id.md">🇮🇩 Bahasa Indonesia</a>
 </p>
 
-> 🌏 **In English:** an open-source template for making vertical videos (Reels, TikTok, Shorts) by chatting with an AI coding agent. It writes the script, plans the scenes, syncs captions word by word, and builds the video in Remotion. The docs are in Indonesian, and your agent can translate them for you.
+<p align="center">
+  <a href="#examples">Examples</a> ·
+  <a href="#start-in-3-steps">Start</a> ·
+  <a href="#what-can-you-make">What you can make</a> ·
+  <a href="#your-year-of-running-as-a-video">Running recap</a> ·
+  <a href="#full-guide">Full guide</a>
+</p>
 
-## Contoh hasil
+## Examples
 
-Semua video ini dibuat dengan alur di repo ini. Cuplikannya pendek dan tanpa suara; versi lengkapnya ada di Instagram [@tegar.ov](https://www.instagram.com/tegar.ov).
+Every video below was made with the workflow in this repo. These are short, silent previews. The full versions are on Instagram at [@tegar.ov](https://www.instagram.com/tegar.ov).
 
 <table>
   <tr>
     <td align="center" width="33%">
-      <img src="docs/contoh-video/bullet-pooling.gif" alt="Cuplikan video Bullet Pooling" width="100%"><br>
+      <img src="docs/contoh-video/bullet-pooling.gif" alt="Preview of the Bullet Pooling video" width="100%"><br>
       <b>Bullet Pooling</b><br>
-      <sub>Penjelasan teknik game, gaya pixel</sub>
+      <sub>Game dev explainer, pixel style</sub>
     </td>
     <td align="center" width="33%">
-      <img src="docs/contoh-video/gta-tidak-pernah-rilis.gif" alt="Cuplikan video Kalau GTA Tidak Pernah Ada" width="100%"><br>
-      <b>Kalau GTA Tidak Pernah Ada</b><br>
-      <sub>Cerita dan fakta dengan tokoh chibi</sub>
+      <img src="docs/contoh-video/gta-tidak-pernah-rilis.gif" alt="Preview of the What If GTA Never Existed video" width="100%"><br>
+      <b>What If GTA Never Existed</b><br>
+      <sub>Story and facts with a chibi host</sub>
     </td>
     <td align="center" width="33%">
-      <img src="docs/contoh-video/rapat-gta-7.gif" alt="Cuplikan video Rapat GTA 7" width="100%"><br>
-      <b>Rapat Darurat: GTA 7 Ada Nggak?</b><br>
-      <sub>Cerita suka-suka 3D, logat Suroboyoan</sub>
+      <img src="docs/contoh-video/rapat-gta-7.gif" alt="Preview of the GTA 7 emergency meeting video" width="100%"><br>
+      <b>Emergency Meeting: Is GTA 7 Real?</b><br>
+      <sub>3D cartoon comedy</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="33%">
-      <img src="docs/contoh-video/cute-gangsta.gif" alt="Cuplikan video Cute × Gangsta" width="100%"><br>
+      <img src="docs/contoh-video/cute-gangsta.gif" alt="Preview of the Cute × Gangsta video" width="100%"><br>
       <b>Cute × Gangsta</b><br>
-      <sub>Video lirik, tipografi bergerak</sub>
+      <sub>Lyric video, kinetic typography</sub>
     </td>
     <td align="center" width="33%">
-      <img src="docs/contoh-video/recap-lari.gif" alt="Cuplikan video recap lari 2026" width="100%"><br>
+      <img src="docs/contoh-video/recap-lari.gif" alt="Preview of the 2026 running recap video" width="100%"><br>
       <b>My Runs in 2026</b><br>
-      <sub>Recap lari dari data Strava, <a href="#recap-lari-pakai-data-kamu-sendiri">bikin versimu</a></sub>
+      <sub>Recap from Strava data, <a href="#your-year-of-running-as-a-video">make yours</a></sub>
     </td>
     <td align="center" width="33%">
-      <img src="docs/contoh-video/the-end-of-the-world.gif" alt="Cuplikan video The End of the World" width="100%"><br>
+      <img src="docs/contoh-video/the-end-of-the-world.gif" alt="Preview of The End of the World video" width="100%"><br>
       <b>The End of the World</b><br>
-      <sub>Lagu jadi cerita lewat kartu</sub>
+      <sub>A song retold through cards</sub>
     </td>
   </tr>
 </table>
 
-Mau tahu cara membuatnya? Naskah, gaya, rencana adegan, dan kode sebagian besar video ini ada di [`proyek/`](proyek/) dan [`remotion/src/videos/`](remotion/src/videos/). Video jadi, musik, suara, dan lirik lagu tidak disertakan.
+Curious how they were made? The scripts, styles, scene plans, and code for most of them are in [`proyek/`](proyek/) and [`remotion/src/videos/`](remotion/src/videos/). Finished videos, music, voices, and song lyrics are not included.
 
-## Mulai dalam 3 langkah
+## Start in 3 steps
 
-1. **Unduh** repo ini: klik tombol hijau **Code**, pilih **Download ZIP**, lalu ekstrak.
-2. **Buka foldernya** di agen AI Anda (Claude Code, Codex, Antigravity, dan sejenisnya), lalu minta agen menyiapkan alatnya:
-
-   ```text
-   Lakukan setup semua tools dan skill sesuai readme.
-   ```
-
-3. **Ceritakan idenya:**
+1. **Download** this repo: click the green **Code** button, choose **Download ZIP**, and extract it.
+2. **Open the folder** in your AI agent (Claude Code, Codex, Antigravity, or similar) and ask it to set things up:
 
    ```text
-   Mulai video baru tentang kenapa kopi bikin melek
+   Set up all the tools and skills this repo needs. Reply to me in English.
    ```
 
-Agen menuntun Anda dari naskah sampai video siap unggah, dan berhenti di tiap tahap untuk minta persetujuan. Baru pertama kali? Ikuti [tutorial dari nol](#tutorial-dari-nol-tanpa-terminal).
+3. **Tell it your idea:**
 
-## Bisa bikin apa saja?
+   ```text
+   Start a new video about why coffee keeps you awake.
+   Write the script and captions in English.
+   ```
 
-| Jenis video | Cukup ketik ke agen |
+The agent takes you from script to finished video and stops for your approval at each stage. First time? Follow the [beginner tutorial](#beginner-tutorial).
+
+> **About the language:** this project was born in Indonesia, so its skills and tutorials are written in Indonesian. Your agent can read them and answer in your language. Just ask, as in the messages above.
+
+## What can you make?
+
+| Video | Just tell your agent |
 |---|---|
-| 🎓 **Video penjelasan** dengan suara dan caption per kata | *"Mulai video baru tentang ..."* |
-| 🎬 **Cerita kartun 3D** yang kocak, tokoh chibi | *"Buat video 3D kartun tentang ..."* |
-| 🎵 **Video lirik** yang mengubah lagu jadi cerita | *"Buat video lirik bercerita untuk lagu ini"* |
-| 🏃 **Recap lari** setahun dari data Strava | *"Buatkan recap lari saya"* |
-| 💐 **Gambar kartun pasangan** ala postingan Instagram | *"Ikuti [docs/TUTORIAL-FOTO-PASANGAN.md](docs/TUTORIAL-FOTO-PASANGAN.md)"* |
+| 🎓 **Explainer** with voice-over and word-by-word captions | *"Start a new video about ..."* |
+| 🎬 **3D cartoon comedy** with chibi characters | *"Make a 3D cartoon video about ..."* |
+| 🎵 **Lyric video** that turns a song into a story | *"Make a storytelling lyric video for this song"* |
+| 🏃 **Running recap** of your year on Strava | *"Make my running recap"* |
+| 💐 **Cartoon couple picture** styled like an Instagram post | *"Follow [docs/TUTORIAL-FOTO-PASANGAN.md](docs/TUTORIAL-FOTO-PASANGAN.md)"* |
 
-**Kenapa pakai template ini?**
+**Why use this template?**
 
-- **Gaya Anda sendiri.** Warna, font, dan tokoh disimpan di satu file dan bisa dipakai lagi. Ada [6 gaya siap pakai](#memilih-gaya-video) sebagai titik awal.
-- **Anda yang memutuskan.** Naskah dan rencana adegan disetujui dulu sebelum videonya dibuat.
-- **Hemat token.** Render dijalankan di komputer Anda, jadi agen tidak menghabiskan token untuk menunggu.
-- **Terbuka.** Kode, skill, dan contoh proyeknya bisa dibaca, diubah, dan dipelajari.
+- **Your own style.** Colors, fonts, and characters live in one file you can reuse. Start from one of [6 ready-made styles](#pick-a-style).
+- **You make the calls.** You approve the script and the scene plan before the video gets built.
+- **Easy on tokens.** Rendering runs on your computer, so the agent doesn't burn tokens waiting for it.
+- **Open.** Read, change, and learn from the code, the skills, and the example projects.
 
-> ⭐ **Repo ini berguna?** Beri bintang di kanan atas halaman ini, supaya lebih banyak kreator Indonesia menemukannya.
+> ⭐ **Find this useful?** Star the repo at the top right of this page. It helps other creators find it.
 
-## Recap lari: pakai data kamu sendiri
+<a name="recap-lari-pakai-data-kamu-sendiri"></a>
 
-<img src="docs/contoh-video/recap-lari.gif" alt="Cuplikan video recap lari @tegar.ov" width="240" align="right">
+## Your year of running as a video
 
-Datang dari Instagram? Ini tempatnya. 🏃 Rute larimu setahun jadi video vertikal sekitar 18 detik, tanpa coding.
+<img src="docs/contoh-video/recap-lari.gif" alt="Preview of @tegar.ov's running recap video" width="240" align="right">
 
-1. **Unduh repo ini** lalu buka di agen AI, misalnya Antigravity.
-2. **Siapkan akun Strava.** Datanya diminta gratis di strava.com dan dikirim lewat email (bisa beberapa jam).
-3. **Kirim satu pesan ini**, lalu ikuti tuntunannya:
+🇮🇩 *Datang dari Instagram? [Baca versi Bahasa Indonesia](README.id.md#recap-lari-pakai-data-kamu-sendiri).*
+
+Turn a year of routes into a vertical video of about 18 seconds, without coding. 🏃
+
+1. **Download this repo** and open it in your AI agent.
+2. **Have your Strava account ready.** You request your data for free at strava.com, and it arrives by email (this can take a few hours).
+3. **Send this one message** and follow along:
 
    ```text
-   Baca docs/TUTORIAL-RECAP-LARI.md, lalu bantu saya dari mengambil
-   data Strava tahun ini sampai videonya jadi.
-   Tuntun saya satu langkah demi satu langkah.
+   Read docs/TUTORIAL-RECAP-LARI.md, then help me from getting this
+   year's Strava data to the finished video.
+   Guide me one step at a time, in English.
    ```
 
-👉 **[Tutorial lengkap + pesan siap salin](docs/TUTORIAL-RECAP-LARI.md)**: pakai laptop, dari HP dengan laptop menyala, atau HP saja (percobaan).
+👉 **[Full tutorial](docs/TUTORIAL-RECAP-LARI.md)** (in Indonesian): on a laptop, from your phone with the laptop on, or phone only (experimental).
 
-Belum punya datanya? Ketik *"Coba template recap-lari dengan data contoh"*.
+No data yet? Say *"Try the recap-lari template with the sample data"*.
 
-📸 Contoh video lengkapnya ada di Instagram [@tegar.ov](https://www.instagram.com/tegar.ov).
-
-> Jangan unggah data Strava ke GitHub, karena isinya lokasi larimu.
-
-## Yang baru
-
-<details>
-<summary><b>Lihat fitur terbaru (Desember 2026)</b></summary>
-
-| Apa | Isinya |
-|-----|--------|
-| 🏃 **Recap lari dari Strava** | Bikin video rangkuman larimu setahun dengan data sendiri. [Mulai di sini](#recap-lari-pakai-data-kamu-sendiri). |
-| 🎬 **Video kartun 3D** | Skill [`cartoon-3d-short`](skills/cartoon-3d-short/SKILL.md): tokoh chibi 2D di dunia 3D (three.js + Remotion), lengkap dengan tekstur, cahaya hangat, dan post-processing. Aturan khusus (Bahasa Indonesia, < 60 dtk, kocak) ada di `AGENTS.md`. |
-| 🎵 **Video lirik bercerita** | Skill [`lirik-kartu-cerita`](skills/lirik-kartu-cerita/SKILL.md): lagu ditafsirkan jadi cerita lewat kartu, simbol berulang, dan satu kalimat penutup. |
-| 🔤 **Gaya baru: Kata Jadi Wajah** | [`gaya/kata-jadi-wajah.md`](gaya/kata-jadi-wajah.md): ribuan kalimat menyusun potret, kamera zoom memperlihatkan kalimatnya, panel kode mengetik di bawahnya. |
-| 💬 **Caption green-screen** | Skill [`captions`](skills/captions/SKILL.md): caption terpisah (layar hijau / ProRes alfa) untuk diedit di After Effects. |
-| 🗣️ **Suara tokoh** | `scripts/suara-tokoh.py`: suara tiap tokoh lewat ElevenLabs (kunci di `.env`). Paket gratis = non-komersial + wajib kredit. |
-| 🔍 **Bedah video referensi** | Opsional, pakai alat luar [rea-video](https://github.com/JuneYaooo/rea-video) (offline, gratis). Minta agen: *"Install rea-video lalu bedah video ini: <file>"*. Hasilnya: tiap shot dibuat dengan apa, ketukan musik, dan cara membuat ulang di Remotion. |
-| ⚙️ **Render 3D lebih stabil** | `remotion.config.ts` & `npm run render` memakai GPU (`angle`), concurrency 2, timeout 120 dtk. |
-| 📁 **Contoh proyek ikut di repo** | Naskah, gaya, rencana adegan, dan kode video Tegar kini ikut diunggah sebagai contoh. Yang tidak ikut: video jadi, semua audio (lagu, VO), lirik lagu, foto orang lain, dan cuplikan milik pihak lain. |
-
-</details>
+> Don't upload your Strava data to GitHub. It contains the locations of your runs.
 
 ---
 
-# Panduan lengkap
+# Full guide
 
-1. [Tutorial dari nol (tanpa terminal)](#tutorial-dari-nol-tanpa-terminal)
-2. [Memilih gaya video](#memilih-gaya-video)
-3. [Alur 7 langkah](#alur-7-langkah)
-4. [Motion agar video lebih hidup](#motion-agar-video-lebih-hidup)
-5. [Render sendiri](#render-sendiri)
-6. [Masalah umum](#masalah-umum)
-7. [Istilah singkat](#istilah-singkat)
-8. [Lisensi](#lisensi)
+1. [Beginner tutorial](#beginner-tutorial)
+2. [Pick a style](#pick-a-style)
+3. [The 7 steps](#the-7-steps)
+4. [Motion that explains](#motion-that-explains)
+5. [Render it yourself](#render-it-yourself)
+6. [Common problems](#common-problems)
+7. [License](#license)
 
-## Tutorial dari nol (tanpa terminal)
+## Beginner tutorial
 
-Anda **tidak perlu mengetik perintah terminal**. Semua disiapkan oleh agen AI yang sudah Anda pasang
-(Claude Code, Antigravity, Codex, dll). Anda cukup membuka proyek ini dan memberi perintah dengan kata-kata biasa.
+You don't need to type terminal commands. Your AI agent sets everything up, and you tell it what you want in plain words.
 
-### Langkah 1. Unduh proyek (pilih salah satu cara termudah)
+**1. Get the project.** Download the ZIP as shown above, or ask your agent:
 
-- **Cara A: Download ZIP (paling mudah).**
-  Buka https://github.com/tegarokta10/GenerateVideoAgent, klik tombol hijau **Code**, lalu **Download ZIP**.
-  Ekstrak ZIP-nya ke folder yang mudah dicari, misalnya Documents.
-- **Cara B: Clone lewat agen.**
-  Buat folder kosong, buka di agen AI Anda, lalu ketik:
-  > Clone repo https://github.com/tegarokta10/GenerateVideoAgent.git ke folder ini, lalu buka foldernya.
-- **Cara C: Clone lewat editor.**
-  Di VS Code atau Antigravity pilih **Clone Git Repository**, tempel alamat
-  `https://github.com/tegarokta10/GenerateVideoAgent.git`, lalu pilih tempat menyimpan.
+> Clone https://github.com/tegarokta10/GenerateVideoAgent.git into this folder, then open it.
 
-### Langkah 2. Buka folder proyek di agen AI
+**2. Open the folder in your agent.** Choose **Open Folder** and pick `GenerateVideoAgent`. The agent reads its rules from `AGENTS.md` (Claude Code through `CLAUDE.md`, Antigravity through `GEMINI.md`).
 
-Di agen AI Anda, pilih **Open Folder** (Buka Folder), lalu pilih folder `GenerateVideoAgent` hasil unduhan tadi.
-Agen otomatis membaca aturan di `AGENTS.md` (Claude Code lewat `CLAUDE.md`, Antigravity lewat `GEMINI.md`).
+**3. Ask for setup.** The agent checks Node.js, Git, Python, and FFmpeg, installs faster-whisper and Remotion, and syncs the skills. If it asks to run a command, read it and approve.
 
-### Langkah 3. Suruh agen setup semua alat
+**4. Give it a script and a style.** Paste your own script, or give it a topic and let it write one. Then choose your colors, fonts, characters, and motion, for example: *"Use the marker-paper style, but make the main color green"*.
 
-Ketik ke agen:
+**5. Record your voice.** Save it as `proyek/<category>/<name>/vo.mp3`. The agent transcribes it so the captions match each word. Transcription assumes Indonesian unless you say otherwise, so tell the agent which language you recorded in.
 
-> Lakukan setup semua tools dan skill sesuai readme.
-> Kemudian beri tahu saya kapan saya bisa berikan naskah versi saya dan siap untuk di proses
-
-Contoh tampilannya di Antigravity:
-
-![Contoh setup awal di Antigravity](docs/contoh-setup-antigravity.png)
-
-Agen akan memeriksa Node.js, Git, Python, FFmpeg, memasang faster-whisper dan Remotion, lalu menyinkronkan dan memeriksa skill.
-Kalau ada alat yang belum terpasang, agen akan memandu Anda. Kalau agen meminta izin menjalankan perintah, setujui.
-
-Setelah selesai, agen akan memberi tahu bahwa Anda sudah bisa memberikan naskah.
-
-### Langkah 4. Berikan naskah dan gaya pribadi Anda
-
-Ada dua cara:
-
-- **Punya naskah sendiri:** tempel naskahnya ke agen, lalu ketik
-  > Ini naskah saya, tolong simpan dan proses untuk video baru.
-- **Belum punya naskah:** ketik
-  > Mulai video baru tentang <topik Anda>
-
-Lalu isi **gaya unik pribadi** Anda (warna, font, tokoh, gerak). Boleh mulai dari salah satu [gaya siap pakai](#memilih-gaya-video),
-misalnya: `Saya pilih gaya marker-paper, ganti warna utamanya jadi hijau`.
-Simpan file gaya Anda (`karakteristik.md`) agar bisa dipakai lagi di video berikutnya.
-
-### Langkah 5. Ikuti 7 langkah bersama agen
-
-Agen berhenti di tiap tahap dan menunggu persetujuan Anda (lihat [Alur 7 langkah](#alur-7-langkah)).
-Pada tahap suara, rekam voice over Anda lalu simpan sebagai `proyek/<kategori>/<nama>/vo.mp3`.
-
-### Langkah 6. Render video (pilih salah satu)
-
-| Pilihan | Cara | Catatan |
-|---------|------|---------|
-| **A. Render sendiri (disarankan)** | Minta agen: *"Tuliskan perintah render dan jelaskan cara menjalankannya"* | **Hemat token.** Hasil bisa langsung dicek. |
-| **B. Render lewat agen** | Ketik: *"Saya izinkan kamu render videonya"* | ⚠️ **Boros token**: prosesnya lama, keluaran panjang, dan revisi berarti render ulang. |
-
-Agen akan mengingatkan soal token sebelum merender, dan hanya merender kalau Anda jawab "ya".
-Hasil: `proyek/<kategori>/<nama>/out/<nama>.mp4`.
-
-> **Bagian terminal di bawah ini hanya untuk Anda yang ingin melakukannya sendiri.**
-> Pemula boleh melewatinya.
+**6. Render.** Run it yourself (recommended, saves tokens) or allow the agent to do it. Your video ends up in `proyek/<category>/<name>/out/<name>.mp4`.
 
 <details>
-<summary>Pasang alat manual (opsional, lewat terminal)</summary>
+<summary>Install the tools by hand (optional)</summary>
 
 Windows (PowerShell):
 
@@ -239,136 +175,90 @@ cd remotion
 npm install
 ```
 
-Mac (Terminal): `brew install node git python ffmpeg`, lalu `pip3 install faster-whisper` dan `cd remotion && npm install`.
+Mac (Terminal): `brew install node git python ffmpeg`, then `pip3 install faster-whisper` and `cd remotion && npm install`.
 
-Cek: `node -v`, `git --version`, `python --version`, `ffmpeg -version`.
-Setelah memasang, tutup lalu buka lagi terminalnya.
+Check with `node -v`, `git --version`, `python --version`, and `ffmpeg -version`. Close and reopen the terminal after installing.
 
 </details>
 
-### Musik dan efek suara gratis (opsional)
+**Free music and sound effects.** Your agent can search [Openverse](https://openverse.org) for openly licensed audio, with no account needed. Most of it is CC BY, which means you **must give credit**. The agent keeps the credits in `proyek/<category>/<name>/kredit-audio.md`, ready to paste into your video description.
 
-Agen bisa mencarikan musik latar atau efek suara bebas lisensi dari [Openverse](https://openverse.org). Tanpa akun, tanpa pasang apa pun.
-Cukup minta di langkah produksi, misalnya: *"Carikan musik latar tenang, maksimal 2 menit"*.
-Agen menampilkan pilihan, Anda memilih, lalu file masuk ke `proyek/<kategori>/<nama>/audio/`.
+## Pick a style
 
-> **Penting:** kebanyakan audio berlisensi CC BY, artinya **wajib mencantumkan kredit**.
-> Agen mencatatnya di `proyek/<kategori>/<nama>/kredit-audio.md`. Tempel isinya ke deskripsi video Anda.
+| Style | Look | Good for |
+|---|---|---|
+| [blueprint](gaya/blueprint.md) | White technical drawing on blue paper | How things work, machines, processes |
+| [dark-keynote](gaya/dark-keynote.md) | Dark stage, one accent color | Software, apps, launches |
+| [marker-paper](gaya/marker-paper.md) | Bold marker on white paper | Step-by-step explanations |
+| [chalkboard](gaya/chalkboard.md) | Chalk on a green board | Lessons, quick tips |
+| [neon-tubes](gaya/neon-tubes.md) | Neon signs at night | Entertainment, food, promos |
+| [kata-jadi-wajah](gaya/kata-jadi-wajah.md) | Thousands of sentences forming a portrait | Music videos, apologies, thank-yous |
 
-## Memilih gaya video
+There are three more looks to start from: **3D cartoon** (`proyek/cerita-suka-suka/rapat-gta-7/`), **story cards for songs** (`proyek/musik-lirik/doom-end-of-the-world/`), and **pixel RPG** (`proyek/naratif-edukatif/bullet-pooling/`).
 
-Folder [gaya/](gaya/) berisi 6 gaya siap pakai. Pilih satu pada langkah 2, lalu ubah warna, font, dan tokohnya jadi milik Anda.
+## The 7 steps
 
-| Gaya | Suasana | Cocok untuk |
-|------|---------|-------------|
-| [blueprint](gaya/blueprint.md) | Gambar teknik putih di kertas biru | Cara kerja, mesin, proses |
-| [dark-keynote](gaya/dark-keynote.md) | Panggung gelap, satu warna aksen | Software, aplikasi, peluncuran |
-| [marker-paper](gaya/marker-paper.md) | Spidol tebal di kertas putih | Penjelasan langkah demi langkah |
-| [chalkboard](gaya/chalkboard.md) | Kapur di papan tulis hijau | Edukasi, tips singkat |
-| [neon-tubes](gaya/neon-tubes.md) | Papan neon di malam hari | Hiburan, kuliner, promosi |
-| [kata-jadi-wajah](gaya/kata-jadi-wajah.md) ✨ baru | Ribuan kalimat menyusun potret + panel kode | Video musik, ucapan maaf / terima kasih |
+| # | Step | The agent | You |
+|---|---|---|---|
+| 1 | Script | Writes it from your topic | Give the topic, approve |
+| 2 | My style | Prepares `karakteristik.md` | Choose colors, fonts, characters, motion |
+| 3 | Script review | Checks length and claims | Approve the fixes |
+| 4 | Voice | Transcribes with Whisper | Record the voice-over, correct misheard names |
+| 5 | Production | Plans scenes, writes the Remotion code | Approve the plan |
+| 6 | Review and render | Fixes what you point out | **Watch in Studio and render** |
+| 7 | Wrap-up | Says congratulations | Keep `karakteristik.md` for next time |
 
-Cukup bilang ke agen, misalnya: `Saya pilih gaya marker-paper`.
+Each video's working files live in `proyek/<category>/<name>/`. The `contoh/` folder holds examples only, so leave it as is.
 
-### Gaya lain lewat skill
+## Motion that explains
 
-| Gaya | Cara memulai | Contoh di repo |
-|------|--------------|----------------|
-| **Cerita suka-suka 3D** (chibi di dunia 3D, logat lokal, kocak) | *"Buat video 3D kartun tentang <cerita>"* | `proyek/cerita-suka-suka/rapat-gta-7/`, `TegarVideo/cerita-suka-suka/karakteristik.md` |
-| **Lirik kartu cerita** (lagu jadi cerita, tanpa VO) | *"Buat video lirik bercerita untuk lagu ini"* | `proyek/musik-lirik/doom-end-of-the-world/`, `proyek/musik-lirik/lyric-world-in-the-end/` |
-| **Pixel RPG** (HUD game, kotak dialog) | *"Pakai gaya pixel RPG seperti bullet-pooling"* | `proyek/naratif-edukatif/bullet-pooling/` |
+The [motion-graphics](skills/motion-graphics/SKILL.md) skill helps the agent create movement that explains the narration instead of text that only fades in and out. It is used automatically during production.
 
-Gaya siap pakai juga bisa diubah jadi milik Anda. Contoh: `proyek/naratif-edukatif/gamedev-coyote-time/` (marker-paper dengan ungu Tegar + maskot doodle)
-dan `proyek/naratif-edukatif/gamedev-delta-time/` (blueprint dengan maskot sketsa).
+Try asking for:
 
-## Alur 7 langkah
+- *"Use one camera move that follows the whole process in scene 2"*
+- *"Show the difference between the old way and the new way"*
+- *"Show the command being typed in a terminal"*
+- *"Seconds 8 to 14 feel stiff. Fix them with the motion-graphics skill"*
 
-| # | Langkah | Yang dikerjakan agen | Yang dikerjakan Anda |
-|---|---------|----------------------|----------------------|
-| 1 | Naskah | Menulis naskah dari topik | Memberi topik, menyetujui |
-| 2 | Gaya saya | Menyiapkan `karakteristik.md` | Mengisi warna, font, tokoh, dan gerak sendiri |
-| 3 | Review naskah | Memeriksa panjang & klaim | Menyetujui perbaikan |
-| 4 | Suara | Transkripsi Whisper | Merekam voice over, mengoreksi nama yang salah dengar |
-| 5 | Produksi | Rencana adegan, motion, dan kode Remotion | Menyetujui rencana |
-| 6 | Review & render | Memperbaiki sesuai catatan | **Melihat di Studio & render** (sendiri, atau izinkan agen dengan peringatan token) |
-| 7 | Penutup | Ucapan selamat | Menyimpan `karakteristik.md` |
+## Render it yourself
 
-Pada langkah 4, simpan rekaman Anda sebagai `proyek/<kategori>/<nama>/vo.mp3`.
-File kerja tiap video ada di `proyek/<kategori>/<nama>/`. Folder `contoh/` hanya contoh, jangan diubah.
-
-## Motion agar video lebih hidup
-
-Skill pendukung [motion-graphics](skills/motion-graphics/SKILL.md) membantu agen membuat gerak yang menjelaskan isi narasi,
-bukan sekadar teks yang muncul dan hilang. Agen memakainya otomatis di langkah 5 (Produksi), jadi **tidak ada yang perlu Anda pasang**.
-
-| Kemampuan | Contoh permintaan |
-|-----------|-------------------|
-| Kamera yang bergerak di satu dunia yang menyambung | *"Buat adegan 2 memakai kamera yang mengikuti prosesnya"* |
-| Gerak yang cocok dengan cerita (proses, perbandingan, satu aksi hasil besar) | *"Tunjukkan beda cara lama dan cara baru"* |
-| Adegan terminal yang diketik huruf demi huruf | *"Tampilkan perintahnya di terminal"* |
-| Sorotan stabilo pada artikel atau dokumen | *"Sorot kalimat penting di artikel ini"* |
-
-Video yang sudah jadi juga bisa diperbaiki, misalnya: *"Detik 8 sampai 14 terasa kaku, perbaiki pakai skill motion-graphics"*.
-Warna, font, tokoh, serta tempo geraknya mengikuti `karakteristik.md` Anda. File dari video lama tetap bisa dipakai.
-
-## Render sendiri
-
-Secara default render dilakukan **Anda** (hemat token). Agen hanya merender kalau Anda mengizinkan, dan akan memberi peringatan boros token dulu.
-Kalau mau menjalankannya sendiri, dari folder `remotion/`:
+From the `remotion/` folder:
 
 ```
-npm run siapkan -- <nama>    # salin suara, aset, dan audio ke Studio
-npm run studio               # lihat & cek di browser
-npm run render -- <nama>     # hasil: proyek/<kategori>/<nama>/out/<nama>.mp4
+npm run siapkan -- <name>    # copy voice, assets, and audio into Studio
+npm run studio               # preview in your browser
+npm run render -- <name>     # output: proyek/<category>/<name>/out/<name>.mp4
 ```
 
-`<nama>` adalah nama video (huruf kecil, pakai tanda hubung), misalnya `hemat-listrik`.
-Render bisa makan beberapa menit; tunggu sampai terminal kembali menampilkan baris perintah.
+`<name>` is the video's name in lowercase with hyphens, such as `save-energy`. Rendering can take several minutes.
 
-## Masalah umum
+## Common problems
 
-1. **`node`/`ffmpeg`/`git` tidak dikenali** — minta agen: "Periksa dan pasang alat yang kurang". Kalau manual, pasang ulang lalu tutup dan buka lagi terminalnya.
-2. **`pip` tidak dikenali** — pakai `python -m pip install faster-whisper` (Mac: `python3 -m pip ...`).
-3. **`npm install` gagal** — pastikan Node.js 20 ke atas (`node -v`), pastikan sedang di folder `remotion`, lalu coba lagi.
-4. **Whisper salah dengar nama** — normal. Koreksi kata di `proyek/<kategori>/<nama>/vo-transkrip.json` (jangan ubah angka waktu).
-5. **Warna video pucat/aneh (yuvj420p)** — skrip render sudah memaksa `yuv420p`. Untuk file lama: `ffmpeg -i in.mp4 -pix_fmt yuv420p -c:v libx264 -c:a copy out.mp4`.
-6. **Suara pecah / terlalu keras** — turunkan `volume` pada `<Audio>`, mis. `volume={0.8}`.
-7. **Caption terpotong** — cek batas Y di `karakteristik.md` (default 1500) dan maksimal 2 baris.
-8. **Gerak terasa kaku atau membosankan** — sebutkan detiknya ke agen dan minta perbaikan dengan skill `motion-graphics`.
-9. **Studio tidak terbuka** — buka sendiri alamat yang tertulis di terminal, biasanya http://localhost:3000.
+1. **`node`, `ffmpeg`, or `git` is not recognized:** ask the agent to *"check and install the missing tools"*, then reopen the terminal.
+2. **`pip` is not recognized:** use `python -m pip install faster-whisper` (Mac: `python3 -m pip ...`).
+3. **`npm install` fails:** make sure you have Node.js 20 or newer and are in the `remotion` folder.
+4. **Whisper mishears a name:** correct the word in `vo-transkrip.json` and leave the timings alone.
+5. **Captions get cut off:** check the Y limit in `karakteristik.md` (1500 by default) and keep captions to 2 lines.
+6. **Audio is distorted or too loud:** lower `volume` on `<Audio>`, for example `volume={0.8}`.
+7. **Studio doesn't open:** open the address shown in the terminal, usually http://localhost:3000.
 
-## Istilah singkat
+## License
 
-- **Clone:** mengunduh salinan repo dari GitHub ke komputer Anda.
-- **Repo:** folder proyek yang disimpan di GitHub.
-- **Terminal:** jendela untuk mengetik perintah.
-- **Remotion:** alat pembuat video dari kode.
-- **Render:** proses mengubah kode menjadi file `.mp4`.
-- **VO (voice over):** rekaman suara narasi Anda.
-- **Motion:** gerak gambar, teks, dan kamera di dalam video.
-- **Skill:** panduan tertulis yang diikuti agen di tiap langkah.
+The code in this repo is MIT. **Remotion** is free for individuals and small teams, while larger companies need a [Remotion license](https://www.remotion.dev/license).
 
-## Lisensi
+Some parts come from other people's work:
 
-Kode repo ini: MIT. **Remotion** gratis untuk perorangan dan tim kecil; perusahaan besar perlu lisensi Remotion,
-lihat https://www.remotion.dev/license.
+- Five styles in `gaya/` are adapted from [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) by Lemomo (LemoLab), **CC BY-NC 4.0 (non-commercial)**. They were shortened and translated. `gaya/kata-jadi-wajah.md` is original (MIT). Details are in `gaya/README.md`.
+- `skills/cartoon-3d-short/` is by Mr omi, MIT (see the `LICENSE` in that folder).
+- `skills/motion-graphics/` is adapted from [remotion-motion-graphics-skill](https://github.com/Liamrjohnston/remotion-motion-graphics-skill) by Promptible (Liam Johnston), MIT. It was shortened, translated, and adjusted to this repo's rules, without the original logo and sample videos.
+- `skills/image-prompt-reverse/` comes from [image-prompt-reverse](https://github.com/LunarXuan/image-prompt-reverse), **GPL-3.0**.
 
-Lima gaya di folder `gaya/` diadaptasi dari [Lemo-Opuscar](https://github.com/lemomo-ai/lemo-opuscar) oleh Lemomo (LemoLab),
-lisensi CC BY-NC 4.0 (non-komersial). Perubahan: diringkas dan diterjemahkan. `gaya/kata-jadi-wajah.md` orisinal (MIT). Detail di `gaya/README.md`.
+## Contributing
 
-Skill `skills/cartoon-3d-short/` berasal dari karya Mr omi, lisensi MIT (lihat `LICENSE` di folder itu); aturan Indonesia-nya ditambahkan di `AGENTS.md`.
-
-Alat [rea-video](https://github.com/JuneYaooo/rea-video) (Apache-2.0) tidak disertakan; agen memasangnya terpisah bila diminta.
-
-Skill `skills/motion-graphics/` diadaptasi dari [remotion-motion-graphics-skill](https://github.com/Liamrjohnston/remotion-motion-graphics-skill)
-oleh Promptible (Liam Johnston), lisensi MIT. Perubahan: diringkas, diterjemahkan, dan disesuaikan dengan aturan repo ini;
-logo dan video contohnya tidak disertakan.
-
-## Ikut mengembangkan
-
-Punya ide, menemukan masalah, atau membuat gaya baru? Buka [Issue](https://github.com/tegarokta10/GenerateVideoAgent/issues) atau kirim Pull Request. Sudah membuat video dengan repo ini? Tandai [@tegar.ov](https://www.instagram.com/tegar.ov), saya ingin lihat hasilnya.
+Have an idea, found a problem, or made a new style? Open an [issue](https://github.com/tegarokta10/GenerateVideoAgent/issues) or send a pull request, in English or Indonesian. Made a video with this? Tag [@tegar.ov](https://www.instagram.com/tegar.ov), I'd love to see it.
 
 <p align="center">
-  Dibuat oleh <a href="https://github.com/tegarokta10">Tegar</a> di Indonesia 🇮🇩<br>
-  <b>Kalau repo ini membantu, beri ⭐ ya. Terima kasih!</b>
+  Made by <a href="https://github.com/tegarokta10">Tegar</a> in Indonesia 🇮🇩<br>
+  <b>If this repo helped you, please give it a ⭐. Thank you!</b>
 </p>
