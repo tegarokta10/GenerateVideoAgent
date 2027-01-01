@@ -66,7 +66,8 @@ __pycache__/
 proyek/**/data-strava/
 remotion/public/**/data-strava/
 
-# Foto asli Tegar (ada papan nama lokasi); yang dipakai di video hanya potongan profil.jpg
+# Foto asli Tegar: hanya di komputer, termasuk potongan profil.jpg
+proyek/recap/recap-run-2026/aset/profil.jpg
 proyek/recap/recap-run-2026/aset/Foto*
 
 # Data lari mentah milik siapa pun (berisi lokasi) dan bahan recap-lari: jangan pernah ikut ke GitHub
@@ -78,3 +79,8 @@ data-saya/
 *.tcx.gz
 *.fit.gz
 export_*.zip
+
+# Foto asli Tegar & orang terdekat, beserta gambar yang dibuat darinya: JANGAN PERNAH ikut ke GitHub
+TegarFoto/
+# Foto pribadi siapa pun untuk docs/TUTORIAL-FOTO-PASANGAN.md
+foto-saya/
